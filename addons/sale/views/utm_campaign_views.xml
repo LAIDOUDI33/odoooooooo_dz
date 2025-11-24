@@ -9,7 +9,7 @@
             <xpath expr="//footer/div" position="inside">
                 <a t-if="record.invoiced_amount" href="#" title="Revenues" role="button"
                     groups="sales_team.group_sale_salesman" type="object" name="action_redirect_to_invoiced"
-                    class="btn-outline-primary rounded-pill me-1 order-1">
+                    class="btn-outline-primary rounded-pill me-1">
                     <span class="badge">
                         <field name="currency_id" invisible="True"/>
                         <field name="invoiced_amount" widget="monetary" options="{'currency_field': 'currency_id'}"/>
@@ -17,7 +17,7 @@
                 </a>
                 <a t-if="record.quotation_count" href="#" title="Quotations" role="button"
                     groups="sales_team.group_sale_salesman" type="object" name="action_redirect_to_quotations"
-                    class="btn-outline-primary rounded-pill me-1 order-2">
+                    class="btn-outline-primary rounded-pill me-1">
                     <span class="badge">
                         <i class="oi oi-fw me-1" data-icon="payments" aria-label="Quotations" role="img"/>
                         <field name="quotation_count"/>
