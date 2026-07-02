@@ -1,7 +1,8 @@
 import { defineMailModels } from "@mail/../tests/mail_test_helpers";
 import { beforeEach, describe, expect, test, waitUntil } from "@odoo/hoot";
-import { click, waitFor } from "@odoo/hoot-dom";
+import { click, press, queryAllAttributes, waitFor } from "@odoo/hoot-dom";
 import { animationFrame } from "@odoo/hoot-mock";
+import { unfoldAllOptionsGroups } from "@html_builder/../tests/helpers";
 import { unmockedOrm } from "@web/../tests/_framework/module_set.hoot";
 import {
     clickSave,
@@ -130,6 +131,31 @@ class Mailing extends models.Model {
                                         <p>Builder</p>
                                     </div>
                                 </section>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `,
+        },
+        {
+            id: 6,
+            display_name: "Social Media",
+            mailing_model_id: 1,
+            body_arch: `
+                <div data_name="Mailing" class="o_layout oe_unremovable oe_unmovable o_empty_theme">
+                    <div class="container o_mail_wrapper o_mail_regular oe_unremovable">
+                        <div class="row mw-100 mx-0">
+                            <div class="col o_mail_no_options o_mail_wrapper_td bg-white oe_structure">
+                                <div class="s_social_media o_not_editable text-start" data-snippet="s_social_media" data-company-id="1" contenteditable="false">
+                                    <span class="s_social_media_links">
+                                        <a data-platform="social_facebook" href="https://www.facebook.com/odoo" aria-label="Facebook">
+                                            <i class="fa fa-facebook fa-stack o_editable_media"/>
+                                        </a>
+                                        <a data-platform="social_twitter" href="https://x.com/Odoo" aria-label="Twitter">
+                                            <i class="fa fa-twitter fa-stack o_editable_media"/>
+                                        </a>
+                                    </span>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -527,5 +553,49 @@ describe("field HTML", () => {
         expect(getPagerValue()).toEqual([1]);
         expect(htmlField.state.activeTheme).toBe("default");
         expect(".o_mass_mailing-builder_sidebar").toHaveCount(0);
+    });
+    test("reorder social medias with keyboard in mass_mailing", async () => {
+        onRpc("res.company", "read", () => [
+            {
+                id: 1,
+                social_facebook: "https://www.facebook.com/odoo",
+                social_twitter: "https://x.com/Odoo",
+            },
+        ]);
+        onRpc("res.company", "has_access", () => true);
+        await mountView({
+            type: "form",
+            resModel: "mailing.mailing",
+            resId: 6,
+            arch: mailViewArch,
+        });
+        // The builder sidebar is only shown in fullscreen.
+        await contains(".o_mass_mailing_can_edit_overlay", { timeout: 3000 }).click();
+        await contains(":iframe .s_social_media", { timeout: 3000 }).click();
+        await waitFor("[data-sortable-platform]", { timeout: 3000 });
+        await unfoldAllOptionsGroups();
+
+        const platformsInPanel = () =>
+            queryAllAttributes("[data-sortable-platform]", "data-sortable-platform");
+        const platformsInSnippet = () =>
+            queryAllAttributes(":iframe .s_social_media_links a", "data-platform");
+        expect(platformsInPanel()).toEqual(["social_facebook", "social_twitter"]);
+        expect(platformsInSnippet()).toEqual(["social_facebook", "social_twitter"]);
+
+        await contains("[data-sortable-platform='social_facebook']").click();
+        await press("ArrowDown");
+        await animationFrame();
+
+        expect(platformsInPanel()).toEqual(["social_twitter", "social_facebook"]);
+        expect(platformsInSnippet()).toEqual(["social_twitter", "social_facebook"]);
+        // The focus follows the moved media.
+        expect("[data-sortable-platform='social_facebook']").toBeFocused();
+
+        // ArrowUp moves it back to the top.
+        await press("ArrowUp");
+        await animationFrame();
+
+        expect(platformsInPanel()).toEqual(["social_facebook", "social_twitter"]);
+        expect(platformsInSnippet()).toEqual(["social_facebook", "social_twitter"]);
     });
 });
