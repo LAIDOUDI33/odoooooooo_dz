@@ -1,5 +1,5 @@
 import { onWebsocketEvent } from "@bus/../tests/mock_websocket";
-import { busService } from "@bus/services/bus_service";
+import { busService } from "@bus/services/bus_plugin";
 import {
     click,
     contains,
