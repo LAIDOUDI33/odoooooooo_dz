@@ -1,4 +1,8 @@
 .o-hb-range {
+    &:not(:has(+ .o-hb-input-field-number)) {
+        width: 100%;
+    }
+
     .popover & {
         --o-hb-range-thumb-color: var(--o-hb-range-thumb-color-popover, #{$o-we-bg-darkest});
     }
