@@ -237,24 +237,20 @@ export class SetUrlAction extends BuilderAction {
     static id = "setUrl";
     setup() {
         this.preview = false;
+        this.getLinkEl = searchSupportedParentLinkEl;
     }
     apply({ editingElement, value }) {
-        const linkEl = searchSupportedParentLinkEl(editingElement);
-        let url = value;
-        if (!url) {
-            // As long as there is no URL, the image is not considered a link.
+        const linkEl = this.getLinkEl(editingElement);
+        // If no URL is provided, removes the href attribute to avoid treating
+        // elements, such as images, as links and to clean up empty links.
+        if (!value) {
             linkEl.removeAttribute("href");
             return;
         }
-        if (!url.startsWith("/") && !url.startsWith("#") && !/^([a-zA-Z]*.):.+$/gm.test(url)) {
-            // We permit every protocol (http:, https:, ftp:, mailto:,...).
-            // If none is explicitly specified, we assume it is a http.
-            url = "http://" + url;
-        }
-        linkEl.setAttribute("href", url);
+        linkEl.setAttribute("href", value);
     }
     getValue({ editingElement }) {
-        const linkEl = searchSupportedParentLinkEl(editingElement);
+        const linkEl = this.getLinkEl(editingElement);
         return linkEl.getAttribute("href");
     }
 }
