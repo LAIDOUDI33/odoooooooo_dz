@@ -130,16 +130,6 @@ class TestExpenseCommon(AccountTestInvoicingCommon):
             create_values.append(value_dict)
         return cls.env['hr.expense'].create(create_values).sorted()
 
-    @classmethod
-    def post_expenses_with_wizard(cls, expenses, journal=None, date=None):
-        action = expenses.action_post()
-        if action:
-            wizard = expenses.env['hr.expense.post.wizard'].with_context(action['context']).browse(action['res_id'])
-            if journal:
-                wizard.employee_journal_id = journal.id
-            wizard.accounting_date = date or fields.Date.context_today(expenses)
-            wizard.action_post_entry()
-
     def get_new_payment(self, expenses, amount):
         """ Helper to create payments """
         ctx = {'active_model': 'account.move', 'active_ids': expenses.account_move_id.ids}
