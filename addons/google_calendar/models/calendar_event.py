@@ -415,4 +415,10 @@ class CalendarEvent(models.Model):
 
     def _should_be_synced(self):
         self.ensure_one()
-        return self.user_can_edit
+        if self.calendar_id:
+            # Only sync if the current user or the calendar owner has sync enabled
+            user_has_sync_enabled = self.calendar_id.calendar_user.google_sync_enabled
+            owner_has_sync_enabled = self.calendar_id.calendar_users.filtered(lambda u: u.access_role == 'owner' and u.google_sync_enabled)
+            if not (user_has_sync_enabled or owner_has_sync_enabled):
+                return False
+        return self.need_sync and self.user_can_edit

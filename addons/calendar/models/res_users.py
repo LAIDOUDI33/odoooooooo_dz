@@ -11,9 +11,9 @@ class ResUsers(models.Model):
     _inherit = 'res.users'
 
     calendar_users = fields.One2many('calendar.calendar.user', 'user_id')
-    calendar_ids = fields.Many2many('calendar.calendar', compute='_compute_calendar_ids')
-    owned_calendar_ids = fields.Many2many('calendar.calendar', compute='_compute_owned_calendar_ids')
-    writable_calendar_ids = fields.Many2many('calendar.calendar', compute='_compute_writeable_calendar_ids')
+    calendar_ids = fields.One2many('calendar.calendar', compute='_compute_calendar_ids', readonly=False)
+    owned_calendar_ids = fields.One2many('calendar.calendar', compute='_compute_owned_calendar_ids')
+    writable_calendar_ids = fields.One2many('calendar.calendar', compute='_compute_writeable_calendar_ids')
     primary_calendar = fields.Many2one('calendar.calendar', compute='_compute_primary_calendar', store=True)
 
     @api.depends('calendar_ids')

@@ -22,7 +22,7 @@
         <field name="arch" type="xml">
             <list string="Calendars" editable="bottom">
                 <field name="name" readonly="0"/>
-                <field name="calendar_default_privacy" widget="badges_selection"/>
+                <field name="calendar_default_privacy" string="Default Privacy" widget="selection"/>
             </list>
         </field>
     </record>

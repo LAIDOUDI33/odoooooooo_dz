@@ -23,7 +23,7 @@ export class AttendeeCalendarFilterSection extends CalendarFilterSection {
     async loadSource(request) {
         const resModel = this.props.model.fields[this.section.fieldName].relation;
         const activeIds = this.section.filters.map((f) => f.value);
-        const domain = [["id", "not in", activeIds], ["user_has_read_access", "=", true]];
+        const domain = [["id", "not in", activeIds], ["user_has_read_access", "=", true], ['is_hidden', '=', false]];
         const records = await this.orm.call(resModel, "name_search", [], {
             name: request,
             operator: "ilike",
