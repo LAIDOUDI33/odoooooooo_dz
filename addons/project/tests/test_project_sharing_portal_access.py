@@ -173,3 +173,82 @@ class TestProjectSharingPortalAccess(TestProjectSharingCommon):
         self.assertTrue(mail_partner, 'A mail should have been sent to the non portal user')
         self.assertIn(f'href="http://localhost:{config["http_port"]}/web/signup', str(mail_partner.body), 'The message link should contain the url to register to the portal')
         self.assertIn('token=', str(mail_partner.body), 'The message link should contain a personalized token to register to the portal')
+<<<<<<< e5d6650c542e44441c7087c729b3b74af3c75fe0
+||||||| 98506b9556261f48f71ecd3f5a3467bdf9c14ef3
+
+
+@tagged('at_install', '-post_install')  # LEGACY at_install
+class TestProjectSharingChatterAccess(TestProjectSharingCommon, HttpCase):
+    @mute_logger('odoo.addons.http_routing.models.ir_http', 'odoo.http')
+    def test_post_chatter_as_portal_user(self):
+        self.project_no_collabo.privacy_visibility = 'portal'
+        message = self.get_project_share_link()
+        share_link = str(message.body.split('href="')[1].split('">')[0])
+        match = search(r"access_token=([^&]+)&amp;pid=([^&]+)&amp;hash=([^&]*)", share_link)
+        access_token, pid, _hash = match.groups()
+
+        res = self.url_open(
+            url="/mail/message/post",
+            data=json.dumps({
+                "params": {
+                    "thread_model": self.task_no_collabo._name,
+                    "thread_id": self.task_no_collabo.id,
+                    "post_data": {'body': '(-b ±√[b²-4ac]) / 2a'},
+                    "token": access_token,
+                    "pid": pid,
+                    "hash": _hash,
+                },
+            }),
+            headers={'Content-Type': 'application/json'},
+        )
+        self.assertEqual(res.status_code, 200)
+
+        self.assertTrue(
+            self.env['mail.message'].sudo().search([
+                ('author_id', '=', self.user_portal.partner_id.id),
+            ])
+        )
+=======
+
+    def test_followers_task_created_by_portal_user(self):
+        """Tests that the auto-subscription system properly add the followers of
+        the parent project when a portal user creates a task
+        """
+        self.project_portal.message_subscribe(self.user_projectmanager.partner_id.ids)
+        task = self.env["project.task"].with_user(self.user_portal).with_context(default_project_id=self.project_portal.id).create({'name': 'Task created by portal_user'})
+        self.assertIn(self.user_portal.partner_id, task.sudo().message_partner_ids)
+        self.assertIn(self.user_projectmanager.partner_id, task.sudo().message_partner_ids)
+
+
+@tagged('at_install', '-post_install')  # LEGACY at_install
+class TestProjectSharingChatterAccess(TestProjectSharingCommon, HttpCase):
+    @mute_logger('odoo.addons.http_routing.models.ir_http', 'odoo.http')
+    def test_post_chatter_as_portal_user(self):
+        self.project_no_collabo.privacy_visibility = 'portal'
+        message = self.get_project_share_link()
+        share_link = str(message.body.split('href="')[1].split('">')[0])
+        match = search(r"access_token=([^&]+)&amp;pid=([^&]+)&amp;hash=([^&]*)", share_link)
+        access_token, pid, _hash = match.groups()
+
+        res = self.url_open(
+            url="/mail/message/post",
+            data=json.dumps({
+                "params": {
+                    "thread_model": self.task_no_collabo._name,
+                    "thread_id": self.task_no_collabo.id,
+                    "post_data": {'body': '(-b ±√[b²-4ac]) / 2a'},
+                    "token": access_token,
+                    "pid": pid,
+                    "hash": _hash,
+                },
+            }),
+            headers={'Content-Type': 'application/json'},
+        )
+        self.assertEqual(res.status_code, 200)
+
+        self.assertTrue(
+            self.env['mail.message'].sudo().search([
+                ('author_id', '=', self.user_portal.partner_id.id),
+            ])
+        )
+>>>>>>> f145b58cb4caa701c18704abf3e2efee70812c9e
