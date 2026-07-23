@@ -6442,6 +6442,7 @@ class TestStockMove(TestStockCommon):
         """
         self.env['stock.quant']._update_available_quantity(self.productA, self.stock_location, 5)
         # Create two moves using the all available quantity and reserve them
+<<<<<<< a4a94d5cbe31350a14a597280f1535ad524faf91
         move_1, move_2 = self.env['stock.move'].create([{
             'product_id': self.productA.id,
             'product_uom_qty': qty,
@@ -6451,6 +6452,28 @@ class TestStockMove(TestStockCommon):
         } for qty in [2, 3]])
         (move_1 | move_2)._action_confirm()
         (move_1 | move_2)._action_assign()
+||||||| 942d3892c33e7ccdcfec260c3da37095069b699e
+        move_1, move_2 = self.env['stock.move'].create([{
+            'product_id': self.productA.id,
+            'product_uom_qty': qty,
+            'product_uom': self.productA.uom_id.id,
+            'location_id': self.stock_location.id,
+            'location_dest_id': self.customer_location.id,
+        } for qty in [2, 3]])
+        (move_1 | move_2)._action_confirm()
+        (move_1 | move_2)._action_assign()
+=======
+        with freeze_time(fields.Datetime.now()):
+            move_1, move_2 = self.env['stock.move'].create([{
+                'product_id': self.productA.id,
+                'product_uom_qty': qty,
+                'product_uom': self.productA.uom_id.id,
+                'location_id': self.stock_location.id,
+                'location_dest_id': self.customer_location.id,
+            } for qty in [2, 3]])
+            (move_1 | move_2)._action_confirm()
+            (move_1 | move_2)._action_assign()
+>>>>>>> 5a5fbcf601126bc153567e9ec5f135517db0e78f
 
         self.assertEqual(move_1.date, move_2.date)
         self.assertEqual(move_1.state, 'assigned')
