@@ -82,11 +82,13 @@ registry.category('website_custom_menus').add('website.menu_edit_menu', {
         && env.services.website.isDesigner
         && !env.services.website.currentWebsite.metadata.translatable,
 });
+registry.category('website.should_display_seo').add('seo_test_fn', (env) => env.services.website.currentWebsite
+        && env.services.website.isRestrictedEditor
+        && !!env.services.website.currentWebsite.metadata.canOptimizeSeo
+);
 registry.category('website_custom_menus').add('website.menu_optimize_seo', {
     Component: OptimizeSEODialog,
-    isDisplayed: (env) => env.services.website.currentWebsite
-        && env.services.website.isRestrictedEditor
-        && !!env.services.website.currentWebsite.metadata.canOptimizeSeo,
+    isDisplayed: (env) => registry.category("website.should_display_seo").getAll().every((fn) => fn(env)),
 });
 registry.category('website_custom_menus').add('website.menu_ace_editor', {
     openWidget: (services) => services.website.context.showResourceEditor = true,
