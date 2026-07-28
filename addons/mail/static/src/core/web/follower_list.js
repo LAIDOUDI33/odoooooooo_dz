@@ -13,13 +13,15 @@ import { DropdownItem } from "@web/core/dropdown/dropdown_item";
 import { DropdownState } from "@web/core/dropdown/dropdown_hooks";
 import { Follower } from "@mail/core/web/follower";
 import { FollowerSubtypeDialog } from "@mail/core/web/follower_subtype_dialog";
-import { useVisible } from "@mail/utils/common/hooks";
+import { SearchInput } from "@mail/core/common/search_input";
+import { useSearch, useVisible } from "@mail/utils/common/hooks";
 
+const DEFAULT_SEARCH_THRESHOLD = 20;
 let nextId = 0;
 
 export class FollowerList extends Component {
     static template = "mail.FollowerList";
-    static components = { DropdownItem, Follower };
+    static components = { DropdownItem, Follower, SearchInput };
 
     loadMoreRef = signal.ref();
     scope = useScope();
@@ -38,13 +40,34 @@ export class FollowerList extends Component {
             id: ++nextId,
             thread: this.props.thread,
         });
+        this.search = useSearch({
+            fetch: async (term) => {
+                await this.followerListView.loadFollowers({
+                    abortSignal: this.scope.abortSignal,
+                    reset: true,
+                    searchTerm: term,
+                });
+                return term ? this.followerListView.followers.length > 0 : undefined;
+            },
+            isActive: () => true,
+        });
         useVisible(this.loadMoreRef, (isVisible) => {
             if (isVisible) {
-                this.followerListView.loadFollowers({ abortSignal: this.scope.abortSignal });
+                this.followerListView.loadFollowers({
+                    abortSignal: this.scope.abortSignal,
+                    searchTerm: this.search.searchTerm,
+                });
             }
         });
         onWillStart(({ abortSignal }) => this.followerListView.loadFollowers({ abortSignal }));
         onWillDestroy(() => this.followerListView.delete());
+    }
+
+    get canSearchFollowers() {
+        const otherFollowersCount = this.props.thread.selfFollower
+            ? this.props.thread.followersCount - 1
+            : this.props.thread.followersCount;
+        return otherFollowersCount > DEFAULT_SEARCH_THRESHOLD;
     }
 
     onClickAddFollowers() {
