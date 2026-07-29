@@ -30,28 +30,30 @@ class PaypalOnboardingController(Controller):
         action = self.env.ref("payment.action_payment_provider")
         redirect_url = f"/odoo/action-{action.id}/{provider_id}"
         params = {
-            "partnerId": const.PARTNER_CREDENTIALS["partner_id"],
+            "partnerId": const.ONBOARDING_REFERENCE["partner_id"],
             "product": "ppcp",
             "secondaryProducts": "payment_methods,advanced_vaulting",
             "capabilities": "apple_pay,google_pay,paypal_wallet_vaulting_advanced",
             "features": "payment,refund,access_merchant_information,billing_agreement,vault",
             "integrationType": "FO",
-            "partnerClientId": const.PARTNER_CREDENTIALS["partner_client_id"],
+            "partnerClientId": const.ONBOARDING_REFERENCE["partner_client_id"],
             "partnerLogoUrl": f"{base_url}{'/web/static/img/odoo_logo.svg'}",
             "returnToPartnerUrl": f"{base_url}{redirect_url}",
             "sellerNonce": provider.paypal_seller_nonce,
         }
 
         if provider.is_live:
-            paypal_base_url = "https://www.paypal.com"
+            paypal_merchant_url = "https://www.paypal.com"
         else:
-            paypal_base_url = "https://www.sandbox.paypal.com"
+            paypal_merchant_url = "https://www.sandbox.paypal.com"
 
-        url_endpoint = f"{paypal_base_url}/bizsignup/partner/entry"
+        url_endpoint = f"{paypal_merchant_url}/bizsignup/partner/entry"
         paypal_url = f"{url_endpoint}?{urlencode(params)}"
-        partner_js_url = f"{paypal_base_url}/webapps/merchantboarding/js/lib/lightbox/partner.js"
+        partner_sdk_url = (
+            f"{paypal_merchant_url}/webapps/merchantboarding/js/lib/lightbox/partner.js"
+        )
 
-        return {"paypal_url": paypal_url, "partner_js_url": partner_js_url}
+        return {"paypal_url": paypal_url, "partner_sdk_url": partner_sdk_url}
 
     @route(_oauth_return_url, type="jsonrpc", auth="user")
     def paypal_return_from_authorization(self, auth_code=None, shared_id=None, provider_id=None):
@@ -78,7 +80,7 @@ class PaypalOnboardingController(Controller):
             onboarding_token = provider._paypal_request_onboarding_token(auth_code, shared_id)
             response_content = provider._send_api_request(
                 "GET",
-                f"/v1/customer/partners/{const.PARTNER_CREDENTIALS['partner_id']}/merchant-integrations/credentials",
+                f"/v1/customer/partners/{const.ONBOARDING_REFERENCE['partner_id']}/merchant-integrations/credentials",
                 paypal_onboarding_access_token=onboarding_token,
             )
         except ValidationError as e:
