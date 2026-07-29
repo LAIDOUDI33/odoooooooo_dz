@@ -1144,6 +1144,14 @@ class CalendarEvent(models.Model):
             )
         return operations
 
+    def _track_log_get_default_subtype(self, track_init_values):
+        self.ensure_one()
+        if 'start' in track_init_values or 'stop' in track_init_values:
+            return self.env.ref('calendar.mt_calendar_event_date')
+        elif 'location' in track_init_values:
+            return self.env.ref('calendar.mt_calendar_event_location')
+        return super()._track_log_get_default_subtype(track_init_values)
+
     def _attendees_values(self, partner_commands):
         """
         :param partner_commands: ORM commands for partner_id field (0 and 1 commands not supported)
