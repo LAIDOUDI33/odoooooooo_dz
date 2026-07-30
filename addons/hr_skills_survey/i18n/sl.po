@@ -21,6 +21,31 @@ msgstr ""
 "n%100==4 ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_skills_survey
+msgid ""
+"\n"
+"Certification and Skills for HR\n"
+"===============================\n"
+"\n"
+"This module adds certification to resume for employees.\n"
+msgstr ""
+"\n"
+"Certificiranje in spretnosti za kadrovsko službo\n"
+"===============================\n"
+"\n"
+"Ta modul dodaja certifikat v življenjepis za zaposlene.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_skills_survey
+msgid "Add certification to resume of your employees"
+msgstr "Dodajte certifikat v življenjepis svojih zaposlenih"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_skills_survey
+msgid "Skills Certification"
+msgstr "Certifikat o znanjih in spretnostih"
+
 #. module: hr_skills_survey
 #. odoo-python
 #: code:addons/hr_skills_survey/models/hr_resume_line.py:0

@@ -20,6 +20,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_payment_iyzico
+msgid "A payment provider covering Turkey."
+msgstr "Um provedor de pagamentos que cobre a Turquia."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_payment_iyzico
+msgid "Payment Provider: Iyzico"
+msgstr "Provedor de pagamentos: Iyzico"
+
 #. module: payment_iyzico
 #: model_terms:ir.ui.view,arch_db:payment_iyzico.payment_provider_form
 msgid "API Key"

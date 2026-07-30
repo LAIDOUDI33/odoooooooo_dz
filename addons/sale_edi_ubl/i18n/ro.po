@@ -21,6 +21,34 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_edi_ubl
+msgid ""
+"\n"
+"Electronic ordering module\n"
+"===========================\n"
+"\n"
+"Allows to import formats: UBL Bis 3.\n"
+"When uploading or pasting Files in order list view with order related data "
+"inside XML file or PDF\n"
+"File with embedded xml data will allow seller to retrieve Order data from "
+"Files.\n"
+msgstr ""
+"\n"
+"Modul de comandă electronică\n"
+"===========================\n"
+"\n"
+"Permite importul formatelor: UBL Bis 3.\n"
+"La încărcarea sau lipirea fișierelor în lista de comenzi, dacă datele de "
+"comandă sunt în fișierul XML sau PDF\n"
+"cu date XML încorporate, vânzătorul poate prelua datele comenzii din "
+"fișiere.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_edi_ubl
+msgid "Import electronic orders with UBL"
+msgstr "Importă comenzi electronice cu UBL"
+
 #. module: sale_edi_ubl
 #. odoo-python
 #: code:addons/sale_edi_ubl/models/sale_edi_xml_ubl_bis3.py:0

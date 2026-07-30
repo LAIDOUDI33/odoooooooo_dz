@@ -23,6 +23,27 @@ msgstr ""
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_customer
+msgid ""
+"\n"
+"Publish your customers as business references on your website to attract new "
+"potential prospects.\n"
+msgstr ""
+"\n"
+"Опубликуйте своих клиентов в качестве деловых рекомендаций на вашем сайте, "
+"чтобы привлечь новых потенциальных клиентов.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_customer
+msgid "Customer References"
+msgstr "Ссылки на клиентов"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_customer
+msgid "Publish your customer references"
+msgstr "Публикуйте отзывы своих клиентов"
+
 #. module: website_customer
 #: model_terms:ir.ui.view,arch_db:website_customer.index
 msgid ""

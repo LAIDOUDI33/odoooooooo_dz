@@ -26,6 +26,18 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_event_exhibitor
+#, fuzzy
+msgid "Event Exhibitors"
+msgstr "Tadbir ko‘rgazmachilari"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_event_exhibitor
+#, fuzzy
+msgid "Event: manage sponsors and exhibitors"
+msgstr "Tadbir: homiylar va ko‘rgazmachilarni boshqarish"
+
 #. module: website_event_exhibitor
 #. odoo-javascript
 #: code:addons/website_event_exhibitor/static/src/components/exhibitor_connect_closed_dialog/exhibitor_connect_closed_dialog.xml:0

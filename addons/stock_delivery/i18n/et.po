@@ -20,6 +20,28 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_stock_delivery
+msgid ""
+"\n"
+"Allows you to add delivery methods in pickings.\n"
+"===============================================\n"
+"\n"
+"When creating invoices from picking, the system is able to add and compute "
+"the shipping line.\n"
+msgstr ""
+"\n"
+"Võimaldab lisada tarneviise korjetele\n"
+"===============================================\n"
+"\n"
+"Kui luua arvet korjest, siis süsteem on võimeline lisama ja arvutama "
+"tarnerea.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_stock_delivery
+msgid "Delivery - Stock"
+msgstr "Kohaletoimetamine - Ladu"
+
 #. module: stock_delivery
 #. odoo-python
 #: code:addons/stock_delivery/models/sale_order.py:0

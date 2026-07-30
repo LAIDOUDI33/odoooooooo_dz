@@ -20,6 +20,28 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_social_media
+msgid ""
+"\n"
+"The purpose of this technical module is to provide a front for\n"
+"social media configuration for any other module that might need it.\n"
+msgstr ""
+"\n"
+"Tujuan modul teknis ini untuk menyediakan tampilan untuk\n"
+"konfigurasi sosmed untuk modul lain apapun yang mungkin membutuhkannya.\n"
+
+#. module: social_media
+#: model:ir.module.module,shortdesc:base.module_social_media
+#: model_terms:ir.ui.view,arch_db:social_media.view_company_form_inherit_social_media
+msgid "Social Media"
+msgstr "Media sosial"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_social_media
+msgid "Social media connectors for company settings."
+msgstr "Konektor sosmed untuk pengaturan perusahaan."
+
 #. module: social_media
 #: model:ir.model,name:social_media.model_res_company
 msgid "Company"
@@ -59,11 +81,6 @@ msgstr "Akun Instagram"
 #: model:ir.model.fields,field_description:social_media.field_res_company__social_linkedin
 msgid "LinkedIn Account"
 msgstr "Akun LinkedIn"
-
-#. module: social_media
-#: model_terms:ir.ui.view,arch_db:social_media.view_company_form_inherit_social_media
-msgid "Social Media"
-msgstr "Media sosial"
 
 #. module: social_media
 #: model:ir.model.fields,field_description:social_media.field_res_company__social_tiktok

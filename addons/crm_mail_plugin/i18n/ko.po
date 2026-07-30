@@ -20,6 +20,21 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_crm_mail_plugin
+msgid "CRM Mail Plugin"
+msgstr "CRM 메일 플러그인"
+
+#. module: base
+#: model:ir.module.module,description:base.module_crm_mail_plugin
+#: model:ir.module.module,summary:base.module_crm_mail_plugin
+msgid ""
+"Turn emails received in your mailbox into leads and log their content as "
+"internal notes."
+msgstr ""
+"메일함으로 수신된 이메일을 영업제안으로 전환하고 그 내용은 내부 메모로 "
+"기록합니다."
+
 #. module: crm_mail_plugin
 #. odoo-python
 #: code:addons/crm_mail_plugin/controllers/mail_plugin.py:0

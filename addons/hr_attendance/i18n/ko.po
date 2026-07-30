@@ -25,6 +25,41 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_attendance
+msgid ""
+"\n"
+"This module aims to manage employee's attendances.\n"
+"==================================================\n"
+"\n"
+"Keeps account of the attendances of the employees on the basis of the\n"
+"actions(Check in/Check out) performed by them.\n"
+msgstr ""
+"\n"
+"이 모듈은 직원의 참석 관리를 목적으로 합니다.\n"
+"==================================================\n"
+"\n"
+"직원이 수행한 활동(체크인/체크아웃)에 따라\n"
+"직원의 출석을 계속 기록합니다.\n"
+
+#. module: hr_attendance
+#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_action
+#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_reporting
+#: model:ir.module.module,shortdesc:base.module_hr_attendance
+#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_attendance_reporting
+#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_root
+#: model:res.groups.privilege,name:hr_attendance.res_groups_privilege_attendances
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_employee_calendar_view
+#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_department_view_kanban
+#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
+msgid "Attendances"
+msgstr "근태 관리"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_attendance
+msgid "Track employee attendance"
+msgstr "직원 출석 추적"
+
 #. module: hr_attendance
 #. odoo-python
 #: code:addons/hr_attendance/models/hr_attendance.py:0
@@ -457,18 +492,6 @@ msgstr "근태: 직원 자동 체크아웃"
 #: model:ir.actions.server,name:hr_attendance.hr_attendance_absence_cron_ir_actions_server
 msgid "Attendance: Detect Absences for employees"
 msgstr "근태: 직원 결근 파악"
-
-#. module: hr_attendance
-#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_action
-#: model:ir.actions.act_window,name:hr_attendance.hr_attendance_reporting
-#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_attendance_reporting
-#: model:ir.ui.menu,name:hr_attendance.menu_hr_attendance_root
-#: model:res.groups.privilege,name:hr_attendance.res_groups_privilege_attendances
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_attendance_employee_calendar_view
-#: model_terms:ir.ui.view,arch_db:hr_attendance.hr_department_view_kanban
-#: model_terms:ir.ui.view,arch_db:hr_attendance.res_config_settings_view_form
-msgid "Attendances"
-msgstr "근태 관리"
 
 #. module: hr_attendance
 #. odoo-python

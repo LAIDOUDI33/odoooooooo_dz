@@ -21,6 +21,17 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_recruitment_sms
+#: model:ir.module.module,summary:base.module_hr_recruitment_sms
+msgid "Mass mailing sms to job applicants"
+msgstr "Trimitere în masă de SMS-uri către candidații la joburi"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_recruitment_sms
+msgid "Recruitment - SMS"
+msgstr "Recrutare - SMS"
+
 #. module: hr_recruitment_sms
 #: model:ir.model,name:hr_recruitment_sms.model_hr_applicant
 msgid "Applicant"

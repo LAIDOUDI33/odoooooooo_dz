@@ -16,6 +16,16 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_es_pos
+msgid "[Deprecated] Spain - Point of Sale"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_l10n_es_pos
+msgid "Spanish localization for Point of Sale"
+msgstr "Localización española para el punto de venta"
+
 #. module: l10n_es_pos
 #: model:ir.model,name:l10n_es_pos.model_res_company
 msgid "Company"

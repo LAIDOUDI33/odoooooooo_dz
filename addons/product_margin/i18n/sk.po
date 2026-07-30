@@ -25,6 +25,30 @@ msgstr ""
 "n >= 2 && n <= 4 ? 1 : n % 1 != 0 ? 2: 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_product_margin
+msgid ""
+"\n"
+"Adds a reporting menu in products that computes sales, purchases, margins "
+"and other interesting indicators based on invoices.\n"
+"=============================================================================================================================\n"
+"\n"
+"The wizard to launch the report has several options to help you get the data "
+"you need.\n"
+msgstr ""
+"\n"
+"Pridá menu hlásenia k výrobkom ktoré počíta predaje, nákupy, marže a ďalšie "
+"zaujímavé ukazovateľe založené na faktúrach.\n"
+"=============================================================================================================================\n"
+"\n"
+"Sprievodca pre spustenie hlásenia má niekoľko možností ktoré vám pomôžu "
+"získať potrebné údaje.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_product_margin
+msgid "Margins by Products"
+msgstr "Produktové marže"
+
 #. module: product_margin
 #: model:ir.model.fields,field_description:product_margin.field_product_product__purchase_num_invoiced
 msgid "# Invoiced in Purchase"

@@ -15,6 +15,11 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mrp_repair
+msgid "Mrp Repairs"
+msgstr ""
+
 #. module: mrp_repair
 #: model:ir.model.fields,field_description:mrp_repair.field_repair_order__production_count
 msgid "Count of MOs generated"

@@ -25,6 +25,41 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_forum
+msgid ""
+"\n"
+"Ask questions, get answers, no distractions\n"
+msgstr ""
+"\n"
+"Stellen Sie Fragen, erhalten Sie Antworten, ohne Umwege\n"
+
+#. module: website_forum
+#. odoo-python
+#: code:addons/website_forum/controllers/website_forum.py:0
+#: code:addons/website_forum/models/forum_forum.py:0
+#: code:addons/website_forum/models/website.py:0
+#: model:ir.actions.act_url,name:website_forum.action_open_forum
+#: model:ir.model,name:website_forum.model_forum_forum
+#: model:ir.model.fields,field_description:website_forum.field_forum_post__forum_id
+#: model:ir.model.fields,field_description:website_forum.field_forum_post_comment__forum_id
+#: model:ir.model.fields,field_description:website_forum.field_forum_post_vote__forum_id
+#: model:ir.model.fields,field_description:website_forum.field_forum_tag__forum_id
+#: model:ir.module.module,shortdesc:base.module_website_forum
+#: model:ir.ui.menu,name:website_forum.menu_website_forum_global
+#: model:website.menu,name:website_forum.menu_website_forums
+#: model_terms:ir.ui.view,arch_db:website_forum.forum_forum_view_form
+#: model_terms:ir.ui.view,arch_db:website_forum.forum_forum_view_search
+#: model_terms:ir.ui.view,arch_db:website_forum.forum_post_view_search
+#: model_terms:ir.ui.view,arch_db:website_forum.gamification_karma_tracking_view_search
+msgid "Forum"
+msgstr "Forum"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_forum
+msgid "Manage a forum with FAQ and Q&A"
+msgstr "Ein Forum mit FAQ und F&A verwalten"
+
 #. module: website_forum
 #. odoo-javascript
 #: code:addons/website_forum/static/src/interactions/website_forum.js:0
@@ -1992,26 +2027,6 @@ msgstr ""
 "Antwort kann insgesamt maximal 200 Punkte pro Tag erhalten. Die nachfolgende "
 "Tabelle stellt die verschiedenen Moderationsaufgaben und die dafür "
 "notwendigen Punkte dar."
-
-#. module: website_forum
-#. odoo-python
-#: code:addons/website_forum/controllers/website_forum.py:0
-#: code:addons/website_forum/models/forum_forum.py:0
-#: code:addons/website_forum/models/website.py:0
-#: model:ir.actions.act_url,name:website_forum.action_open_forum
-#: model:ir.model,name:website_forum.model_forum_forum
-#: model:ir.model.fields,field_description:website_forum.field_forum_post__forum_id
-#: model:ir.model.fields,field_description:website_forum.field_forum_post_comment__forum_id
-#: model:ir.model.fields,field_description:website_forum.field_forum_post_vote__forum_id
-#: model:ir.model.fields,field_description:website_forum.field_forum_tag__forum_id
-#: model:ir.ui.menu,name:website_forum.menu_website_forum_global
-#: model:website.menu,name:website_forum.menu_website_forums
-#: model_terms:ir.ui.view,arch_db:website_forum.forum_forum_view_form
-#: model_terms:ir.ui.view,arch_db:website_forum.forum_forum_view_search
-#: model_terms:ir.ui.view,arch_db:website_forum.forum_post_view_search
-#: model_terms:ir.ui.view,arch_db:website_forum.gamification_karma_tracking_view_search
-msgid "Forum"
-msgstr "Forum"
 
 #. module: website_forum
 #: model:ir.model.fields,field_description:website_forum.field_website__forum_count

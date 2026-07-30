@@ -20,6 +20,17 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_sms
+msgid "Project - SMS"
+msgstr "프로젝트 - SMS"
+
+#. module: base
+#: model:ir.module.module,description:base.module_project_sms
+#: model:ir.module.module,summary:base.module_project_sms
+msgid "Send text messages when project/task stage move"
+msgstr "프로젝트/작업 단계 이동 시 문자 메시지 발송"
+
 #. module: project_sms
 #: model:ir.model,website_form_label:project_sms.model_project_task
 msgid "Create a Task"

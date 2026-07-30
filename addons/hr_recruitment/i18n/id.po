@@ -26,6 +26,120 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_recruitment
+msgid ""
+"Manage Recruitment and Job applications\n"
+"---------------------------------------\n"
+"\n"
+"Publish, promote and organize your job offers with the Odoo\n"
+"<a href=\"https://www.odoo.com/app/recruitment\">Open Source Recruitment "
+"Application</a>.\n"
+"\n"
+"Organize your job board, promote your job announces and keep track of\n"
+"application submissions easily. Follow every applicant and build up a "
+"database\n"
+"of skills and profiles with indexed documents.\n"
+"\n"
+"Post Your Jobs on Best Job Boards\n"
+"---------------------------------\n"
+"\n"
+"Connect automatically to most famous job board websites; linkedIn, Monster,\n"
+"Craigslist, ... Every job position has a new email address automatically\n"
+"assigned to route applications automatically to the right job position.\n"
+"\n"
+"Whether applicants contact you by email or using an online form, you get "
+"all\n"
+"the data indexed automatically (resumes, motivation letter) and you can "
+"answer\n"
+"in just a click, reusing templates of answers.\n"
+"\n"
+"Customize Your Recruitment Process\n"
+"----------------------------------\n"
+"\n"
+"Use the kanban view and customize the steps of your recruitments process;\n"
+"pre-qualification, first interview, second interview, negociaiton, ...\n"
+"\n"
+"Get accurate statistics on your recruitment pipeline. Get reports to "
+"compare\n"
+"the performance of your different investments on external job boards.\n"
+"\n"
+"Streamline Your Recruitment Process\n"
+"-----------------------------------\n"
+"\n"
+"Follow applicants in your recruitment process with the smart kanban view. "
+"Save\n"
+"time by automating some communications with email templates.\n"
+"\n"
+"Documents like resumes and motivation letters are indexed automatically,\n"
+"allowing you to easily find for specific skills and build up a database of\n"
+"profiles.\n"
+msgstr ""
+"Kelola Rekrutmen dan Pelamar Kerja\n"
+"---------------------------------------\n"
+"\n"
+"Publikasikan, promosikan, dan atur tawaran kerja Anda dengan Odoo\n"
+"<a href=\"https://www.odoo.com/app/recruitment\">Open Source Recruitment "
+"Application</a>.\n"
+"\n"
+"Atur lowongan kerja Anda, promosikan lowongan kosong Anda dan lacak\n"
+"aplikasi pelamar dengan mudah. Ikuti setiap pelamar dan buat database\n"
+"keterampilan dan profil dengan dokumen yang diindeks.\n"
+"\n"
+"Post Lowongan Anda pada Papan Lowongan Kerja Terbaik\n"
+"---------------------------------\n"
+"\n"
+"Konek otomatis ke website papan lowongan kerja paling terkenal; linkedIn, "
+"Monster,  \n"
+"Craigslist, ... setiap lowongan kerja memiliki alamat email yang secara "
+"otomatis\n"
+"ditetapkan untuk mengalihkan semua lamaran secara otomatis ke posisi yang "
+"tepat.\n"
+"\n"
+"Anda akan menerima semua data terindeks secara otomatis (resume, surat "
+"motivasi), tidak peduli apakah pelamar mengontak Anda melalui email atau "
+"formulir online,\n"
+"dan Anda dapat menjawab\n"
+"hanya dengan satu klik, menggunakan templat jawaban.\n"
+"\n"
+"Kustomisasi Proses Rekrutmen Anda\n"
+"----------------------------------\n"
+"\n"
+"Gunakan tampilan kanban dan kustomisasi langkah-langkah dari proses "
+"rekrutmen;\n"
+"pre-sertifikasi, wawancara pertama, wawancara kedua, negosiasi, ...\n"
+"\n"
+"Dapatkan statistik akurat pada pipeline rekrutmen Anda. Dapatkan laporan "
+"untuk membandingkan\n"
+"performa dari investasi-investasi berbeda Anda pada papan lowongan kerja "
+"eksternal.\n"
+"\n"
+"Memudahkan Proses Rekrutmen Anda\n"
+"-----------------------------------\n"
+"\n"
+"Ikuti pelamar di proses rekrutmen Anda dengan tampilan cerdas kanban. Hemat\n"
+"waktu dengan mengotomatisasi beberapa komunikasi dengan templat email.\n"
+"\n"
+"Dokumen seperti resume dan surat motivasi akan diindeks secara otomatis,\n"
+"memungkinkan Anda untuk dengan mudah mencari keterampilan spesifik dan "
+"membuat database\n"
+"profil.\n"
+
+#. module: hr_recruitment
+#: model:ir.module.module,shortdesc:base.module_hr_recruitment
+#: model:ir.ui.menu,name:hr_recruitment.menu_hr_recruitment_root
+#: model:res.groups.privilege,name:hr_recruitment.res_groups_privilege_recruitment
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.hr_department_view_kanban
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.res_config_settings_view_form
+msgid "Recruitment"
+msgstr "Perekrutan"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_recruitment
+msgid "Track your recruitment pipeline"
+msgstr "Lacak pipeline rekrutmen"
+
 #. module: hr_recruitment
 #: model:ir.model.fields,field_description:hr_recruitment.field_hr_talent_pool__no_of_talents
 msgid "# Talents"
@@ -3031,15 +3145,6 @@ msgstr "Recruiter"
 #: model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant__recruiter_email
 msgid "Recruiter Work Email"
 msgstr ""
-
-#. module: hr_recruitment
-#: model:ir.ui.menu,name:hr_recruitment.menu_hr_recruitment_root
-#: model:res.groups.privilege,name:hr_recruitment.res_groups_privilege_recruitment
-#: model_terms:ir.ui.view,arch_db:hr_recruitment.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:hr_recruitment.hr_department_view_kanban
-#: model_terms:ir.ui.view,arch_db:hr_recruitment.res_config_settings_view_form
-msgid "Recruitment"
-msgstr "Perekrutan"
 
 #. module: hr_recruitment
 #: model:ir.actions.act_window,name:hr_recruitment.hr_job_stage_act

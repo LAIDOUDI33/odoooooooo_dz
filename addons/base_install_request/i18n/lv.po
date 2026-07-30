@@ -21,6 +21,19 @@ msgstr ""
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_base_install_request
+msgid ""
+"\n"
+"Allow internal users requesting a module installation\n"
+"=====================================================\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_base_install_request
+msgid "Base - Module Install Request"
+msgstr "Pamats - Moduļa uzstādīšanas pieprasījums"
+
 #. module: base_install_request
 #: model_terms:ir.ui.view,arch_db:base_install_request.mail_installation_request_template
 msgid ""

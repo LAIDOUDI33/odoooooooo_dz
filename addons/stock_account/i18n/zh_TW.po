@@ -25,6 +25,49 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_stock_account
+msgid ""
+"\n"
+"WMS Accounting module\n"
+"======================\n"
+"This module makes the link between the 'stock' and 'account' modules and "
+"allows you to create accounting entries to value your stock movements\n"
+"\n"
+"Key Features\n"
+"------------\n"
+"* Stock Valuation (periodical or automatic)\n"
+"* Invoice from Picking\n"
+"\n"
+"Dashboard / Reports for Warehouse Management includes:\n"
+"------------------------------------------------------\n"
+"* Stock Inventory Value at given date (support dates in the past)\n"
+msgstr ""
+"\n"
+"WMS會計模組\n"
+"====================== \n"
+"這個模組是「庫存」和「會計」模組之間的連接，允許您建立會計分錄來對庫存運動進"
+"行計價\n"
+"\n"
+"關鍵特徵\n"
+"------------ \n"
+"*庫存計價(定期或自動)\n"
+"*從揀貨開立憑單\n"
+"\n"
+"倉庫管理儀表板/報表包括:\n"
+"------------------------------------------------------ \n"
+"*對給定的日期(在過去的日期)的庫存計價\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_stock_account
+msgid "Inventory, Logistic, Valuation, Accounting"
+msgstr "庫存，物流，計價，會計"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_stock_account
+msgid "WMS Accounting"
+msgstr "WMS會計"
+
 #. module: stock_account
 #. odoo-python
 #: code:addons/stock_account/models/stock_quant.py:0

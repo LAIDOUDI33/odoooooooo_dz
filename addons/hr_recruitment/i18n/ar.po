@@ -28,6 +28,116 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_recruitment
+msgid ""
+"Manage Recruitment and Job applications\n"
+"---------------------------------------\n"
+"\n"
+"Publish, promote and organize your job offers with the Odoo\n"
+"<a href=\"https://www.odoo.com/app/recruitment\">Open Source Recruitment "
+"Application</a>.\n"
+"\n"
+"Organize your job board, promote your job announces and keep track of\n"
+"application submissions easily. Follow every applicant and build up a "
+"database\n"
+"of skills and profiles with indexed documents.\n"
+"\n"
+"Post Your Jobs on Best Job Boards\n"
+"---------------------------------\n"
+"\n"
+"Connect automatically to most famous job board websites; linkedIn, Monster,\n"
+"Craigslist, ... Every job position has a new email address automatically\n"
+"assigned to route applications automatically to the right job position.\n"
+"\n"
+"Whether applicants contact you by email or using an online form, you get "
+"all\n"
+"the data indexed automatically (resumes, motivation letter) and you can "
+"answer\n"
+"in just a click, reusing templates of answers.\n"
+"\n"
+"Customize Your Recruitment Process\n"
+"----------------------------------\n"
+"\n"
+"Use the kanban view and customize the steps of your recruitments process;\n"
+"pre-qualification, first interview, second interview, negociaiton, ...\n"
+"\n"
+"Get accurate statistics on your recruitment pipeline. Get reports to "
+"compare\n"
+"the performance of your different investments on external job boards.\n"
+"\n"
+"Streamline Your Recruitment Process\n"
+"-----------------------------------\n"
+"\n"
+"Follow applicants in your recruitment process with the smart kanban view. "
+"Save\n"
+"time by automating some communications with email templates.\n"
+"\n"
+"Documents like resumes and motivation letters are indexed automatically,\n"
+"allowing you to easily find for specific skills and build up a database of\n"
+"profiles.\n"
+msgstr ""
+"قم بإدارة عمليات التوظيف والتقدم للوظائف\n"
+"---------------------------------------\n"
+"\n"
+"تمكن من نشر وتنظيم والترويج لعروض العمل الخاصة بك باستخدام نظام أودو\n"
+"<a href=\"https://www.odoo.com/app/recruitment\">تطبيق التوظيف مفتوح المصدر</"
+"a>.\n"
+"\n"
+"نظم موقع التوظيف الخاص بك والترويج لعروض العمل ومتابعة\n"
+"عمليات التقدم للوظائف بكل سهولة. تمكن من متابعة كل متقدم للوظيفة وبناء قاعدة "
+"بيانات\n"
+"من المهارات والملفات التعريفية، مع مستندات مفهرسة.\n"
+"\n"
+"انشر وظائفك على أفضل مواقع التوظيف\n"
+"---------------------------------\n"
+"\n"
+"تمكن من التوصيل تلقائياً مع أشهر مواقع التوظيف؛ مثل LinkedIn، Monster،\n"
+"Craigslist, ... لكل منصب عمل بريد إلكتروني جديد\n"
+"يتم تعيينه لتسيير التقديمات للوظيفة تلقائياً إلى المنصب الوظيفي المناسب.\n"
+"\n"
+"سواءً تواصل معك المتقدمون للوظيفة عن طريق البريد الإلكتروني أو الاستمارة عبر "
+"الإنترنت، ستحصل\n"
+"على البيانات المفهرسة تلقائياً (السير الذاتية، الرسائل التحفيزية) وبوسعك "
+"الإجابة\n"
+"بضغطة زر، عن طريق إعادة استخدام قوالب الإجابات.\n"
+"\n"
+"قم بتخصيص عملية التوظيف\n"
+"----------------------------------\n"
+"\n"
+"استخدم طريقة عرض كانبان وقم بتخصيص خطوات عملية توظيفك؛\n"
+"التأهيل المبدئي، المقابلة الأولى، المقابلة الثانية، المفاوضة، ...\n"
+"\n"
+"احصل على إحصائيات دقيقة في مخطط سير عمل التوظيف لديك. احصل على التقارير "
+"لمقارنة\n"
+"أداء استثماراتك المختلفة في مواقع التوظيف الخارجية.\n"
+"\n"
+"بسّط عملية التوظيف لديك\n"
+"-----------------------------------\n"
+"\n"
+"قم بمتابعة المتقدمين للوظيفة في عملية التوظيف باستخدام طريقة عرض كانبان "
+"الذكية. وفّر\n"
+"الوقت عن طريق أتمتةبعض عمليات التواصل باستخدام قوالب البريد الإلكتروني.\n"
+"\n"
+"تتم فهرسة المستندات كالسير الذاتية والرسائل التحفيزية تلقائياً،\n"
+"مما يتيح لك إيجاد مهارات محددة بكل سهولة وبناء قاعدة بيانات من\n"
+"الملفات التعريفية.\n"
+
+#. module: hr_recruitment
+#: model:ir.module.module,shortdesc:base.module_hr_recruitment
+#: model:ir.ui.menu,name:hr_recruitment.menu_hr_recruitment_root
+#: model:res.groups.privilege,name:hr_recruitment.res_groups_privilege_recruitment
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.hr_department_view_kanban
+#: model_terms:ir.ui.view,arch_db:hr_recruitment.res_config_settings_view_form
+msgid "Recruitment"
+msgstr "التوظيف"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_recruitment
+msgid "Track your recruitment pipeline"
+msgstr "تتبع مخطط سير عمل التوظيف"
+
 #. module: hr_recruitment
 #: model:ir.model.fields,field_description:hr_recruitment.field_hr_talent_pool__no_of_talents
 msgid "# Talents"
@@ -2749,15 +2859,6 @@ msgstr "موظِّف"
 #: model:ir.model.fields,field_description:hr_recruitment.field_hr_applicant__recruiter_email
 msgid "Recruiter Work Email"
 msgstr ""
-
-#. module: hr_recruitment
-#: model:ir.ui.menu,name:hr_recruitment.menu_hr_recruitment_root
-#: model:res.groups.privilege,name:hr_recruitment.res_groups_privilege_recruitment
-#: model_terms:ir.ui.view,arch_db:hr_recruitment.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:hr_recruitment.hr_department_view_kanban
-#: model_terms:ir.ui.view,arch_db:hr_recruitment.res_config_settings_view_form
-msgid "Recruitment"
-msgstr "التوظيف"
 
 #. module: hr_recruitment
 #: model:ir.actions.act_window,name:hr_recruitment.hr_job_stage_act

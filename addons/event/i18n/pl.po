@@ -47,6 +47,47 @@ msgstr ""
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_event
+msgid ""
+"\n"
+"Organization and management of Events.\n"
+"======================================\n"
+"\n"
+"The event module allows you to efficiently organize events and all related "
+"tasks: planning, registration tracking,\n"
+"attendances, etc.\n"
+"\n"
+"Key Features\n"
+"------------\n"
+"* Manage your Events and Registrations\n"
+"* Use emails to automatically confirm and send acknowledgments for any event "
+"registration\n"
+msgstr ""
+"\n"
+"Organizacja i zarządzanie wydarzeniami.\n"
+"======================================\n"
+"\n"
+"Moduł zdarzeń umożliwia sprawną organizację wydarzeń i wszystkich "
+"powiązanych zadań: planowanie, śledzenie rejestracji,\n"
+"uczestnictwo itp.\n"
+"\n"
+"Kluczowe cechy\n"
+"------------\n"
+"* Zarządzaj swoimi zdarzeniami i rejestracjami\n"
+"* Korzystaj z e-maili, aby automatycznie potwierdzać i wysyłać potwierdzenia "
+"dla każdej rejestracji wydarzenia\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_event
+msgid "Events Organization"
+msgstr "Organizacja Wydarzeń"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_event
+msgid "Trainings, Conferences, Meetings, Exhibitions, Registrations"
+msgstr "Szkolenia, Konferencje, Spotkania, Wystawy, Rejestracje"
+
 #. module: event
 #: model:ir.model.fields,field_description:event.field_event_question__event_count
 #: model:ir.model.fields,field_description:event.field_res_partner__event_count

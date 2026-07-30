@@ -21,6 +21,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_event_booth_sale
+msgid ""
+"\n"
+"Use the e-commerce to sell your event booths.\n"
+msgstr ""
+"\n"
+"Etkinlik stantlarınızı satmak için e-ticaret uygulamasını kullanın.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_event_booth_sale
+msgid "Events, sell your booths online"
+msgstr "Etkinlikler, standlarınızı online satmak"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_event_booth_sale
+msgid "Online Event Booth Sale"
+msgstr "Online Etkinlik Standı Satışı"
+
 #. module: website_event_booth_sale
 #: model_terms:ir.ui.view,arch_db:website_event_booth_sale.event_booth_registration
 msgid "<span>Total</span>"

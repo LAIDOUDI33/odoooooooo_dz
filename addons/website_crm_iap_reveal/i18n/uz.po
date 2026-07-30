@@ -26,6 +26,18 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_website_crm_iap_reveal
+#, fuzzy
+msgid "Generate Leads/Opportunities from your website's traffic"
+msgstr "Veb-saytingiz trafigidan potensial mijozlar/imkoniyatlar yaratish"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_crm_iap_reveal
+#, fuzzy
+msgid "Lead Generation From Website Visits"
+msgstr "Veb-sayt tashrifilaridan mijozlarni jalb qilish"
+
 #. module: website_crm_iap_reveal
 #: model_terms:ir.ui.view,arch_db:website_crm_iap_reveal.crm_reveal_rule_form
 #, fuzzy

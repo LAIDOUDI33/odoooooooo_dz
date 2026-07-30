@@ -20,6 +20,21 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_loyalty_delivery
+msgid "Adds free shipping mechanism in sales orders"
+msgstr "在销售订单中添加免费送货机制"
+
+#. module: base
+#: model:ir.module.module,description:base.module_sale_loyalty_delivery
+msgid "Integrate free shipping in sales orders."
+msgstr "在销售订单中整合免运费功能。"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_loyalty_delivery
+msgid "Sale Loyalty - Delivery"
+msgstr "销售忠诚度 - 交货"
+
 #. module: sale_loyalty_delivery
 #. odoo-python
 #: code:addons/sale_loyalty_delivery/models/loyalty_reward.py:0

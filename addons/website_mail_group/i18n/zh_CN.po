@@ -20,6 +20,16 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_website_mail_group
+msgid "Add a website snippet for the mail groups."
+msgstr "为邮件组添加网站片段。"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_mail_group
+msgid "Website Mail Group"
+msgstr "网站邮件组"
+
 #. module: website_mail_group
 #: model_terms:ir.ui.view,arch_db:website_mail_group.mail_group_view_form
 msgid ""

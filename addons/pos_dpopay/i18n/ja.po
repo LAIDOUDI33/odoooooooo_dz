@@ -19,6 +19,50 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_pos_dpopay
+msgid ""
+"\n"
+"Allow DPO POS payments\n"
+"==============================\n"
+"\n"
+"It supports all currencies supported by the terminal device — primarily for "
+"use in the **African region**.\n"
+"It enables customers to pay for their orders using debit/credit cards and "
+"Mobile Money through DPO POS terminals.\n"
+"A DPO merchant account is required to process transactions.\n"
+"Features include:\n"
+"\n"
+"* Quick payments by swiping, scanning, or tapping your credit/debit card or "
+"Mobile Money (Airtel Money / M-Pesa) at the payment terminal.\n"
+"* Supported cards: Visa, MasterCard, American Express etc.\n"
+msgstr ""
+"\n"
+"DPO POS決済を許可\n"
+"==============================\n"
+"\n"
+"端末で対応しているすべての通貨が利用可能です(主に**アフリカ地域**での利用を想"
+"定)。\n"
+"本機能により、お客様はDPO POS端末を介して、デビット/クレジットカードや"
+"モバイルマネーで注文の支払いができるようになります。\n"
+"決済処理にはDPO加盟店アカウントが必要です。\n"
+"主な機能:\n"
+"\n"
+"* 迅速な決済: 決済端末でのクレジットカード/デビットカードやモバイルマネー"
+"(Airtel Money / M-Pesa)のスワイプ、スキャン、タッチ決済(タップ)による迅速な支"
+"払い。\n"
+"* 対応カード: Visa、MasterCard、American Expressなど。\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_dpopay
+msgid "Integrate your POS with DPO payment terminal."
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_dpopay
+msgid "PoS DPO Pay"
+msgstr ""
+
 #. module: pos_dpopay
 #: model:ir.model.fields,help:pos_dpopay.field_pos_payment_method__dpopay_bearer_token
 msgid ""

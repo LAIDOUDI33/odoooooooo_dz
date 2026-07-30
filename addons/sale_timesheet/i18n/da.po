@@ -26,6 +26,35 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_timesheet
+msgid ""
+"\n"
+"Allows to sell timesheets in your sales order\n"
+"=============================================\n"
+"\n"
+"This module set the right product on all timesheet lines\n"
+"according to the order/contract you work on. This allows to\n"
+"have real delivered quantities in sales orders.\n"
+msgstr ""
+"\n"
+"Gør det muligt at sælge timesedler i dine salgsordre\n"
+"=============================================\n"
+"\n"
+"Dette modul sætter det korrekte produkt op alle timeseddel linjer\n"
+"i forhold til den ordre/kontrakt du arbejder på. Dette gør det muligt at\n"
+"have reelle leverede kvantiteter i salgsordre.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_timesheet
+msgid "Sales Timesheet"
+msgstr "Salgs timeseddel"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_timesheet
+msgid "Sell based on timesheets"
+msgstr "Sælg baseret på timesedler"
+
 #. module: sale_timesheet
 #. odoo-python
 #: code:addons/sale_timesheet/models/sale_order.py:0

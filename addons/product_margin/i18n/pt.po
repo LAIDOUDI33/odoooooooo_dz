@@ -28,6 +28,30 @@ msgstr ""
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_product_margin
+msgid ""
+"\n"
+"Adds a reporting menu in products that computes sales, purchases, margins "
+"and other interesting indicators based on invoices.\n"
+"=============================================================================================================================\n"
+"\n"
+"The wizard to launch the report has several options to help you get the data "
+"you need.\n"
+msgstr ""
+"\n"
+"Adiciona um menu de relatórios nos produtos que calcula as vendas, compras, "
+"margens e outros indicadores interessantes com base nas faturas.\n"
+"=============================================================================================================================\n"
+"\n"
+"O assistente para iniciar o relatório tem várias opções para ajudá-lo a "
+"obter os dados que precisa.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_product_margin
+msgid "Margins by Products"
+msgstr "Margens por Produtos"
+
 #. module: product_margin
 #: model:ir.model.fields,field_description:product_margin.field_product_product__purchase_num_invoiced
 msgid "# Invoiced in Purchase"

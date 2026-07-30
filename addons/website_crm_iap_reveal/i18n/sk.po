@@ -18,6 +18,17 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_website_crm_iap_reveal
+msgid "Generate Leads/Opportunities from your website's traffic"
+msgstr ""
+"Generujte potenciálnych zákazníkov / príležitosti z prenosu na vašom webe"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_crm_iap_reveal
+msgid "Lead Generation From Website Visits"
+msgstr "Generovanie potenciálnych zákazníkov z návštev webstránok"
+
 #. module: website_crm_iap_reveal
 #: model_terms:ir.ui.view,arch_db:website_crm_iap_reveal.crm_reveal_rule_form
 msgid ""

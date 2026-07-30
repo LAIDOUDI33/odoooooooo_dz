@@ -26,6 +26,18 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_mrp_stock_landed_costs
+#, fuzzy
+msgid "Project MRP Landed Costs"
+msgstr "Loyiha MRP yetkazib berish xarajatlari"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_mrp_stock_landed_costs
+#, fuzzy
+msgid "Technical Bridge"
+msgstr "Texnik ko‘prik"
+
 #. module: project_mrp_stock_landed_costs
 #: model:ir.model.fields,field_description:project_mrp_stock_landed_costs.field_stock_valuation_adjustment_lines__display_name
 #, fuzzy

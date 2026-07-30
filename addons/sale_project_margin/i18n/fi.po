@@ -18,6 +18,27 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_project_margin
+msgid ""
+"\n"
+"Allows to compute accurate margin for Service sales.\n"
+"======================================================\n"
+msgstr ""
+"\n"
+"Mahdollistaa tarkan katteen laskemisen palveluiden myynnille.\n"
+"======================================================\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_project_margin
+msgid "Bridge module between Sales Margin and Project"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_project_margin
+msgid "Sales Margins in Projects"
+msgstr ""
+
 #. module: sale_project_margin
 #. odoo-python
 #: code:addons/sale_project_margin/models/project_project.py:0

@@ -20,6 +20,30 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_ro
+msgid ""
+"\n"
+"This is the module to manage the Accounting Chart, VAT structure, Fiscal "
+"Position and Tax Mapping.\n"
+"It also adds the Registration Number for Romania in Odoo.\n"
+"================================================================================================================\n"
+"\n"
+"Romanian accounting chart and localization.\n"
+msgstr ""
+"\n"
+"This is the module to manage the Accounting Chart, VAT structure, Fiscal "
+"Position and Tax Mapping.\n"
+"It also adds the Registration Number for Romania in Odoo.\n"
+"================================================================================================================\n"
+"\n"
+"Romanian accounting chart and localization.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_ro
+msgid "Romania - Accounting"
+msgstr "România - Contabilitate"
+
 #. module: l10n_ro
 #: model:ir.model,name:l10n_ro.model_account_chart_template
 msgid "Account Chart Template"

@@ -19,6 +19,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 5.17\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_ar_stock
+#: model:ir.module.module,shortdesc:base.module_l10n_ar_stock
+msgid "Argentinean - Stock"
+msgstr "Argentina - Inventario"
+
 #. module: l10n_ar_stock
 #. odoo-python
 #: code:addons/l10n_ar_stock/models/stock_picking_type.py:0

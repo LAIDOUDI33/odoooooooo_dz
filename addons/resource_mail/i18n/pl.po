@@ -21,6 +21,20 @@ msgstr ""
 "|| n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_resource_mail
+msgid ""
+"Integrate features developped in Mail in use case involving resources "
+"instead of users"
+msgstr ""
+"Zintegruj funkcje opracowane w Poczcie w przypadku użycia zasobów zamiast "
+"użytkowników"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_resource_mail
+msgid "Resource Mail"
+msgstr "Email zasobu"
+
 #. module: resource_mail
 #. odoo-javascript
 #: code:addons/resource_mail/static/src/views/fields/many2many_avatar_resource/many2many_avatar_resource_field.xml:0

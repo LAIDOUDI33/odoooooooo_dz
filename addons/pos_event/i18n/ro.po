@@ -22,6 +22,16 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_event
+msgid "Link module between Point of Sale and Event"
+msgstr "Modul de legătură între Punctul de Vânzare și Eveniment"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_event
+msgid "POS - Event"
+msgstr "POS - Eveniment"
+
 #. module: pos_event
 #. odoo-javascript
 #: code:addons/pos_event/static/src/app/components/popup/event_configurator_popup/event_configurator_popup.js:0

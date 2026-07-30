@@ -26,6 +26,21 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_sale_expense
+#, fuzzy
+msgid ""
+"Adds a full traceability of reinvoice expenses on the profitability report."
+msgstr ""
+"Rentabellik hisobotiga qayta hisob-kitob xarajatlarining to‘liq kuzatuvini "
+"qo‘shadi"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_sale_expense
+#, fuzzy
+msgid "Project - Sale - Expense"
+msgstr "Loyiha - Sotish - Xarajat"
+
 #. module: project_sale_expense
 #: model:ir.model,name:project_sale_expense.model_account_analytic_line
 msgid "Analytic Line"

@@ -19,6 +19,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_purchase_alternative_sale
+msgid "Bridge module for Purchase Alternative and Sales."
+msgstr "Módulo Ponte para Alternativas de Compra e Vendas."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_purchase_alternative_sale
+msgid "Purchase Alternative Sale"
+msgstr "Compra Alternativa Venda"
+
 #. module: purchase_alternative_sale
 #: model:ir.model.fields,field_description:purchase_alternative_sale.field_purchase_alternative_create__display_name
 msgid "Display Name"

@@ -19,6 +19,20 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_livechat
+msgid ""
+"\n"
+"Bridge between HR and Livechat."
+msgstr ""
+"\n"
+"인적자원 관리와 실시간 채팅 업무를 연결."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_livechat
+msgid "HR - Livechat"
+msgstr "인사 - 실시간 채팅"
+
 #. module: hr_livechat
 #: model_terms:ir.ui.view,arch_db:hr_livechat.discuss_channel_view_search
 #: model_terms:ir.ui.view,arch_db:hr_livechat.im_livechat_report_channel_view_search

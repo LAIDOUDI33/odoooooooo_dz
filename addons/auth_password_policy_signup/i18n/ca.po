@@ -20,6 +20,11 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_auth_password_policy_signup
+msgid "Password Policy support for Signup"
+msgstr "Support de dret de la contrasenya per inicia sessió"
+
 #. module: auth_password_policy_signup
 #: model:ir.model.fields,field_description:auth_password_policy_signup.field_ir_http__display_name
 msgid "Display Name"

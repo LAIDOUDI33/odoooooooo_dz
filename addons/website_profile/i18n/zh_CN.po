@@ -24,6 +24,23 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_website_profile
+msgid "Access the website profile of the users"
+msgstr "访问用户的网站简介"
+
+#. module: base
+#: model:ir.module.module,description:base.module_website_profile
+msgid ""
+"Allows to access the website profile of the users and see their statistics "
+"(karma, badges, etc..)"
+msgstr "允许访问用户的网站配置并查看他们的统计(贡献度、徽章等...)"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_profile
+msgid "Website profile"
+msgstr "网站简介"
+
 #. module: website_profile
 #: model_terms:ir.ui.view,arch_db:website_profile.email_validation_banner
 msgid ""

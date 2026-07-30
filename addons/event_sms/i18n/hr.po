@@ -23,6 +23,16 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_event_sms
+msgid "Schedule SMS in event management"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_event_sms
+msgid "SMS on Events"
+msgstr "SMS o događajima"
+
 #. module: event_sms
 #: model:ir.model.fields,field_description:event_sms.field_event_mail__display_name
 #: model:ir.model.fields,field_description:event_sms.field_event_mail_registration__display_name

@@ -20,6 +20,28 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_hr_recruitment_livechat
+msgid ""
+"\n"
+"A chatbot to help the user be guided through recruitment process on the "
+"website and land on the right jobs position.\n"
+msgstr ""
+"\n"
+"Un bot de chat para guiar al usuario a través del proceso de reclutamiento "
+"en el sitio web y encontrar el puesto de trabajo ideal.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_hr_recruitment_livechat
+msgid "Chatbot for the HR Recruitment"
+msgstr "Bot de chat para el reclutamiento de RR. HH."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_hr_recruitment_livechat
+msgid "Website IM Livechat HR Recruitment"
+msgstr ""
+"Sitio web, mensajería instantánea, chat en vivo, RR. HH. y reclutamiento"
+
 #. module: website_hr_recruitment_livechat
 #: model_terms:chatbot.script.step,message:website_hr_recruitment_livechat.chatbot_script_website_hr_recruitment_rd_chat_hr
 #: model_terms:chatbot.script.step,message:website_hr_recruitment_livechat.chatbot_script_website_hr_recruitment_sales_chat_hr

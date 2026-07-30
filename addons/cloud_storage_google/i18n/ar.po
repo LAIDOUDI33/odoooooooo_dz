@@ -21,6 +21,16 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_cloud_storage_google
+msgid "Cloud Storage Google"
+msgstr "مساحة التخزين السحابية Google"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_cloud_storage_google
+msgid "Store chatter attachments in the Google cloud"
+msgstr "قم بتخزين المرفقات التي يتم إرسالها على الدردشة في Google cloud"
+
 #. module: cloud_storage_google
 #. odoo-python
 #: code:addons/cloud_storage_google/models/ir_attachment.py:0

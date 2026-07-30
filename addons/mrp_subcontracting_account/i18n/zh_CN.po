@@ -20,6 +20,20 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_mrp_subcontracting_account
+msgid ""
+"\n"
+"This bridge module allows to manage subcontracting with valuation.\n"
+msgstr ""
+"\n"
+"该桥接模块可对分包合同进行估值管理。\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mrp_subcontracting_account
+msgid "Subcontracting Management with Stock Valuation"
+msgstr "库存估值的分包管理"
+
 #. module: mrp_subcontracting_account
 #: model:ir.model.fields,field_description:mrp_subcontracting_account.field_mrp_production__display_name
 #: model:ir.model.fields,field_description:mrp_subcontracting_account.field_product_product__display_name

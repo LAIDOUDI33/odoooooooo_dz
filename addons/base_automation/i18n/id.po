@@ -26,6 +26,44 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_base_automation
+msgid ""
+"\n"
+"This module allows to implement automation rules for any object.\n"
+"================================================================\n"
+"\n"
+"Use automation rules to automatically trigger actions for various screens.\n"
+"\n"
+"**Example:** A lead created by a specific user may be automatically set to a "
+"specific\n"
+"Sales Team, or an opportunity which still has status pending after 14 days "
+"might\n"
+"trigger an automatic reminder email.\n"
+msgstr ""
+"\n"
+"Modul ini memungkinkan Anda untuk mengimplementasikan peraturan action untuk "
+"objek apapun.\n"
+"============================================================\n"
+"\n"
+"Gunakan action otomatis untuk secara otomatis memicu action untuk beragam "
+"layar.\n"
+"\n"
+"**Example:** Lead dibuat oleh user tertentu mungkin secara otomatis "
+"ditetapkan ke Tim Sales\n"
+"tertentu, atau opportunity yang masih memiliki status pending setelah 14 "
+"hari mungkin\n"
+"memicu email pengingat otomatis.\n"
+
+#. module: base_automation
+#: model:ir.actions.act_window,name:base_automation.base_automation_act
+#: model:ir.module.module,shortdesc:base.module_base_automation
+#: model:ir.ui.menu,name:base_automation.menu_base_automation_form
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_tree
+msgid "Automation Rules"
+msgstr "Peraturan-Peraturan Otomatisasi"
+
 #. module: base_automation
 #. odoo-javascript
 #: code:addons/base_automation/static/src/base_automation_error_dialog.xml:0
@@ -226,14 +264,6 @@ msgstr "Peraturan Otomatisasi"
 #: model:ir.model.fields,field_description:base_automation.field_base_automation__name
 msgid "Automation Rule Name"
 msgstr "Nama Peraturan Otomatisasi"
-
-#. module: base_automation
-#: model:ir.actions.act_window,name:base_automation.base_automation_act
-#: model:ir.ui.menu,name:base_automation.menu_base_automation_form
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_tree
-msgid "Automation Rules"
-msgstr "Peraturan-Peraturan Otomatisasi"
 
 #. module: base_automation
 #: model:ir.actions.server,name:base_automation.ir_cron_data_base_automation_check_ir_actions_server

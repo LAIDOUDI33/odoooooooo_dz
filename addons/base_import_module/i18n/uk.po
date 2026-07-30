@@ -25,6 +25,30 @@ msgstr ""
 "100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_base_import_module
+msgid ""
+"\n"
+"Import a custom data module\n"
+"===========================\n"
+"\n"
+"This module allows authorized users to import a custom data module (.xml "
+"files and static assests)\n"
+"for customization purpose.\n"
+msgstr ""
+"\n"
+"Імпортуйте модуль даних користувача\n"
+"===========================\n"
+"\n"
+"Даний модуль дозволяє авторизованим користувачам імпортувати модуль даних "
+"користувача (файли .xml та статичні рахунки)\n"
+"для налаштування.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_base_import_module
+msgid "Base import module"
+msgstr "Базовий модуль імпорту"
+
 #. module: base_import_module
 #. odoo-python
 #: code:addons/base_import_module/models/ir_module.py:0

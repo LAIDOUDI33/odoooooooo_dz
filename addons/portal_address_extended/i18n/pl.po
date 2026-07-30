@@ -19,6 +19,28 @@ msgstr ""
 "|| n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_portal_address_extended
+msgid ""
+"\n"
+"Extended Addresses Management (Customer Portal)\n"
+"===============================================\n"
+"\n"
+"This bridge module adds support for city dropdowns\n"
+"in the customer portal for the countries where cities are enforced.\n"
+"\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_portal_address_extended
+msgid "Add extra fields on addresses for Customer Portal"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_portal_address_extended
+msgid "Extended Addresses - Customer portal"
+msgstr ""
+
 #. module: portal_address_extended
 #: model_terms:ir.ui.view,arch_db:portal_address_extended.address_extended_form_fields
 msgid "City"

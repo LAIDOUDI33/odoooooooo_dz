@@ -20,6 +20,24 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_ma
+msgid ""
+"\n"
+"This is the base module to manage the accounting chart for Morocco.\n"
+"\n"
+"This module has been built with the help of Caudigef.\n"
+msgstr ""
+"\n"
+"This is the base module to manage the accounting chart for Morocco.\n"
+"\n"
+"This module has been built with the help of Caudigef.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_ma
+msgid "Morocco - Accounting"
+msgstr "Morocco - Accounting"
+
 #. module: l10n_ma
 #: model_terms:ir.ui.view,arch_db:l10n_ma.address_form_fields
 msgid ""

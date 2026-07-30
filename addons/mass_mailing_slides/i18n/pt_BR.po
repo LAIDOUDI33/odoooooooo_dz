@@ -23,6 +23,28 @@ msgstr ""
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_mass_mailing_slides
+msgid ""
+"\n"
+"Mass mail course members\n"
+"========================\n"
+"\n"
+"Bridge module adding UX requirements to ease mass mailing of course "
+"members.\n"
+msgstr ""
+"\n"
+"Envio de e-mails em massa para os membros do curso\n"
+"========================\n"
+"\n"
+"Módulo ponte que adiciona requisitos de UX para facilitar o envio de e-mails "
+"em massa para os membros do curso.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_slides
+msgid "Mass mailing on course members"
+msgstr "Envio de e-mails em massa para membros de cursos"
+
 #. module: mass_mailing_slides
 #: model_terms:ir.ui.view,arch_db:mass_mailing_slides.slide_channel_view_form
 #: model_terms:ir.ui.view,arch_db:mass_mailing_slides.slide_channel_view_kanban

@@ -21,6 +21,31 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_pos_hr
+msgid ""
+"\n"
+"This module allows Employees (and not users) to log in to the Point of Sale "
+"application using a barcode, a PIN number or both.\n"
+"The actual till still requires one user but an unlimited number of employees "
+"can log on to that till and process sales.\n"
+msgstr ""
+"\n"
+"이 모듈을 통해 직원(사용자가 아닌)은 바코드, PIN 번호 또는 둘 모두를 "
+"사용하여 POS 응용 프로그램에 로그인할 수 있습니다..\n"
+"실제 까지는 여전히 한 명의 사용자가 필요하지만 무제한의 수의 직원이 해당 "
+"사용자로 로그인하여 판매를 처리할 수 있습니다.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_hr
+msgid "Link module between Point of Sale and HR"
+msgstr "POS와 HR 간의 연결 모듈"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_hr
+msgid "POS - HR"
+msgstr "POS - HR"
+
 #. module: pos_hr
 #: model_terms:ir.ui.view,arch_db:pos_hr.single_employee_sales_report
 msgid "Abigal Peterson"

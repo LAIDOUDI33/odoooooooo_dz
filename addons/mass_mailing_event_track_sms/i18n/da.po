@@ -20,6 +20,22 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_mass_mailing_event_track_sms
+msgid ""
+"\n"
+"SMS Marketing on event track speakers\n"
+"=====================================\n"
+"\n"
+"Bridge module adding UX requirements to ease SMS marketing on event track\n"
+"speakers..\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_event_track_sms
+msgid "Track Speakers SMS Marketing"
+msgstr "Track talere SMS Marketing"
+
 #. module: mass_mailing_event_track_sms
 #: model:ir.model.fields,field_description:mass_mailing_event_track_sms.field_event_event__display_name
 msgid "Display Name"

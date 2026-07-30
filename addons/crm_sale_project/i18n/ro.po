@@ -19,6 +19,16 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_crm_sale_project
+msgid "CRM - Project"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_crm_sale_project
+msgid "Project Generation from Opportunities"
+msgstr ""
+
 #. module: crm_sale_project
 #: model_terms:ir.ui.view,arch_db:crm_sale_project.crm_lead_view_form
 msgid "<span class=\"o_stat_text\"> Projects</span>"

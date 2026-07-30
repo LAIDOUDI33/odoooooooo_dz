@@ -19,6 +19,36 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_presence
+msgid ""
+"\n"
+"Control Employees Presence\n"
+"==========================\n"
+"\n"
+"Based on:\n"
+"    * The IP Address\n"
+"    * The User's Session\n"
+"    * The Sent Emails\n"
+"\n"
+"Allows to contact directly the employee in case of unjustified absence.\n"
+msgstr ""
+"\n"
+"ควบคุมการเข้างานของพนักงาน\n"
+"==========================\n"
+"\n"
+"ขึ้นอยู่กับ:\n"
+"    * ที่อยู่ IP\n"
+"    * เซสชันของผู้ใช้\n"
+"    * อีเมลที่ส่ง\n"
+"\n"
+"ช่วยให้คุณสามารถติดต่อกับพนักงานได้โดยตรงในกรณีที่ขาดงานโดยไม่มีเหตุผล\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_presence
+msgid "Employee Presence Control"
+msgstr "การควบคุมการเข้างานของพนักงาน"
+
 #. module: hr_presence
 #: model:mail.template,body_html:hr_presence.mail_template_presence
 msgid ""

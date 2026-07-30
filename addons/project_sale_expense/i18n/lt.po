@@ -20,6 +20,17 @@ msgstr ""
 "1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_sale_expense
+msgid ""
+"Adds a full traceability of reinvoice expenses on the profitability report."
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_sale_expense
+msgid "Project - Sale - Expense"
+msgstr ""
+
 #. module: project_sale_expense
 #: model:ir.model,name:project_sale_expense.model_account_analytic_line
 msgid "Analytic Line"

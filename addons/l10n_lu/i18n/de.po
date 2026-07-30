@@ -19,6 +19,46 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_lu
+msgid ""
+"\n"
+"This is the base module to manage the accounting chart for Luxembourg.\n"
+"======================================================================\n"
+"\n"
+"    * the Luxembourg Official Chart of Accounts (law of June 2009 + 2015 "
+"chart and Taxes),\n"
+"    * the Tax Code Chart for Luxembourg\n"
+"    * the main taxes used in Luxembourg\n"
+"    * default fiscal position for local, intracom, extracom\n"
+"\n"
+"Notes:\n"
+"    * the 2015 chart of taxes is implemented to a large extent,\n"
+"      see the first sheet of tax.xls for details of coverage\n"
+"    * to update the chart of tax template, update tax.xls and run "
+"tax2csv.py\n"
+msgstr ""
+"\n"
+"Dies ist das Basismodul zur Verwaltung des Kontenplans für Luxemburg.\n"
+"======================================================================\n"
+"\n"
+"    * der offizielle Kontenplan für Luxemburg (Gesetz vom Juni 2009 + "
+"Kontenplan 2015 und Steuern),\n"
+"    * die Steuertabelle für Luxemburg\n"
+"    * die wichtigsten in Luxemburg verwendeten Steuern\n"
+"    * Standardsteuerposition für Locale, Intracom, Extracom\n"
+"\n"
+"Anmerkungen:\n"
+"    * die Steuertabelle von 2015 ist weitgehend implementiert,\n"
+"      siehe das erste Blatt von tax.xls für Details zur Abdeckung\n"
+"    * um die Vorlage für die Steuertabelle zu aktualisieren, aktualisieren "
+"Sie tax.xls und führen Sie tax2csv.py aus\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_lu
+msgid "Luxembourg - Accounting"
+msgstr "Luxemburg - Kontoführung"
+
 #. module: l10n_lu
 #: model:account.account.tag,name:l10n_lu.account_tag_001
 msgid "001 - Supply of inhouse manufactured goods"

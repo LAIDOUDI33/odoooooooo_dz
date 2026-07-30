@@ -20,6 +20,26 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_sa_edi_pos
+msgid ""
+"\n"
+"E-invoice implementation for Saudi Arabia; Integration with ZATCA (POS)\n"
+msgstr ""
+"\n"
+"تطبيق نظام الفواتير الإلكترونية في المملكة العربية السعودية؛ التكامل مع هيئة "
+"الزكاة والضريبة والجمارك (نقاط البيع)\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_sa_edi_pos
+msgid "Saudi Arabia - E-invoicing (Simplified)"
+msgstr "المملكة العربية السعودية - الفوترة الإلكترونية (مبسطة)"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_l10n_sa_edi_pos
+msgid "ZATCA E-Invoicing, support for PoS"
+msgstr ""
+
 #. module: l10n_sa_edi_pos
 #. odoo-javascript
 #: code:addons/l10n_sa_edi_pos/static/src/app/utils/order_payment_validation.js:0

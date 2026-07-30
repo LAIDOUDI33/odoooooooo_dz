@@ -25,6 +25,16 @@ msgstr ""
 "(n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_payment
+msgid "Payment Engine"
+msgstr "Система оплати"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_payment
+msgid "The payment engine used by payment provider modules."
+msgstr "Система оплати використовується через модулі провайдерів оплати."
+
 #. module: payment
 #. odoo-python
 #: code:addons/payment/models/payment_provider.py:0

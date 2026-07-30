@@ -20,6 +20,23 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_website_sms
+msgid "Allows to send sms to website visitor"
+msgstr "Permite trimiterea de SMS-uri vizitatorului site-ului"
+
+#. module: base
+#: model:ir.module.module,description:base.module_website_sms
+msgid ""
+"Allows to send sms to website visitor if the visitor is linked to a partner."
+msgstr ""
+"Allows to send sms to website visitor if the visitor is linked to a partner."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_sms
+msgid "Send SMS to Visitor"
+msgstr "Trimiteți SMS vizitatorului"
+
 #. module: website_sms
 #: model:ir.model.fields,field_description:website_sms.field_website_visitor__display_name
 msgid "Display Name"

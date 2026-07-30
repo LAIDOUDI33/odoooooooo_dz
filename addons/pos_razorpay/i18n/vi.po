@@ -20,6 +20,45 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_pos_razorpay
+msgid ""
+"\n"
+"Allow Razorpay POS payments\n"
+"==============================\n"
+"\n"
+"This module allows customers to pay for their orders with debit/credit\n"
+"cards and UPI. The transactions are processed by Razorpay POS. A Razorpay "
+"merchant account is necessary. It allows the\n"
+"following:\n"
+"\n"
+"* Fast payment by just swiping/scanning a credit/debit card or a QR code "
+"while on the payment screen\n"
+"* Supported cards: Visa, MasterCard, Rupay, UPI\n"
+msgstr ""
+"\n"
+"Cho phép thanh toán bằng Razorpay POS\n"
+"=========================================\n"
+"\n"
+"Phân hệ này cho phép khách hàng thanh toán đơn hàng bằng thẻ\n"
+"tín dụng/ghi nợ và UPI. Giao dịch thanh toán sẽ được xử lý bởi Razorpay POS. "
+"Bạn cần có tài khoản người bán Razorpay. Cho phép các tính năng\n"
+"sau:\n"
+"\n"
+"* Thanh toán nhanh bằng cách quẹt/quét thẻ tín dụng/ghi nợ hoặc mã QR trong "
+"khi ở màn hình thanh toán\n"
+"* Các loại thẻ được hỗ trợ: Visa, MasterCard, Rupay, UPI\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_razorpay
+msgid "Integrate your POS with a Razorpay payment terminal"
+msgstr "Tích hợp POS của bạn với thiết bị thanh toán Razorpay"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_razorpay
+msgid "POS Razorpay"
+msgstr "Razorpay POS"
+
 #. module: pos_razorpay
 #. odoo-javascript
 #: code:addons/pos_razorpay/static/src/app/utls/payment/payment_razorpay.js:0

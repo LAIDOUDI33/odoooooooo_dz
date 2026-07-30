@@ -20,6 +20,16 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_payment_asiapay
+msgid "An payment provider based in Hong Kong covering most Asian countries."
+msgstr "总部设在香港的支付服务提供商，业务覆盖大多数亚洲国家。"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_payment_asiapay
+msgid "Payment Provider: AsiaPay"
+msgstr "支付提供商：AsiaPay"
+
 #. module: payment_asiapay
 #: model:payment.method,name:payment_asiapay.payment_method_alipay
 msgid "Alipay"

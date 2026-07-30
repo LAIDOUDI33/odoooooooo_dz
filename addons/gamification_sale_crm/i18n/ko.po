@@ -23,6 +23,18 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_gamification_sale_crm
+msgid "CRM Gamification"
+msgstr "고객 관계 관리 업적 시스템"
+
+#. module: base
+#: model:ir.module.module,description:base.module_gamification_sale_crm
+msgid ""
+"Example of goal definitions and challenges that can be used related to the "
+"usage of the CRM Sale module."
+msgstr "CRM 판매 모듈의 사용과 관련하여 사용할 수 있는 목표 정의 및 과제의 예입니다."
+
 #. module: gamification_sale_crm
 #: model:gamification.goal.definition,name:gamification_sale_crm.definition_crm_nbr_customer_refunds
 msgid "Customer Credit Notes"

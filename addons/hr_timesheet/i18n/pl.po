@@ -47,6 +47,45 @@ msgstr ""
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_timesheet
+msgid ""
+"\n"
+"This module implements a timesheet system.\n"
+"==========================================\n"
+"\n"
+"Each employee can encode and track their time spent on the different "
+"projects.\n"
+"\n"
+"Lots of reporting on time and employee tracking are provided.\n"
+"\n"
+"It is completely integrated with the cost accounting module. It allows you "
+"to set\n"
+"up a management by affair.\n"
+msgstr ""
+"\n"
+"Ten moduł implementuje system ewidencji czasu pracy.\n"
+"==========================================\n"
+"\n"
+"Każdy pracownik może rejestrować i śledzić czas poświęcony na różne "
+"projekty.\n"
+"\n"
+"Dostępnych jest wiele raportów na temat śledzenia czasu i pracowników.\n"
+"\n"
+"Jest w pełni zintegrowany z modułem rozliczania kosztów. Pozwala "
+"skonfigurować\n"
+"zarządzanie według spraw.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_timesheet
+msgid "Task Logs"
+msgstr "Czasy pracy"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_timesheet
+msgid "Track employee time on tasks"
+msgstr "Śledź czas pracownika poświęcany zadaniom"
+
 #. module: hr_timesheet
 #. odoo-python
 #: code:addons/hr_timesheet/models/project_project.py:0

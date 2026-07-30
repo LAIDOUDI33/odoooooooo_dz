@@ -22,6 +22,28 @@ msgstr ""
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_mass_mailing_event_track_sms
+msgid ""
+"\n"
+"SMS Marketing on event track speakers\n"
+"=====================================\n"
+"\n"
+"Bridge module adding UX requirements to ease SMS marketing on event track\n"
+"speakers..\n"
+msgstr ""
+"\n"
+"SMS-маркетинг для докладчиков на секциях мероприятий\n"
+"=====================================\n"
+"\n"
+"Связующий модуль, улучшающий UX для удобства SMS-маркетинга докладчиков\n"
+"на секциях мероприятий…\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_event_track_sms
+msgid "Track Speakers SMS Marketing"
+msgstr "Отслеживание спикеров SMS-маркетинг"
+
 #. module: mass_mailing_event_track_sms
 #: model:ir.model.fields,field_description:mass_mailing_event_track_sms.field_event_event__display_name
 msgid "Display Name"

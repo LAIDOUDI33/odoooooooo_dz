@@ -23,6 +23,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_google_address_autocomplete
+msgid ""
+"\n"
+"This module Auto complete the address data.\n"
+msgstr ""
+"\n"
+"此模組能夠自動完成地址資料。\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_google_address_autocomplete
+msgid "Assist with automatic completion & suggestions when filling address"
+msgstr "填寫地址時，使用自動完成及建議協助"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_google_address_autocomplete
+msgid "Google Address Autocomplete"
+msgstr "Google 地址自動完成"
+
 #. module: google_address_autocomplete
 #: model_terms:ir.ui.view,arch_db:google_address_autocomplete.res_config_settings_view_form
 msgid ""

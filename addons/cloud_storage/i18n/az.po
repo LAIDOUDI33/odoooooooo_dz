@@ -20,6 +20,18 @@ msgstr ""
 "X-Generator: Weblate 2026.6.1\n"
 
 #. module: cloud_storage
+#: model:ir.model.fields.selection,name:cloud_storage.selection__ir_attachment__type__cloud_storage
+#: model:ir.module.module,shortdesc:base.module_cloud_storage
+#: model_terms:ir.ui.view,arch_db:cloud_storage.cloud_storage_config_settings_view_form
+msgid "Cloud Storage"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_cloud_storage
+msgid "Store chatter attachments in the cloud"
+msgstr ""
+
+#. module: cloud_storage
 #: model_terms:ir.ui.view,arch_db:cloud_storage.cloud_storage_config_settings_view_form
 msgid "<span>MB</span>"
 msgstr ""
@@ -28,12 +40,6 @@ msgstr ""
 #: model:ir.model,name:cloud_storage.model_ir_attachment
 msgid "Attachment"
 msgstr "Qoşma"
-
-#. module: cloud_storage
-#: model:ir.model.fields.selection,name:cloud_storage.selection__ir_attachment__type__cloud_storage
-#: model_terms:ir.ui.view,arch_db:cloud_storage.cloud_storage_config_settings_view_form
-msgid "Cloud Storage"
-msgstr ""
 
 #. module: cloud_storage
 #: model:ir.model.fields,field_description:cloud_storage.field_res_config_settings__cloud_storage_provider

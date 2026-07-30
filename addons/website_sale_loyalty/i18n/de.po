@@ -21,6 +21,40 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_sale_loyalty
+msgid ""
+"\n"
+"Create coupons, promotion codes, gift cards and loyalty programs to boost "
+"your sales (free products,\n"
+"discounts, etc.). Shoppers can use them in the eCommerce checkout.\n"
+"\n"
+"Coupon & promotion programs can be edited in the Catalog menu of the Website "
+"app.\n"
+msgstr ""
+"\n"
+"Erstellen Sie Gutscheine, Aktionscodes, Geschenkkarten und Treueprogramme, "
+"um Ihren Umsatz zu steigern (kostenlose Produkte, Rabatte usw.). Kunden "
+"können diese an der E-Commerce-Kasse verwenden.\n"
+"\n"
+"Gutscheinprogramme und Werbeaktionen können im Katalogmenü der Website-App "
+"bearbeitet werden.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_sale_loyalty
+msgid "Coupons, Promotions, Gift Card and Loyalty for eCommerce"
+msgstr ""
+"Gutscheine, Werbeaktionen, Geschenkkarten und Treueprogramme für E-Commerce"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_sale_loyalty
+msgid ""
+"Use coupon, promotion, gift cards and loyalty programs in your eCommerce "
+"store"
+msgstr ""
+"Verwendung von Gutscheinen, Werbeaktionen, Geschenkkarten und "
+"Treueprogrammen in Ihrem E-Commerce"
+
 #. module: website_sale_loyalty
 #. odoo-python
 #: code:addons/website_sale_loyalty/wizard/coupon_share.py:0

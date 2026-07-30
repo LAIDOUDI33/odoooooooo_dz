@@ -25,6 +25,22 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_stock_picking_batch
+msgid ""
+"\n"
+"This module adds the batch transfer option in warehouse management\n"
+"==================================================================\n"
+msgstr ""
+"\n"
+"このモジュールは、倉庫管理に一括転送オプションを追加します\n"
+"==================================================================\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_stock_picking_batch
+msgid "Warehouse Management: Batch Transfer"
+msgstr "倉庫管理:バッチ転送"
+
 #. module: stock_picking_batch
 #. odoo-python
 #: code:addons/stock_picking_batch/models/stock_picking_batch.py:0

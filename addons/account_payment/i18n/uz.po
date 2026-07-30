@@ -26,6 +26,22 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_account_payment
+#, fuzzy
+msgid ""
+"Enable customers to pay invoices on the portal and post payments when "
+"transactions are processed."
+msgstr ""
+"Mijozlarga portalda hisob-fakturalarni to‘lash va tranzaksiyalar qayta "
+"ishlanganda to‘lovlarni yuborish imkoniyatini bering."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_payment
+#, fuzzy
+msgid "Payment - Account"
+msgstr "To‘lov - Hisob"
+
 #. module: account_payment
 #. odoo-python
 #: code:addons/account_payment/wizards/payment_link_wizard.py:0

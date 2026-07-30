@@ -20,6 +20,28 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_stock_delivery
+msgid ""
+"\n"
+"Allows you to add delivery methods in pickings.\n"
+"===============================================\n"
+"\n"
+"When creating invoices from picking, the system is able to add and compute "
+"the shipping line.\n"
+msgstr ""
+"\n"
+"Cho phép bạn thêm phương thức giao hàng vào phiếu xuất kho.\n"
+"====================================================\n"
+"\n"
+"Khi tạo hóa đơn từ phiếu xuất kho, hệ thống có thể thêm và tính toán phí vận "
+"chuyển.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_stock_delivery
+msgid "Delivery - Stock"
+msgstr "Giao hàng - Tồn kho"
+
 #. module: stock_delivery
 #. odoo-python
 #: code:addons/stock_delivery/models/sale_order.py:0

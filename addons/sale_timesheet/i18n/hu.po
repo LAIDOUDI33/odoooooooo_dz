@@ -31,6 +31,37 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_timesheet
+msgid ""
+"\n"
+"Allows to sell timesheets in your sales order\n"
+"=============================================\n"
+"\n"
+"This module set the right product on all timesheet lines\n"
+"according to the order/contract you work on. This allows to\n"
+"have real delivered quantities in sales orders.\n"
+msgstr ""
+"\n"
+"Lehetővé teszi munkaidő-kiosztás alapján a számlázásokat a vásárlói "
+"megrendeléseken\n"
+"=============================================\n"
+"\n"
+"Ez a modul beállítja a megfelelő terméket az összes időkimutatás tételsorain "
+"\n"
+"az éppen aktuális megrendelés/szerződés alapján. Ez lehetővé teszi a "
+"tényleges szállított mennyiség beírását a vásárlói megrendeléseken.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_timesheet
+msgid "Sales Timesheet"
+msgstr "Értékesítések munkaidő-kiosztása"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_timesheet
+msgid "Sell based on timesheets"
+msgstr "Értékesítsen a munkaidő-kiosztások alapján"
+
 #. module: sale_timesheet
 #. odoo-python
 #: code:addons/sale_timesheet/models/sale_order.py:0

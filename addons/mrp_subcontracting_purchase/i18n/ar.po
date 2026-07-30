@@ -21,6 +21,21 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_mrp_subcontracting_purchase
+msgid ""
+"\n"
+"This bridge module adds some smart buttons between Purchase and "
+"Subcontracting\n"
+msgstr ""
+"\n"
+"يضيف هذا التطبيق الوسيط بعض الأزرار الذكية بين المشتريات والتعاقد من الباطن\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mrp_subcontracting_purchase
+msgid "Purchase and Subcontracting Management"
+msgstr "إدارة المشتريات والتعاقد من الباطن"
+
 #. module: mrp_subcontracting_purchase
 #. odoo-python
 #: code:addons/mrp_subcontracting_purchase/models/stock_move.py:0

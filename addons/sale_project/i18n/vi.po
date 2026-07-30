@@ -20,6 +20,29 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_project
+msgid ""
+"\n"
+"Allows to create task from your sales order\n"
+"=============================================\n"
+"This module allows to generate a project/task from sales orders.\n"
+msgstr ""
+"\n"
+"Cho phép tạo nhiệm vụ từ đơn mua hàng của bạn\n"
+"============================================================\n"
+"Phân hệ này cho phép tạo một dự án/nhiệm vụ từ các đơn mua hàng.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_project
+msgid "Sales - Project"
+msgstr "Bán hàng - Dự án"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_project
+msgid "Task Generation from Sales Orders"
+msgstr "Tạo nhiệm vụ từ đơn đặt hàng"
+
 #. module: sale_project
 #. odoo-python
 #: code:addons/sale_project/models/sale_order.py:0

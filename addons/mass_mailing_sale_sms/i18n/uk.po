@@ -20,6 +20,17 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_mass_mailing_sale_sms
+msgid "Add sale order info on mass mailing sms"
+msgstr "Додайте інформацію замовлення на продаж у розсилку sms"
+
+#. module: base
+#: model:ir.module.module,description:base.module_mass_mailing_sale_sms
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_sale_sms
+msgid "Mass mailing sms on sale orders"
+msgstr "Розсилка sms на замовленнях на продаж"
+
 #. module: mass_mailing_sale_sms
 #: model:ir.model.fields,field_description:mass_mailing_sale_sms.field_utm_campaign__display_name
 msgid "Display Name"

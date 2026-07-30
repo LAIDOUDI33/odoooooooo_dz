@@ -20,6 +20,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_event_crm
+msgid "Allow per-order lead creation mode"
+msgstr "Erlauben Sie den Modus für die Erstellung von Leads pro Auftrag"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_event_crm
+msgid "Website Events CRM"
+msgstr "Website Veranstaltungen CRM"
+
 #. module: website_event_crm
 #: model:ir.model.fields,field_description:website_event_crm.field_event_registration__display_name
 msgid "Display Name"

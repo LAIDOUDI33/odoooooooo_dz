@@ -23,6 +23,17 @@ msgstr ""
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_crm_iap_mine
+msgid "Generate Leads/Opportunities based on country, industries, size, etc."
+msgstr "Создание лидов/возможностей по странам, отраслям, размерам и т.д."
+
+#. module: crm_iap_mine
+#: model:ir.module.module,shortdesc:base.module_crm_iap_mine
+#: model:ir.ui.menu,name:crm_iap_mine.crm_menu_lead_generation
+msgid "Lead Generation"
+msgstr "Генерация Лидов"
+
 #. module: crm_iap_mine
 #. odoo-python
 #: code:addons/crm_iap_mine/models/crm_iap_lead_mining_request.py:0
@@ -621,11 +632,6 @@ msgstr "Лид"
 #: model:ir.model.fields,field_description:crm_iap_mine.field_crm_iap_lead_mining_request__lead_credits
 msgid "Lead Credits"
 msgstr "Баллы на Лиды"
-
-#. module: crm_iap_mine
-#: model:ir.ui.menu,name:crm_iap_mine.crm_menu_lead_generation
-msgid "Lead Generation"
-msgstr "Генерация Лидов"
 
 #. module: crm_iap_mine
 #: model:ir.model.fields,field_description:crm_iap_mine.field_crm_lead__lead_mining_request_id

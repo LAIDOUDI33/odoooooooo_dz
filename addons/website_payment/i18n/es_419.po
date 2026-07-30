@@ -21,6 +21,27 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_payment
+msgid ""
+"\n"
+"This is a bridge module that adds multi-website support for payment "
+"providers.\n"
+msgstr ""
+"\n"
+"Este es un módulo de enlace que agrega compatibilidad para varios sitios web "
+"para proveedores de pago.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_payment
+msgid "Payment integration with website"
+msgstr "Integración de pagos con el sitio web"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_payment
+msgid "Website Payment"
+msgstr "Pago en el sitio web"
+
 #. module: website_payment
 #: model_terms:ir.ui.view,arch_db:website_payment.res_config_settings_view_form
 msgid ""

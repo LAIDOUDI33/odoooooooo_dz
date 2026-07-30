@@ -26,6 +26,31 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_auth_totp_mail
+#, fuzzy
+msgid "2FA Invite mail"
+msgstr "2FA taklif xati"
+
+#. module: base
+#: model:ir.module.module,description:base.module_auth_totp_mail
+#, fuzzy
+msgid ""
+"\n"
+"2FA Invite mail\n"
+"===============\n"
+"Allow the users to invite another user to use Two-Factor authentication\n"
+"by sending an email to the target user. This email redirects them to:\n"
+"- the users security settings if the user is internal.\n"
+"- the portal security settings page if the user is not internal.\n"
+msgstr ""
+"2FA taklif xati =============== Foydalanuvchilarga boshqa foydalanuvchini "
+"ikki omilli autentifikatsiyadan foydalanishga taklif qilish imkonini bering. "
+"Buning uchun maqsadli foydalanuvchiga elektron xat yuboriladi. Ushbu xat "
+"ularni quyidagilarga yo‘naltiradi: - agar foydalanuvchi ichki bo‘lsa, "
+"foydalanuvchi xavfsizlik sozlamalariga; - agar foydalanuvchi tashqi bo‘lsa, "
+"portal xavfsizlik sozlamalari sahifasiga."
+
 #. module: auth_totp_mail
 #: model_terms:ir.ui.view,arch_db:auth_totp_mail.auth_totp_mail_form
 #, fuzzy

@@ -19,6 +19,16 @@ msgstr ""
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_self_order_qfpay
+msgid "Addon for the Self Order App that allows customers to pay by QFPay."
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_self_order_qfpay
+msgid "POS Self Order QFPay"
+msgstr ""
+
 #. module: pos_self_order_qfpay
 #: model:ir.model.fields,field_description:pos_self_order_qfpay.field_pos_payment_method__display_name
 msgid "Display Name"

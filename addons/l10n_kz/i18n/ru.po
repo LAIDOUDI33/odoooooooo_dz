@@ -20,6 +20,22 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_kz
+msgid ""
+"\n"
+"This provides a base chart of accounts and taxes template for use in Odoo "
+"for Kazakhstan.\n"
+msgstr ""
+"\n"
+"Этот модуль предоставляет базовый план счетов и шаблон налогов для "
+"использования в Odoo в Казахстане.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_kz
+msgid "Kazakhstan - Accounting"
+msgstr "Казахстан — Бухгалтерия"
+
 #. module: l10n_kz
 #: model:ir.model,name:l10n_kz.model_account_chart_template
 msgid "Account Chart Template"

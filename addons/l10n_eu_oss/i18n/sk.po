@@ -19,6 +19,40 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_eu_oss
+msgid ""
+"\n"
+"EU One Stop Shop (OSS) VAT\n"
+"==========================\n"
+"\n"
+"From July 1st 2021, EU businesses that are selling goods within the EU above "
+"EUR 10 000 to buyers located in another EU Member State need to register and "
+"pay VAT in the buyers’ Member State.\n"
+"Below this new EU-wide threshold you can continue to apply the domestic "
+"rules for VAT on your cross-border sales. In order to simplify the "
+"application of this EU directive, the One Stop Shop (OSS) registration "
+"scheme allows businesses to make a unique tax declaration.\n"
+"\n"
+"This module makes it possible by helping with the creation of the required "
+"EU fiscal positions and taxes in order to automatically apply and record the "
+"required taxes.\n"
+"\n"
+"All you have to do is check that the proposed mapping is suitable for the "
+"products and services you sell.\n"
+"\n"
+"References\n"
+"++++++++++\n"
+"Council Directive (EU) 2017/2455 Council Directive (EU) 2019/1995\n"
+"Council Implementing Regulation (EU) 2019/2026\n"
+"\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_eu_oss
+msgid "EU One Stop Shop (OSS)"
+msgstr ""
+
 #. module: l10n_eu_oss
 #. odoo-python
 #: code:addons/l10n_eu_oss/models/res_company.py:0

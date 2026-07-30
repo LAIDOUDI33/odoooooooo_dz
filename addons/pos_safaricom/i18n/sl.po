@@ -19,6 +19,16 @@ msgstr ""
 "n%100==4 ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_safaricom
+msgid "Integrate your POS with the Safaricom Payment Provider"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_safaricom
+msgid "POS Safaricom"
+msgstr ""
+
 #. module: pos_safaricom
 #. odoo-javascript
 #: code:addons/pos_safaricom/static/src/app/components/popups/mpesa_transaction_popup.xml:0

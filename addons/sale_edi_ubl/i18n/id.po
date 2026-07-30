@@ -22,6 +22,34 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_edi_ubl
+msgid ""
+"\n"
+"Electronic ordering module\n"
+"===========================\n"
+"\n"
+"Allows to import formats: UBL Bis 3.\n"
+"When uploading or pasting Files in order list view with order related data "
+"inside XML file or PDF\n"
+"File with embedded xml data will allow seller to retrieve Order data from "
+"Files.\n"
+msgstr ""
+"\n"
+"Modul electronic ordering \n"
+"===========================\n"
+"\n"
+"Memungkinkan untuk mengimpor format: UBL Bis 3.\n"
+"Saat mengunggah atau menempel File di tampilan order list dengan data "
+"terkait order di dalam file XML atau PDF\n"
+"File dengan data xml di-embed akan memungkinkan penjual untuk menerima data "
+"Order dari File.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_edi_ubl
+msgid "Import electronic orders with UBL"
+msgstr "Impor pesanan elektronik dengan UBL"
+
 #. module: sale_edi_ubl
 #. odoo-python
 #: code:addons/sale_edi_ubl/models/sale_edi_xml_ubl_bis3.py:0

@@ -19,6 +19,16 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_crm_sms
+msgid "Add SMS capabilities to CRM"
+msgstr "CRM에 SMS 기능 추가"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_crm_sms
+msgid "SMS in CRM"
+msgstr "CRM의 SMS"
+
 #. module: crm_sms
 #: model_terms:ir.ui.view,arch_db:crm_sms.crm_case_tree_view_oppor
 msgid "SMS"

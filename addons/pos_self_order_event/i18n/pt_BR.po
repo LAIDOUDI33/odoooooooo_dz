@@ -19,6 +19,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_self_order_event
+msgid "Link module between PoS Self Order and PoS Event"
+msgstr "Módulo de ligação entre PDV Autoatendimento e PDV Evento"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_self_order_event
+msgid "POS Self Order - Event"
+msgstr "Pedido automático no PDV - Evento"
+
 #. module: pos_self_order_event
 #. odoo-javascript
 #: code:addons/pos_self_order_event/static/src/app/pages/event_page/event_page.js:0

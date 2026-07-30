@@ -20,6 +20,17 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_spreadsheet_dashboard_stock_account
+#: model:ir.module.module,summary:base.module_spreadsheet_dashboard_stock_account
+msgid "Spreadsheet"
+msgstr "スプレッドシート"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_dashboard_stock_account
+msgid "Spreadsheet dashboard for stock"
+msgstr "スプレッドシートダッシュボード 在庫用"
+
 #. module: spreadsheet_dashboard_stock_account
 #. odoo-javascript
 #: code:addons/spreadsheet_dashboard_stock_account/data/files/warehouse_metrics_dashboard.json:0

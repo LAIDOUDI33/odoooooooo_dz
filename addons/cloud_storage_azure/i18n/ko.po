@@ -20,6 +20,16 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_cloud_storage_azure
+msgid "Cloud Storage Azure"
+msgstr "클라우드 저장 공간 Azure"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_cloud_storage_azure
+msgid "Store chatter attachments in the Azure cloud"
+msgstr "Azure 클라우드에 채팅 첨부 파일 저장하기"
+
 #. module: cloud_storage_azure
 #. odoo-python
 #: code:addons/cloud_storage_azure/models/ir_attachment.py:0

@@ -19,6 +19,46 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_pos_pine_labs
+msgid ""
+"\n"
+"Allow Pine Labs POS payments\n"
+"==============================\n"
+"\n"
+"This module is available only for companies that use INR currency.\n"
+"It enables customers to pay for their orders using debit/credit cards and "
+"UPI through Pine Labs POS terminals.\n"
+"A Pine Labs merchant account is required to process transactions.\n"
+"Features include:\n"
+"\n"
+"* Quick payments by swiping, scanning, or tapping your credit/debit card or "
+"UPI QR code at the payment terminal.\n"
+"* Supported cards: Visa, MasterCard, RuPay.\n"
+msgstr ""
+"\n"
+"Cho phép thanh toán qua Pine Labs POS\n"
+"==============================\n"
+"Phân hệ này chỉ dành cho các công ty sử dụng tiền tệ INR.\n"
+"Nó cho phép khách hàng thanh toán đơn hàng bằng thẻ ghi nợ/thẻ tín dụng và "
+"UPI thông qua các máy POS của Pine Labs.\n"
+"Yêu cầu có tài khoản người bán Pine Labs để xử lý giao dịch.\n"
+"Các tính năng bao gồm:\n"
+"\n"
+"* Thanh toán nhanh chóng bằng cách quẹt, quét hoặc chạm thẻ tín dụng/thẻ ghi "
+"nợ hoặc mã QR UPI tại máy POS.\n"
+"* Hỗ trợ các loại thẻ: Visa, MasterCard, RuPay.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_pine_labs
+msgid "Integrate your POS with Pine Labs payment terminals"
+msgstr "Tích hợp POS của bạn với thiết bị thanh toán Pine Labs"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_pine_labs
+msgid "POS Pine Labs"
+msgstr "POS Pine Labs"
+
 #. module: pos_pine_labs
 #: model:ir.model.fields,help:pos_pine_labs.field_pos_payment_method__pine_labs_client
 msgid "A client id issued directly to the merchant by Pine Labs."

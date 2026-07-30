@@ -20,6 +20,44 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_auth_totp
+msgid ""
+"\n"
+"Two-Factor Authentication (TOTP)\n"
+"================================\n"
+"Allows users to configure two-factor authentication on their user account\n"
+"for extra security, using time-based one-time passwords (TOTP).\n"
+"\n"
+"Once enabled, the user will need to enter a 6-digit code as provided\n"
+"by their authenticator app before being granted access to the system.\n"
+"All popular authenticator apps are supported.\n"
+"\n"
+"Note: logically, two-factor prevents password-based RPC access for users\n"
+"where it is enabled. In order to be able to execute RPC scripts, the user\n"
+"can setup API keys to replace their main password.\n"
+msgstr ""
+"\n"
+"Autenticazione a due fattori (TOTP)\n"
+"=================================\n"
+"Consente agli utenti di configurare l'autenticazione a due fattori nel "
+"proprio account\n"
+"per una maggiore sicurezza, utilizzando password monouso a tempo (TOTP).\n"
+"\n"
+"Una volta abilitata, prima di ottenere l'accesso al sistema l'utente dovrà\n"
+"inserire un codice a 6 cifre fornito dall'applicazione di autenticazione.\n"
+"Sono supportate tutte le applicazioni di autenticazione più diffuse.\n"
+"\n"
+"Nota: logicamente il doppio fattore, dove abilitato, impedisce l'accesso RPC "
+"per gli utenti\n"
+"basato su password. Per poter eseguire gli script RPC, l'utente\n"
+"può impostare le chiavi API per sostituire la password principale.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_auth_totp
+msgid "Two-Factor Authentication (TOTP)"
+msgstr "Autenticazione a due fattori (TOTP)"
+
 #. module: auth_totp
 #. odoo-python
 #: code:addons/auth_totp/controllers/home.py:0

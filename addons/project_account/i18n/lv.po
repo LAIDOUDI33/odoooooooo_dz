@@ -19,6 +19,27 @@ msgstr ""
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_account
+msgid ""
+"\n"
+"Allows the computation of some section for the project profitability\n"
+"==================================================================================================\n"
+"This module allows the computation of the 'Vendor Bills', 'Other Costs' and "
+"'Other Revenues' section for the project profitability, in the project "
+"update view.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_account
+msgid "Project - Account"
+msgstr "Projekti - Konti"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_account
+msgid "project profitability items computation"
+msgstr ""
+
 #. module: project_account
 #: model:ir.embedded.actions,name:project_account.project_embedded_action_analytic_items
 #: model:ir.embedded.actions,name:project_account.project_embedded_action_analytic_items_dashboard

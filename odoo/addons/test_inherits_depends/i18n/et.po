@@ -1,0 +1,58 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * base
+#
+# Translators:
+# Oliver Ernest, 2022
+# Aveli Kannel <aveli@avalah.ee>, 2022
+# Wanradt Koell <wanradt@gmail.com>, 2022
+# Gert Valdek <gert@airobot.ee>, 2022
+# Ants Peetsalu <ants@avalah.ee>, 2022
+# Helen Sulaoja <helen@avalah.ee>, 2022
+# Martin Anderon <martin@all-tec.ee>, 2022
+# Marek Pontus, 2022
+# Arma Gedonsky <armagedonsky@hot.ee>, 2022
+# Algo Kärp <algokarp@gmail.com>, 2022
+# Andre Roomet <andreroomet@gmail.com>, 2022
+# Martin Aavastik <martin@avalah.ee>, 2022
+# Egon Raamat <egon@avalah.ee>, 2022
+# Maidu Targama <m.targama@gmail.com>, 2022
+# Rivo Zängov <eraser@eraser.ee>, 2022
+# Martin Talts <martin.t@avalah.ee>, 2022
+# Piia Paurson <piia@avalah.ee>, 2022
+# Patrick-Jordan Kiudorv, 2022
+# Martin Trigaux, 2022
+# Leaanika Randmets, 2023
+# JanaAvalah, 2023
+# Anna, 2023
+# Triine Aavik <triine@avalah.ee>, 2023
+# Eneli Õigus <enelioigus@gmail.com>, 2023
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+# Kristina Pešehodko <kristina@avalah.ee>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-12 08:36+0000\n"
+"PO-Revision-Date: 2026-06-20 02:25+0000\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"Language-Team: Estonian <https://translate.odoo.com/projects/odoo-master/"
+"base/et/>\n"
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.6.1\n"
+
+#. module: base
+#: model:ir.module.module,description:base.module_test_inherits_depends
+msgid ""
+"A module to verify the inheritance using _inherits in non-original modules."
+msgstr ""
+"Moodul pärandamise kontrollimiseks, using_inherits in non-original modules."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_test_inherits_depends
+msgid "test-inherits-depends"
+msgstr "test-inherits-depends"

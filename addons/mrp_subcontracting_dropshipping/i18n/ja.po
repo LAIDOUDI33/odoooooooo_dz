@@ -20,6 +20,21 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_mrp_subcontracting_dropshipping
+msgid ""
+"\n"
+"This bridge module allows to manage subcontracting with the dropshipping "
+"module.\n"
+msgstr ""
+"\n"
+"このブリッジモジュールを使用すると、直送モジュールとの外注を管理できます。\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mrp_subcontracting_dropshipping
+msgid "Dropship and Subcontracting Management"
+msgstr "直送および外注管理"
+
 #. module: mrp_subcontracting_dropshipping
 #: model:ir.model,name:mrp_subcontracting_dropshipping.model_res_company
 msgid "Company"

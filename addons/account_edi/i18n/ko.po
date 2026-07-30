@@ -19,6 +19,36 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_edi
+msgid ""
+"\n"
+"Electronic Data Interchange\n"
+"=======================================\n"
+"EDI is the electronic interchange of business information using a "
+"standardized format.\n"
+"\n"
+"This is the base module for import and export of invoices in various EDI "
+"formats, and the\n"
+"the transmission of said documents to various parties involved in the "
+"exchange (other company,\n"
+"governements, etc.)\n"
+msgstr ""
+"\n"
+"전자 데이터 교환\n"
+"\n"
+"=======================================\n"
+"DI는 표준화된 형식을 사용하여 비즈니스 정보를 전자적으로 교환하는 것입니다.\n"
+"\n"
+"이것은 다양한 EDI 형식의 송장 가져 오기 및 내보내기를 위한 기본 모듈이며, \n"
+"해당 문서를 교환에 관련된 다양한 당사자 (타사, 정부 등)\n"
+"에게 전송합니다\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_edi
+msgid "Import/Export Invoices From XML/PDF"
+msgstr "XML/PDF에서 청구서 가져오기/내보내기"
+
 #. module: account_edi
 #. odoo-python
 #: code:addons/account_edi/models/account_move.py:0

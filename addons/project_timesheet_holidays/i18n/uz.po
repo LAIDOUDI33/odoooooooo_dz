@@ -26,6 +26,34 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_timesheet_holidays
+#, fuzzy
+msgid ""
+"\n"
+"Bridge module to integrate leaves in timesheet\n"
+"================================================\n"
+"\n"
+"This module allows to automatically log timesheets when employees are\n"
+"on leaves. Project and task can be configured company-wide.\n"
+msgstr ""
+"Ta'tillarni vaqt jadvaliga kiritish uchun ko‘prik moduli "
+"==================================================== Ushbu modul xodimlar "
+"ta'tilda bo‘lganida vaqt jadvalini avtomatik ravishda qayd etish imkonini "
+"beradi. Loyiha va vazifani butun kompaniya miqyosida sozlash mumkin."
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_timesheet_holidays
+#, fuzzy
+msgid "Schedule timesheet when on time off"
+msgstr "Dam olish vaqtida ish vaqti jadvalini rejalashtirish"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_timesheet_holidays
+#, fuzzy
+msgid "Timesheet when on Time Off"
+msgstr "Ta'tildagi vaqt jadvali"
+
 #. module: project_timesheet_holidays
 #: model:ir.model,name:project_timesheet_holidays.model_account_analytic_line
 #, fuzzy

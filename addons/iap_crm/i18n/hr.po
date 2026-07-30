@@ -20,6 +20,17 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_iap_crm
+#: model:ir.module.module,summary:base.module_iap_crm
+msgid "Bridge between IAP and CRM"
+msgstr "Most između IAP-a i CRM-a"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_iap_crm
+msgid "IAP / CRM"
+msgstr "IAP / CRM"
+
 #. module: iap_crm
 #: model:ir.model,website_form_label:iap_crm.model_crm_lead
 #, fuzzy

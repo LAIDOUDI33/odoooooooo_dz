@@ -16,6 +16,22 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_tn
+msgid ""
+"\n"
+"This is the module to manage the accounting chart for Tunisia in Odoo.\n"
+"=======================================================================\n"
+msgstr ""
+"\n"
+"Il s'agit du module pour gérer le plan comptable de la Tunisie dans Odoo.\n"
+"=======================================================================\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_tn
+msgid "Tunisia - Accounting"
+msgstr "Tunisie - Comptabilité"
+
 #. module: l10n_tn
 #: model:ir.model,name:l10n_tn.model_account_chart_template
 msgid "Account Chart Template"

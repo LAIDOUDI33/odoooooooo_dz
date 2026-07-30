@@ -24,6 +24,22 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_snailmail_account
+msgid ""
+"\n"
+"Allows users to send invoices by post\n"
+"=====================================================\n"
+msgstr ""
+"\n"
+"อนุญาตให้ผู้ใช้ส่งใบแจ้งหนี้ทางไปรษณีย์\n"
+"=====================================================\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_snailmail_account
+msgid "Snail Mail - Account"
+msgstr "Snail Mail - บัญชี"
+
 #. module: snailmail_account
 #. odoo-python
 #: code:addons/snailmail_account/wizard/account_move_send_batch_wizard.py:0

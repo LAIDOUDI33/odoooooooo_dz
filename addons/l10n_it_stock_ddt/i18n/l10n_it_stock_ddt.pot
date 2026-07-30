@@ -15,6 +15,33 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_it_stock_ddt
+msgid ""
+"\n"
+"Documento di Trasporto (DDT)\n"
+"\n"
+"Whenever goods are transferred between A and B, the DDT serves\n"
+"as a legitimation e.g. when the police would stop you.\n"
+"\n"
+"When you want to print an outgoing picking in an Italian company,\n"
+"it will print you the DDT instead.  It is like the delivery\n"
+"slip, but it also contains the value of the product,\n"
+"the transportation reason, the carrier, ... which make it a DDT.\n"
+"\n"
+"We also use a separate sequence for the DDT as the number should not\n"
+"have any gaps and should only be applied at the moment the goods are sent.\n"
+"\n"
+"When invoices are related to their sale order and the sale order with the\n"
+"delivery, the system will automatically calculate the linked DDTs for every\n"
+"invoice line to export in the FatturaPA XML.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_it_stock_ddt
+msgid "Italy - Stock DDT"
+msgstr ""
+
 #. module: l10n_it_stock_ddt
 #. odoo-python
 #: code:addons/l10n_it_stock_ddt/models/stock_picking.py:0

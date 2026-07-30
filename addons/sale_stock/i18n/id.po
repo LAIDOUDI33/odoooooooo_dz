@@ -26,6 +26,46 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_stock
+msgid ""
+"\n"
+"Manage sales quotations and orders\n"
+"==================================\n"
+"\n"
+"This module makes the link between the sales and warehouses management "
+"applications.\n"
+"\n"
+"Preferences\n"
+"-----------\n"
+"* Shipping: Choice of delivery at once or partial delivery\n"
+"* Invoicing: choose how invoices will be paid\n"
+"* Incoterms: International Commercial terms\n"
+"\n"
+msgstr ""
+"\n"
+"Kelola sales quotation dan pesanan\n"
+"==================================\n"
+"\n"
+"Modul ini membuat link di antara aplikasi sales dan manajemen warehouse.\n"
+"\n"
+"Preferensi\n"
+"-----------\n"
+"* Shipping: Pilihan pengiriman sekaligus atau separuh\n"
+"* Invoicing: pilih bagaimana faktur akan dibayar\n"
+"* Incoterms: International Commercial terms\n"
+"\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_stock
+msgid "Quotation, Sales Orders, Delivery & Invoicing Control"
+msgstr "Kontrol Quotation, Sale Order, Pengiriman & Faktur"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_stock
+msgid "Sales and Warehouse Management"
+msgstr "Manajemen Penjualan dan Gudang"
+
 #. module: sale_stock
 #: model_terms:ir.ui.view,arch_db:sale_stock.exception_on_picking
 msgid ""

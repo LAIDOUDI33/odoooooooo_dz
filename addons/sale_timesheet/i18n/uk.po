@@ -27,6 +27,35 @@ msgstr ""
 "(n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_timesheet
+msgid ""
+"\n"
+"Allows to sell timesheets in your sales order\n"
+"=============================================\n"
+"\n"
+"This module set the right product on all timesheet lines\n"
+"according to the order/contract you work on. This allows to\n"
+"have real delivered quantities in sales orders.\n"
+msgstr ""
+"\n"
+"Дозволяє продавати табелі у своєму замовленні на продаж\n"
+"=============================================\n"
+"\n"
+"Цей модуль встановлює правильний товар на всі рядки табелю\n"
+"відповідно до замовлення/контракту, на якому ви працюєте. Це дозволяє\n"
+"мати реальні доставлені кількості в замовленнях на продаж.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_timesheet
+msgid "Sales Timesheet"
+msgstr "Табель продажів"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_timesheet
+msgid "Sell based on timesheets"
+msgstr "Продавайте на основі табеля"
+
 #. module: sale_timesheet
 #. odoo-python
 #: code:addons/sale_timesheet/models/sale_order.py:0

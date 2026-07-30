@@ -24,6 +24,36 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_tax_python
+msgid ""
+"\n"
+"A tax defined as python code consists of two snippets of python code which "
+"are executed in a local environment containing data such as the unit price, "
+"product or partner.\n"
+"\n"
+"\"Applicable Code\" defines if the tax is to be applied.\n"
+"\n"
+"\"Python Code\" defines the amount of the tax.\n"
+msgstr ""
+"\n"
+"ภาษีที่กำหนดให้เป็นรหัส Python ประกอบด้วยตัวอย่างโค้ด Python สองชุดซึ่งดำเนินการในสภาพแวดล้อ"
+"มท้องถิ่นที่มีข้อมูล เช่น ราคาต่อหน่วย สินค้า หรือพาร์ทเนอร์\n"
+"\n"
+"\"รหัสที่ใช้บังคับ\" กำหนดว่าจะต้องเสียภาษีหรือไม่\n"
+"\n"
+"\"รหัส Python\" กำหนดจำนวนภาษี\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_tax_python
+msgid "Define Taxes as Python Code"
+msgstr "รหัส Python"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_account_tax_python
+msgid "Use python code to define taxes"
+msgstr "ใช้รหัส Python เพื่อกำหนดภาษี"
+
 #. module: account_tax_python
 #: model:ir.model.fields,help:account_tax_python.field_account_tax__amount_type
 msgid ""

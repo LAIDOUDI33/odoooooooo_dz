@@ -20,6 +20,18 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_event_crm_sale
+msgid ""
+"Add information of sale order linked to the registration for the creation of "
+"the lead."
+msgstr "영업제안 생성을 위해 등록과 연결된 판매 주문 정보를 추가합니다."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_event_crm_sale
+msgid "Event CRM Sale"
+msgstr "CRM 판매 행사"
+
 #. module: event_crm_sale
 #: model:ir.model.fields,field_description:event_crm_sale.field_event_registration__display_name
 msgid "Display Name"

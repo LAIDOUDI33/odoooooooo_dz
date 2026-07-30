@@ -22,6 +22,27 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_web_unsplash
+msgid ""
+"Explore the free high-resolution image library of Unsplash.com and find "
+"images to use in Odoo. An Unsplash search bar is added to the image library "
+"modal."
+msgstr ""
+"Unsplas. com-un  pulsuz yüksək görüntü imknalı şəkil kitabxanası tədqiq edin "
+"və  Odoo-da istifadə etmək üçün təsvirlər  tapın.  Unsplash axtarış barını   "
+"şəkil kitabxanası modelinə əlavə edin."
+
+#. module: base
+#: model:ir.module.module,summary:base.module_web_unsplash
+msgid "Find free high-resolution images from Unsplash"
+msgstr "Unsplash-dan yüksək icazəli pulsuz şəkillər tap"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_web_unsplash
+msgid "Unsplash Image Library"
+msgstr "Şəkil kitabxanasını ləğv edin"
+
 #. module: web_unsplash
 #: model:ir.model.fields,field_description:web_unsplash.field_res_config_settings__unsplash_access_key
 msgid "Access Key"

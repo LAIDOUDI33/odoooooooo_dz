@@ -21,6 +21,17 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_spreadsheet_dashboard
+#: model:ir.module.module,summary:base.module_spreadsheet_dashboard
+msgid "Spreadsheet"
+msgstr "Tabulka"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_dashboard
+msgid "Spreadsheet dashboard"
+msgstr "Tabulky - Ovládací panely"
+
 #. module: spreadsheet_dashboard
 #. odoo-python
 #: code:addons/spreadsheet_dashboard/models/spreadsheet_dashboard.py:0

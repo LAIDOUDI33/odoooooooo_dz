@@ -33,6 +33,47 @@ msgstr ""
 "n%100==4 ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_event_sale
+msgid ""
+"\n"
+"Creating registration with sales orders.\n"
+"========================================\n"
+"\n"
+"This module allows you to automate and connect your registration creation "
+"with\n"
+"your main sale flow and therefore, to enable the invoicing feature of "
+"registrations.\n"
+"\n"
+"It defines a new kind of service products that offers you the possibility "
+"to\n"
+"choose an event category associated with it. When you encode a sales order "
+"for\n"
+"that product, you will be able to choose an existing event of that category "
+"and\n"
+"when you confirm your sales order it will automatically create a "
+"registration for\n"
+"this event.\n"
+msgstr ""
+"\n"
+"Ustvarjanje registracije z naročili.\n"
+"====================================\n"
+"\n"
+"Ta modul ti omogoča, da avtomatiziraš in povežeš ustvarjanje registracije s\n"
+"tvojim glavnim prodajnim tokom in tako omogočiš funkcije izdaje računov "
+"registracij.\n"
+"\n"
+"Opredeljuje novo vrsto storitvenih izdelkov, ki ti ponuja možnost, da\n"
+"izbereš kategorijo dogodkov, povezanih z njo. Ko kodiraš naročilo za\n"
+"ta izdelek, lahko izbereš že obstoječi dogodek te kategorije in\n"
+"ko potrdiš naročilo, se bo samodejno ustvarila registracija za\n"
+"ta dogodek.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_event_sale
+msgid "Events Sales"
+msgstr "Prodajni dogodki"
+
 #. module: event_sale
 #: model_terms:ir.ui.view,arch_db:event_sale.event_registration_change_exception
 msgid ""

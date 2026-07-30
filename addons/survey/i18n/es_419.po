@@ -22,6 +22,50 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_survey
+msgid ""
+"\n"
+"Create beautiful surveys and visualize answers\n"
+"==============================================\n"
+"\n"
+"It depends on the answers or reviews of some questions by different users. "
+"A\n"
+"survey may have multiple pages. Each page may contain multiple questions "
+"and\n"
+"each question may have multiple answers. Different users may give different\n"
+"answers of question and according to that survey is done. Partners are also\n"
+"sent mails with personal token for the invitation of the survey.\n"
+msgstr ""
+"\n"
+"Cree encuestas útiles y visualice las respuestas\n"
+"==============================================\n"
+"\n"
+"Depende de las respuestas o comentarios de algunas preguntas de diferentes "
+"usuarios. Una\n"
+"encuesta puede tener varias páginas, cada página puede incluir varias "
+"preguntas y\n"
+"cada pregunta puede tener varias respuestas. Diferentes usuarios pueden "
+"proporcionar distintas\n"
+"respuestas a la pregunta y realizar la encuesta según las respuestas. Los "
+"contactos también reciben\n"
+"un correo en el que se les proporciona un token personal para invitarles a "
+"participar en la encuesta.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_survey
+msgid "Send your surveys or share them live."
+msgstr "Envíe sus encuestas o compártalas en vivo"
+
+#. module: survey
+#: model:ir.actions.act_window,name:survey.action_survey_form
+#: model:ir.module.module,shortdesc:base.module_survey
+#: model:ir.ui.menu,name:survey.menu_survey_form
+#: model:ir.ui.menu,name:survey.menu_surveys
+#: model:res.groups.privilege,name:survey.res_groups_privilege_surveys
+msgid "Surveys"
+msgstr "Encuestas"
+
 #. module: survey
 #: model:ir.model.fields,field_description:survey.field_survey_survey__question_count
 msgid "# Questions"
@@ -4410,14 +4454,6 @@ msgstr "Encuesta: éxito de la certificación"
 #: model:mail.template,name:survey.mail_template_user_input_invite
 msgid "Survey: Invite"
 msgstr "Encuesta: invitación"
-
-#. module: survey
-#: model:ir.actions.act_window,name:survey.action_survey_form
-#: model:ir.ui.menu,name:survey.menu_survey_form
-#: model:ir.ui.menu,name:survey.menu_surveys
-#: model:res.groups.privilege,name:survey.res_groups_privilege_surveys
-msgid "Surveys"
-msgstr "Encuestas"
 
 #. module: survey
 #: model:survey.question.answer,value:survey.survey_demo_burger_quiz_p4_q1_sug3

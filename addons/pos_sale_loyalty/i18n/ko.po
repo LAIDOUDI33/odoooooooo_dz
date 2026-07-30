@@ -19,6 +19,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_pos_sale_loyalty
+msgid ""
+"\n"
+"This module correct some behaviors when both module are installed.\n"
+msgstr ""
+"\n"
+"이 모듈은 두 모듈이 모두 설치된 경우 동작을 수정합니다.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_sale_loyalty
+msgid "Link module between pos_sale and pos_loyalty"
+msgstr "pos_sale 과 pos_loyalty 사이의 연결 모듈"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_sale_loyalty
+msgid "POS - Sales Loyality"
+msgstr "POS - 판매 적립"
+
 #. module: pos_sale_loyalty
 #: model:ir.model.fields,field_description:pos_sale_loyalty.field_sale_order_line__display_name
 msgid "Display Name"

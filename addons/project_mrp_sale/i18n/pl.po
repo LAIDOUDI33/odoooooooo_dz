@@ -19,6 +19,16 @@ msgstr ""
 "|| n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_mrp_sale
+msgid "MRP Project Sale"
+msgstr "Projekt Sprzedaż MRP"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_mrp_sale
+msgid "Technical Bridge"
+msgstr "Pomost techniczny"
+
 #. module: project_mrp_sale
 #: model:ir.model,name:project_mrp_sale.model_account_analytic_line
 msgid "Analytic Line"

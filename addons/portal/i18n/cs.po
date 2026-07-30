@@ -31,6 +31,34 @@ msgstr ""
 "<= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_portal
+msgid ""
+"\n"
+"This module adds required base code for a fully integrated customer portal.\n"
+"It contains the base controller class and base templates. Business addons\n"
+"will add their specific templates and controllers to extend the customer\n"
+"portal.\n"
+"\n"
+"This module contains most code coming from odoo v10 website_portal. Purpose\n"
+"of this module is to allow the display of a customer portal without having\n"
+"a dependency towards website editing and customization capabilities."
+msgstr ""
+"\n"
+"Tento modul přidává požadovaný základní kód pro plně integrovaný zákaznický "
+"portál. Obsahuje základní třídu řadiče a základní šablony. Obchodní doplňky "
+"přidají své konkrétní šablony a řadiče k rozšíření zákaznického portálu.\n"
+"\n"
+"Tento modul obsahuje většinu kódu pocházejícího z odoo v10 website_portal. "
+"Účelem tohoto modulu je umožnit zobrazení zákaznického portálu bez "
+"závislosti na možnostech úprav a přizpůsobení webu."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_portal
+#: model:ir.module.module,summary:base.module_portal
+msgid "Customer Portal"
+msgstr "Zákaznický portál"
+
 #. module: portal
 #: model_terms:ir.ui.view,arch_db:portal.portal_my_security
 msgid "\" to validate your action."

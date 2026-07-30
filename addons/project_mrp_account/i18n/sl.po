@@ -21,6 +21,16 @@ msgstr ""
 "n%100==4 ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_project_mrp_account
+msgid "Monitor MRP account using project"
+msgstr "Spremljanje računa MRP-Proizvodnja z uporabo projekta"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_mrp_account
+msgid "MRP Account Project"
+msgstr "Projekt računa za proizvodnjo - MRP"
+
 #. module: project_mrp_account
 #. odoo-python
 #: code:addons/project_mrp_account/models/stock_move.py:0

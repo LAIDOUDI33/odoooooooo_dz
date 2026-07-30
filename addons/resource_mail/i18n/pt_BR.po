@@ -20,6 +20,20 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_resource_mail
+msgid ""
+"Integrate features developped in Mail in use case involving resources "
+"instead of users"
+msgstr ""
+"Integrar funcionalidades desenvolvidas no E-mail em casos de uso que "
+"envolvem recursos em vez de usuários"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_resource_mail
+msgid "Resource Mail"
+msgstr "E-mail de recurso"
+
 #. module: resource_mail
 #. odoo-javascript
 #: code:addons/resource_mail/static/src/views/fields/many2many_avatar_resource/many2many_avatar_resource_field.xml:0

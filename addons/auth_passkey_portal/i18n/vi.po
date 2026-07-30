@@ -20,6 +20,33 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_auth_passkey_portal
+msgid ""
+"\n"
+"The implementation of Passkeys using the webauthn protocol.\n"
+"===========================================================\n"
+"\n"
+"Passkeys are a secure alternative to a username and a password.\n"
+"When a user logs in with a Passkey, MFA will not be required.\n"
+msgstr ""
+"\n"
+"Triển khai Khoá truy cập bằng giao thức webauthn.\n"
+"===========================================================\n"
+"\n"
+"Khoá truy cập là giải pháp thay thế an toàn cho tên người dùng và mật khẩu.\n"
+"Khi người dùng đăng nhập bằng Khoá truy cập, MFA sẽ không được yêu cầu.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_auth_passkey_portal
+msgid "Passkeys for portal users"
+msgstr "Khóa truy cập cho người dùng cổng thông tin"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_auth_passkey_portal
+msgid "Passkeys Portal"
+msgstr ""
+
 #. module: auth_passkey_portal
 #: model_terms:ir.ui.view,arch_db:auth_passkey_portal.passkeys_portal_hook
 msgid "Add Passkey"

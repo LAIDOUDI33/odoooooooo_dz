@@ -25,6 +25,25 @@ msgstr ""
 "n%100==4 ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_event_sale
+msgid ""
+"\n"
+"Sell event tickets through eCommerce app.\n"
+msgstr ""
+"\n"
+"Prodaja vstopnic za dogodke prek aplikacije za e-trgovino.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_event_sale
+msgid "Online Event Ticketing"
+msgstr "Spletne vstopnice za dogodek"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_event_sale
+msgid "Sell event tickets online"
+msgstr "Prodajaj vstopnice za dogodek preko spleta"
+
 #. module: website_event_sale
 #: model_terms:ir.ui.view,arch_db:website_event_sale.event_confirmation
 msgid "<b>End</b>"

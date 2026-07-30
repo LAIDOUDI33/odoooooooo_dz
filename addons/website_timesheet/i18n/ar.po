@@ -21,6 +21,27 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_timesheet
+msgid ""
+"\n"
+"When hiding the timesheets in the portal, this module allows also hiding "
+"timesheet information on other records.\n"
+msgstr ""
+"\n"
+"عند إخفاء الجداول الزمنية في البوابة، يتيح لك هذا التطبيق أيضاً إخفاء معلومات "
+"الجداول الزمنية في السجلات الأخرى.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_timesheet
+msgid "Allow hiding timesheet information in the portal"
+msgstr "السماح بإخفاء معلومات الجداول الزمنية في البوابة"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_timesheet
+msgid "Hide Portal Timesheet Information"
+msgstr "إخفاء معلومات الجداول الزمنية للبوابة"
+
 #. module: website_timesheet
 #: model:ir.model,name:website_timesheet.model_account_analytic_line
 msgid "Analytic Line"

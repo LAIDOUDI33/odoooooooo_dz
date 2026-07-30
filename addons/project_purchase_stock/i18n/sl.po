@@ -19,6 +19,18 @@ msgstr ""
 "n%100==4 ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_purchase_stock
+msgid "Add a project link between POs and their generated stock pickings."
+msgstr ""
+"Dodajte povezavo projekta med naročili in njihovimi generiranimi ponudbami "
+"zalog."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_purchase_stock
+msgid "Project - Purchase - Stock"
+msgstr "Projekt - Nakup - Zaloga"
+
 #. module: project_purchase_stock
 #: model:ir.model.fields,field_description:project_purchase_stock.field_purchase_order_line__display_name
 #: model:ir.model.fields,field_description:project_purchase_stock.field_stock_move__display_name

@@ -26,6 +26,16 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_payment
+msgid "Payment Engine"
+msgstr "決済エンジン"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_payment
+msgid "The payment engine used by payment provider modules."
+msgstr "決済プロバイダモジュールで使用される決済エンジン。"
+
 #. module: payment
 #. odoo-python
 #: code:addons/payment/models/payment_provider.py:0

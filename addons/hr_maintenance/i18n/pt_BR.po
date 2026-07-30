@@ -24,6 +24,25 @@ msgstr ""
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_maintenance
+msgid ""
+"\n"
+"Bridge between HR and Maintenance."
+msgstr ""
+"\n"
+"Ponte entre RH e Manutenção."
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_maintenance
+msgid "Equipment, Assets, Internal Hardware, Allocation Tracking"
+msgstr "Equipamentos, ativos, hardware interno, rastreamento de alocações"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_maintenance
+msgid "Maintenance - HR"
+msgstr "Manutenção - RH"
+
 #. module: hr_maintenance
 #. odoo-python
 #: code:addons/hr_maintenance/models/hr_employee_departure.py:0

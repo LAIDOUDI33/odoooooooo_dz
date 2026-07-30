@@ -36,6 +36,35 @@ msgstr ""
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_check_printing
+msgid ""
+"\n"
+"This module offers the basic functionalities to make payments by printing "
+"checks.\n"
+"It must be used as a dependency for modules that provide country-specific "
+"check templates.\n"
+"The check settings are located in the accounting journals configuration "
+"page.\n"
+msgstr ""
+"\n"
+"Ten moduł oferuje podstawowe funkcje do dokonywania płatności za pomocą "
+"drukowania czeków.\n"
+"Musi być używany jako zależność dla modułów, które zapewniają szablony "
+"sprawdzania specyficzne dla danego kraju.\n"
+"Ustawienia sprawdzania znajdują się na stronie konfiguracji dzienników "
+"księgowych.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_check_printing
+msgid "Check Printing Base"
+msgstr "Podstawa drukowania czeków"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_account_check_printing
+msgid "Check printing basic features"
+msgstr "Sprawdź podstawowe funkcje drukowania"
+
 #. module: account_check_printing
 #. odoo-python
 #: code:addons/account_check_printing/models/account_journal.py:0

@@ -18,6 +18,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_address_extended
+msgid "Centralize employee information"
+msgstr "Centralize informações dos funcionários"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_address_extended
+msgid "HR Address Extended"
+msgstr ""
+
 #. module: hr_address_extended
 #: model:ir.model.fields,help:hr_address_extended.field_hr_employee__private_country_enforce_cities
 #: model:ir.model.fields,help:hr_address_extended.field_hr_version__private_country_enforce_cities

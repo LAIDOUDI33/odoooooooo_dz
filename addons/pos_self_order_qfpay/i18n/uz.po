@@ -26,6 +26,20 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_self_order_qfpay
+#, fuzzy
+msgid "Addon for the Self Order App that allows customers to pay by QFPay."
+msgstr ""
+"Mijozlarga QFPay orqali to‘lash imkonini beruvchi o‘ziga-o‘zi buyurtma "
+"berish ilovasi uchun qo‘shimcha"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_self_order_qfpay
+#, fuzzy
+msgid "POS Self Order QFPay"
+msgstr "POS o‘z-o‘ziga xizmat QFPay"
+
 #. module: pos_self_order_qfpay
 #: model:ir.model.fields,field_description:pos_self_order_qfpay.field_pos_payment_method__display_name
 #, fuzzy

@@ -23,6 +23,28 @@ msgstr ""
 "n%100==4 ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_mass_mailing_event_track
+msgid ""
+"\n"
+"Mass mail event track speakers\n"
+"==============================\n"
+"\n"
+"Bridge module adding UX requirements to ease mass mailing of event track "
+"speakers.\n"
+msgstr ""
+"\n"
+"Govorniki na dogodku z množično pošto\n"
+"==============================\n"
+"\n"
+"Modul Bridge dodaja zahteve UX za lažje množično pošiljanje govorcev na "
+"dogodkih.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_event_track
+msgid "Mass mailing on track speakers"
+msgstr "Množično pošiljanje govorcem"
+
 #. module: mass_mailing_event_track
 #: model_terms:ir.ui.view,arch_db:mass_mailing_event_track.event_event_view_form_inherit_mass_mailing_track
 msgid "Contact Speakers"

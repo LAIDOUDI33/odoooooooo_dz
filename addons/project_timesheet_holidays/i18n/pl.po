@@ -32,6 +32,35 @@ msgstr ""
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_timesheet_holidays
+msgid ""
+"\n"
+"Bridge module to integrate leaves in timesheet\n"
+"================================================\n"
+"\n"
+"This module allows to automatically log timesheets when employees are\n"
+"on leaves. Project and task can be configured company-wide.\n"
+msgstr ""
+"\n"
+"Moduł łączący do integracji nieobecności w ewidencji czasu pracy\n"
+"================================================\n"
+"\n"
+"Ten moduł pozwala na automatyczne rejestrowanie kart pracy, kiedy pracownicy "
+"są\n"
+"nieobecni. Projekt i Zadania mogą być skonfigurowane na poziomie całej "
+"firmy.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_timesheet_holidays
+msgid "Schedule timesheet when on time off"
+msgstr "Planowanie ewidencji czasu pracy w czasie wolnym"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_timesheet_holidays
+msgid "Timesheet when on Time Off"
+msgstr "Karta pracy w czasie wolnym"
+
 #. module: project_timesheet_holidays
 #: model:ir.model,name:project_timesheet_holidays.model_account_analytic_line
 msgid "Analytic Line"

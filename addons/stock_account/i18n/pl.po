@@ -40,6 +40,49 @@ msgstr ""
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_stock_account
+msgid ""
+"\n"
+"WMS Accounting module\n"
+"======================\n"
+"This module makes the link between the 'stock' and 'account' modules and "
+"allows you to create accounting entries to value your stock movements\n"
+"\n"
+"Key Features\n"
+"------------\n"
+"* Stock Valuation (periodical or automatic)\n"
+"* Invoice from Picking\n"
+"\n"
+"Dashboard / Reports for Warehouse Management includes:\n"
+"------------------------------------------------------\n"
+"* Stock Inventory Value at given date (support dates in the past)\n"
+msgstr ""
+"\n"
+"Moduł księgowania WMS\n"
+"======================\n"
+"Ten moduł tworzy łącze pomiędzy modułami \"zapasy\" i \"konto\" i umożliwia "
+"tworzenie zapisów księgowych w celu oszacowania ruchów magazynowych\n"
+"\n"
+"Kluczowe cechy\n"
+"------------\n"
+"* Wycena zapasów (okresowa lub automatyczna)\n"
+"* Faktura od kompletacji\n"
+"\n"
+"Konsola / Raporty dla Zarządzania Magazynem zawierają:\n"
+"------------------------------------------------------\n"
+"* Wartość zapasów magazynowych w danej dacie (obsługuje daty z przeszłości)\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_stock_account
+msgid "Inventory, Logistic, Valuation, Accounting"
+msgstr "Magazyn, logistyka, wycena, księgowość"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_stock_account
+msgid "WMS Accounting"
+msgstr "Księgowość magazynowa"
+
 #. module: stock_account
 #. odoo-python
 #: code:addons/stock_account/models/stock_quant.py:0

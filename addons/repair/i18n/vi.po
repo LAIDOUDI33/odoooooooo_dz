@@ -25,6 +25,51 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_repair
+msgid ""
+"\n"
+"The aim is to have a complete module to manage all products repairs.\n"
+"====================================================================\n"
+"\n"
+"The following topics are covered by this module:\n"
+"------------------------------------------------------\n"
+"    * Add/remove products in the reparation\n"
+"    * Impact for stocks\n"
+"    * Warranty concept\n"
+"    * Repair quotation report\n"
+"    * Notes for the technician and for the final customer\n"
+msgstr ""
+"\n"
+"Mục đích là có được một phân hệ hoàn chỉnh để quản lý mọi sửa chữa sản "
+"phẩm.\n"
+"====================================================================\n"
+"\n"
+"Phân hệ này bao gồm các chủ đề sau đây:\n"
+"---------------------------------------------------------- ----\n"
+"* Thêm/loại bỏ sản phẩm trong sửa chữa\n"
+"* Tác động đối với tồn kho\n"
+"* Khái niệm bảo hành\n"
+"* Báo cáo báo giá sửa chữa\n"
+"* Ghi chú cho kỹ thuật viên và cho khách hàng cuối cùng\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_repair
+msgid "Repair damaged products"
+msgstr "Sửa các sản phẩm bị hư hoặc hỏng"
+
+#. module: repair
+#. odoo-python
+#: code:addons/repair/models/stock_warehouse.py:0
+#: model:ir.module.module,shortdesc:base.module_repair
+#: model:ir.ui.menu,name:repair.menu_repair_order
+#: model:ir.ui.menu,name:repair.repair_menu
+#: model:stock.picking.type,name:repair.picking_type_warehouse0_repair
+#: model_terms:ir.ui.view,arch_db:repair.view_partner_form
+#: model_terms:ir.ui.view,arch_db:repair.view_sale_order_form_inherit_repair
+msgid "Repairs"
+msgstr "Sửa chữa"
+
 #. module: repair
 #. odoo-python
 #: code:addons/repair/models/stock_warehouse.py:0
@@ -1223,17 +1268,6 @@ msgstr "Đã sửa"
 #: model:ir.model.fields,field_description:repair.field_stock_lot__repaired_count
 msgid "Repaired count"
 msgstr "Số lượng đã sửa chữa"
-
-#. module: repair
-#. odoo-python
-#: code:addons/repair/models/stock_warehouse.py:0
-#: model:ir.ui.menu,name:repair.menu_repair_order
-#: model:ir.ui.menu,name:repair.repair_menu
-#: model:stock.picking.type,name:repair.picking_type_warehouse0_repair
-#: model_terms:ir.ui.view,arch_db:repair.view_partner_form
-#: model_terms:ir.ui.view,arch_db:repair.view_sale_order_form_inherit_repair
-msgid "Repairs"
-msgstr "Sửa chữa"
 
 #. module: repair
 #: model_terms:ir.ui.view,arch_db:repair.view_repair_order_form

@@ -15,6 +15,11 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_us
+msgid "United States - Localizations"
+msgstr ""
+
 #. module: l10n_us
 #: model_terms:res.company,invoice_terms_html:l10n_us.demo_company_us
 msgid ""

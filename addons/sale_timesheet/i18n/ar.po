@@ -27,6 +27,35 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_timesheet
+msgid ""
+"\n"
+"Allows to sell timesheets in your sales order\n"
+"=============================================\n"
+"\n"
+"This module set the right product on all timesheet lines\n"
+"according to the order/contract you work on. This allows to\n"
+"have real delivered quantities in sales orders.\n"
+msgstr ""
+"\n"
+"يتيح لك بيع أوقات الجداول الزمنية في أمر المبيعات\n"
+"=============================================\n"
+"\n"
+"يقوم هذا التطبيق بتعيين المنتج الصحيح في كافة بنود الجدول الزمني\n"
+"حسب الأمر/العقد الذي تعمل عليه. يسمح لك هذا بإدراج\n"
+"كميات مستلمة حقيقية في أوامر البيع.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_timesheet
+msgid "Sales Timesheet"
+msgstr "الجدول الزمني للمبيعات"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_timesheet
+msgid "Sell based on timesheets"
+msgstr "البيع حسب الجداول الزمنية"
+
 #. module: sale_timesheet
 #. odoo-python
 #: code:addons/sale_timesheet/models/sale_order.py:0

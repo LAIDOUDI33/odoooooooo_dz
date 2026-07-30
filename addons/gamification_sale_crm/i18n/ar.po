@@ -23,6 +23,20 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_gamification_sale_crm
+msgid "CRM Gamification"
+msgstr "استخدام التلعيب في تطبيق إدارة علاقات العملاء"
+
+#. module: base
+#: model:ir.module.module,description:base.module_gamification_sale_crm
+msgid ""
+"Example of goal definitions and challenges that can be used related to the "
+"usage of the CRM Sale module."
+msgstr ""
+"مثال على تحديد الأهداف والتحديات التي يمكن استخدامها مرتبطة باستخدام تطبيق "
+"مبيعات إدارة علاقات العملاء."
+
 #. module: gamification_sale_crm
 #: model:gamification.goal.definition,name:gamification_sale_crm.definition_crm_nbr_customer_refunds
 msgid "Customer Credit Notes"

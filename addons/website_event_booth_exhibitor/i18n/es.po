@@ -19,6 +19,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_event_booth_exhibitor
+msgid ""
+"\n"
+"Automatically create a sponsor when renting a booth.\n"
+msgstr ""
+"\n"
+"Cree un patrocinador automáticamente al alquilar un estand.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_event_booth_exhibitor
+msgid "Booths/Exhibitors Bridge"
+msgstr "Enlace entre estands y expositores"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_event_booth_exhibitor
+msgid "Event Booths, automatically create a sponsor."
+msgstr "Estands para eventos, cree automáticamente un patrocinador."
+
 #. module: website_event_booth_exhibitor
 #: model_terms:ir.ui.view,arch_db:website_event_booth_exhibitor.event_booth_booked_template
 msgid "<b>Sponsor</b>:"

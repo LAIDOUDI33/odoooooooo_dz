@@ -19,6 +19,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_cloud_storage_google
+msgid "Cloud Storage Google"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_cloud_storage_google
+msgid "Store chatter attachments in the Google cloud"
+msgstr ""
+
 #. module: cloud_storage_google
 #. odoo-python
 #: code:addons/cloud_storage_google/models/ir_attachment.py:0

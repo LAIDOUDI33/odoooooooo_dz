@@ -20,6 +20,16 @@ msgstr ""
 "|| n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_payment_dpo
+msgid "A Kenyan payment provider covering several African countries."
+msgstr "Kenijski operator płatności obejmujący kilka krajów afrykańskich."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_payment_dpo
+msgid "Payment Provider: DPO"
+msgstr "Operator płatności: DPO"
+
 #. module: payment_dpo
 #: model:payment.method,name:payment_dpo.payment_method_amex
 msgid "American Express"

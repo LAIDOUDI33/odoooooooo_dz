@@ -15,6 +15,11 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_calendar
+msgid "Display Working Hours in Calendar"
+msgstr ""
+
 #. module: hr_calendar
 #: model_terms:ir.ui.view,arch_db:hr_calendar.homework_location_wizard_view_form
 msgid "<i class=\"oi ms-1\" data-icon=\"schedule\" title=\"Date\"/>"

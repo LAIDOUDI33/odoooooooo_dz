@@ -26,6 +26,22 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_self_order_pine_labs
+#, fuzzy
+msgid ""
+"An addon for the Self Order App (KIOSK) that allows customers to pay using "
+"the Pine Labs POS Terminal."
+msgstr ""
+"Mijozlarga Pine Labs POS terminali orqali to‘lov qilish imkonini beruvchi "
+"o‘ziga xizmat ko‘rsatish ilovasi (KIOSK) uchun qo‘shimcha dastur."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_self_order_pine_labs
+#, fuzzy
+msgid "POS Self Order Pine Labs"
+msgstr "POS o‘z-o‘ziga xizmat Pine Labs"
+
 #. module: pos_self_order_pine_labs
 #: model:ir.model.fields,field_description:pos_self_order_pine_labs.field_pos_payment_method__display_name
 #, fuzzy

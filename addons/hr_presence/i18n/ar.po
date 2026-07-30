@@ -25,6 +25,36 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_presence
+msgid ""
+"\n"
+"Control Employees Presence\n"
+"==========================\n"
+"\n"
+"Based on:\n"
+"    * The IP Address\n"
+"    * The User's Session\n"
+"    * The Sent Emails\n"
+"\n"
+"Allows to contact directly the employee in case of unjustified absence.\n"
+msgstr ""
+"\n"
+"التحكم في حضور الموظفين\n"
+"==========================\n"
+"\n"
+"بناءً على:\n"
+"    * عنوان IP\n"
+"    * جلسة المستخدم\n"
+"    * رسائل البريد الإلكتروني المرسلة\n"
+"\n"
+"يتيح لك التواصل مع الموظف مباشرة في حال الغياب دون عذر.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_presence
+msgid "Employee Presence Control"
+msgstr "مراقبة حضور الموظف"
+
 #. module: hr_presence
 #: model:mail.template,body_html:hr_presence.mail_template_presence
 msgid ""

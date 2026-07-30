@@ -21,6 +21,17 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_iap_crm
+#: model:ir.module.module,summary:base.module_iap_crm
+msgid "Bridge between IAP and CRM"
+msgstr "وسيط بين عمليات الشراء داخل التطبيق (IAP) وإدارة علاقات العملاء"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_iap_crm
+msgid "IAP / CRM"
+msgstr "الوكيل المدرك للهوية / إدارة علاقات العملاء"
+
 #. module: iap_crm
 #: model:ir.model,website_form_label:iap_crm.model_crm_lead
 msgid "Create an Opportunity"

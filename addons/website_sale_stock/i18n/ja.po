@@ -24,6 +24,34 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_sale_stock
+msgid ""
+"\n"
+"Manage the inventory of your products and display their availability status "
+"in your eCommerce store.\n"
+"In case of stockout, you can decide to block further sales or to keep "
+"selling.\n"
+"A default behavior can be selected in the Website settings.\n"
+"Then it can be made specific at the product level.\n"
+msgstr ""
+"\n"
+"プロダクトの在庫を管理し、eコマースストアでの在庫状況を表示します。\n"
+"在庫切れの場合は、それ以上の販売をブロックするか、販売を継続するかを決定でき"
+"ます。\n"
+"デフォルトの動作は、ウェブサイトの設定で選択できます。その後プロダクトレベル"
+"で詳細に設定することができます。\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_sale_stock
+msgid "Manage product inventory & availability"
+msgstr "プロダクト在庫および在庫状況管理"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_sale_stock
+msgid "Product Availability"
+msgstr "プロダクト在庫状況"
+
 #. module: website_sale_stock
 #. odoo-javascript
 #: code:addons/website_sale_stock/static/src/js/product_card/product_card.js:0

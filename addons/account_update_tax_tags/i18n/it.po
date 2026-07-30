@@ -19,6 +19,37 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_update_tax_tags
+msgid ""
+"\n"
+"This module allows updating tax grids on existing accounting entries.\n"
+"In debug mode a button to update your entries' tax grids will be available\n"
+"in Accounting settings.\n"
+"This is typically useful after some legal changes were done on the tax "
+"report,\n"
+"requiring a new tax configuration.\n"
+msgstr ""
+"\n"
+"Il modulo consente di aggiornare le griglie con le imposte per registrazioni "
+"contabili esistenti.\n"
+"In modalità di debug, nelle impostazioni relative alla Contabilità, sarà "
+"disponibile un pulsante per aggiornare le griglie\n"
+"delle registrazioni.\n"
+"Utile dopo la messa a punto di alcune modifiche legali alla dichiarazione "
+"fiscale,\n"
+"richiedendo una nuova configurazione per le imposte.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_update_tax_tags
+msgid "Account - Allow updating tax grids"
+msgstr "Conto - Consenti il caricamento di griglie imposte"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_account_update_tax_tags
+msgid "Allow updating tax grids on existing entries"
+msgstr "Permetti di aggiornare le griglie imposte per registrazioni esistenti"
+
 #. module: account_update_tax_tags
 #: model:ir.model.fields,field_description:account_update_tax_tags.field_account_update_tax_tags_wizard__company_id
 msgid "Company"

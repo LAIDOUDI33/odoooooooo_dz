@@ -25,6 +25,63 @@ msgstr ""
 "0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_lunch
+msgid ""
+"\n"
+"The base module to manage lunch.\n"
+"================================\n"
+"\n"
+"Many companies order sandwiches, pizzas and other, from usual vendors, for "
+"their employees to offer them more facilities.\n"
+"\n"
+"However lunches management within the company requires proper administration "
+"especially when the number of employees or vendors is important.\n"
+"\n"
+"The “Lunch Order” module has been developed to make this management easier "
+"but also to offer employees more tools and usability.\n"
+"\n"
+"In addition to a full meal and vendor management, this module offers the "
+"possibility to display warning and provides quick order selection based on "
+"employee’s preferences.\n"
+"\n"
+"If you want to save your employees' time and avoid them to always have coins "
+"in their pockets, this module is essential.\n"
+msgstr ""
+"\n"
+"Módulo base para gestionar la comida.\n"
+"================================\n"
+"\n"
+"Muchas empresas piden bocadillos, pizzas y otros, de proveedores habituales, "
+"para sus empleados y así ofrecerles más facilidades.\n"
+"\n"
+"Sin embargo, la gestión de las comidas en la empresa requiere una "
+"administración adecuada, especialmente cuando el número de empleados o "
+"proveedores es importante.\n"
+"\n"
+"El módulo de “pedidos de comida” se desarrolló para facilitar esta gestión y "
+"también para ofrecer a los empleados más herramientas y usabilidad.\n"
+"\n"
+"Además de una gestión de comida y de proveedores completa, este módulo "
+"ofrece la posibilidad de mostrar advertencias y proporciona una selección "
+"rápida de pedido basado en las preferencias de los empleados.\n"
+"\n"
+"Si quiere ahorrar el tiempo de sus empleados y evitar que tengan siempre las "
+"monedas en sus bolsillos, este módulo es esencial.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_lunch
+msgid "Handle lunch orders of your employees"
+msgstr "Gestione los pedidos de comida de sus empleados"
+
+#. module: lunch
+#: model:ir.module.module,shortdesc:base.module_lunch
+#: model:ir.ui.menu,name:lunch.menu_lunch
+#: model:res.groups.privilege,name:lunch.res_groups_privilege_lunch
+#: model_terms:ir.ui.view,arch_db:lunch.res_config_settings_view_form
+msgid "Lunch"
+msgstr "Comida"
+
 #. module: lunch
 #: model_terms:lunch.product,description:lunch.product_temaki
 msgid "1 Avocado - 1 Salmon - 1 Eggs - 1 Tuna"
@@ -1125,13 +1182,6 @@ msgstr "Nombre de ubicación"
 #: model:ir.ui.menu,name:lunch.lunch_location_menu
 msgid "Locations"
 msgstr "Ubicaciones"
-
-#. module: lunch
-#: model:ir.ui.menu,name:lunch.menu_lunch
-#: model:res.groups.privilege,name:lunch.res_groups_privilege_lunch
-#: model_terms:ir.ui.view,arch_db:lunch.res_config_settings_view_form
-msgid "Lunch"
-msgstr "Comida"
 
 #. module: lunch
 #: model:ir.model,name:lunch.model_lunch_alert

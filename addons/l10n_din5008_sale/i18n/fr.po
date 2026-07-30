@@ -16,6 +16,11 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_din5008_sale
+msgid "DIN 5008 - Sale"
+msgstr "DIN 5008 - Ventes"
+
 #. module: l10n_din5008_sale
 #: model_terms:ir.ui.view,arch_db:l10n_din5008_sale.report_saleorder_document
 msgid "<span class=\"fw-bold\">Beneficiary:</span>"

@@ -19,6 +19,26 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_sale_mrp
+msgid ""
+"\n"
+"Manage the inventory of your Kit products and display their availability "
+"status in your eCommerce store.\n"
+msgstr ""
+"\n"
+"قم بإدارة مخزون حزم المنتجات الخاصة بك وعرض حالة توفرها في متجرك الإلكتروني.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_sale_mrp
+msgid "Kit Availability"
+msgstr "توفر الحزمة"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_sale_mrp
+msgid "Manage Kit product inventory & availability"
+msgstr "إدارة مخزون حزم المنتجات وتوافرها"
+
 #. module: website_sale_mrp
 #: model:ir.model.fields,field_description:website_sale_mrp.field_sale_order__display_name
 msgid "Display Name"

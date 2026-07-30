@@ -18,6 +18,27 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_partnership
+msgid ""
+"\n"
+"This module allows you to manage all operations for managing memberships and "
+"partnerships.\n"
+"==========================================================================================\n"
+"\n"
+"You can easily assign grade to members/partners, with a specific pricelist.\n"
+msgstr ""
+"\n"
+"โมดูลนี้ช่วยให้คุณจัดการการดำเนินงานทั้งหมดสำหรับการจัดการสมาชิกและพาร์ทเนอร์\n"
+"===================================================================================================\n"
+"\n"
+"คุณสามารถกำหนดเกรดให้กับสมาชิก/พาร์ทเนอร์ได้อย่างง่ายดาย พร้อมรายการราคาเฉพาะ\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_partnership
+msgid "Partnership / Membership"
+msgstr ""
+
 #. module: partnership
 #: model:ir.model.fields,field_description:partnership.field_res_partner_grade__active
 msgid "Active"

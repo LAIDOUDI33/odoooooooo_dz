@@ -20,6 +20,27 @@ msgstr ""
 "|| n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_google_address_autocomplete
+msgid ""
+"\n"
+"This module Auto complete the address data.\n"
+msgstr ""
+"\n"
+"Ten moduł automatycznie uzupełnia dane adresowe.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_google_address_autocomplete
+msgid "Assist with automatic completion & suggestions when filling address"
+msgstr ""
+"Asysta w postaci automatycznego uzupełniania i sugestii podczas wypełniania "
+"adresu"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_google_address_autocomplete
+msgid "Google Address Autocomplete"
+msgstr "Autouzupełnianie adresu Google"
+
 #. module: google_address_autocomplete
 #: model_terms:ir.ui.view,arch_db:google_address_autocomplete.res_config_settings_view_form
 msgid ""

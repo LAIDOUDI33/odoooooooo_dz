@@ -20,6 +20,25 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_event_booth_sale
+msgid ""
+"\n"
+"Use the e-commerce to sell your event booths.\n"
+msgstr ""
+"\n"
+"استخدم المتجر الإلكتروني لبيع أجنحة فعاليتك.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_event_booth_sale
+msgid "Events, sell your booths online"
+msgstr "الفعاليات، بع أجنحتك عبر الإنترنت"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_event_booth_sale
+msgid "Online Event Booth Sale"
+msgstr "مبيعات أجنحة الفعاليات عبر الإنترنت"
+
 #. module: website_event_booth_sale
 #: model_terms:ir.ui.view,arch_db:website_event_booth_sale.event_booth_registration
 msgid "<span>Total</span>"

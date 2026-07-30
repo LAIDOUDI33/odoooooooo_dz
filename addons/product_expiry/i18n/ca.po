@@ -31,6 +31,42 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_product_expiry
+msgid ""
+"\n"
+"Track different dates on products and production lots.\n"
+"======================================================\n"
+"\n"
+"Following dates can be tracked:\n"
+"-------------------------------\n"
+"    - end of life\n"
+"    - best before date\n"
+"    - removal date\n"
+"    - alert date\n"
+"\n"
+"Also implements the removal strategy First Expiry First Out (FEFO) widely "
+"used, for example, in food industries.\n"
+msgstr ""
+"\n"
+"Segueix les diferents dates en productes i lots de producció.\n"
+"======================================================\n"
+"\n"
+"Les dates següents es poden seguir:\n"
+"-------------------------------\n"
+"    - fi de la vida\n"
+"    -millor abans de la data\n"
+"    - data d'eliminació\n"
+"    - data d'alerta\n"
+"\n"
+"També implementa l'estratègia d'eliminació First Expiry First Out (FEFO) "
+"àmpliament utilitzada, per exemple, en les indústries alimentàries.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_product_expiry
+msgid "Products Expiration Date"
+msgstr "Data de caducitat de productes"
+
 #. module: product_expiry
 #. odoo-python
 #: code:addons/product_expiry/models/production_lot.py:0

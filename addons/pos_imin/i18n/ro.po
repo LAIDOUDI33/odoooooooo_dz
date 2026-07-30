@@ -21,6 +21,27 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_pos_imin
+msgid ""
+"\n"
+"\n"
+"Use iMin ePOS Printers without the IoT Box in the Point of Sale\n"
+msgstr ""
+"\n"
+"\n"
+"Utilizați imprimantele iMin ePOS fără IoT Box în punctul de vânzare\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_imin
+msgid "iMin ePOS Printers in PoS"
+msgstr "Imprimante iMin ePOS în PoS"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_imin
+msgid "POS iMin"
+msgstr "POS iMin"
+
 #. module: pos_imin
 #. odoo-javascript
 #: code:addons/pos_imin/static/src/app/utils/imin_printer.js:0

@@ -26,6 +26,30 @@ msgstr ""
 "n % 10 == 0) ? 2 : 3));\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_base_import_module
+msgid ""
+"\n"
+"Import a custom data module\n"
+"===========================\n"
+"\n"
+"This module allows authorized users to import a custom data module (.xml "
+"files and static assests)\n"
+"for customization purpose.\n"
+msgstr ""
+"\n"
+"ייבוא מודל נתונים מותאם אישית\n"
+"===========================\n"
+"\n"
+"המודול הזה מאפשר למשתמשים מורשים לייבא מודול נתונים מותאם אישית (קבצי .xml "
+"ונכסים סטטים)\n"
+"למטרות התאמה אישית\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_base_import_module
+msgid "Base import module"
+msgstr "מודול ייבוא בסיס"
+
 #. module: base_import_module
 #. odoo-python
 #: code:addons/base_import_module/models/ir_module.py:0

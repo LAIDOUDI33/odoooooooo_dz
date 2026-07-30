@@ -25,6 +25,42 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_base_automation
+msgid ""
+"\n"
+"This module allows to implement automation rules for any object.\n"
+"================================================================\n"
+"\n"
+"Use automation rules to automatically trigger actions for various screens.\n"
+"\n"
+"**Example:** A lead created by a specific user may be automatically set to a "
+"specific\n"
+"Sales Team, or an opportunity which still has status pending after 14 days "
+"might\n"
+"trigger an automatic reminder email.\n"
+msgstr ""
+"\n"
+"このモジュールで、あらゆるオブジェクトに自動化ルールを実装することができるよ"
+"うになります。\n"
+"============================================================\n"
+"\n"
+"自動化アクションを使用して、さまざまな画面のアクションを自動的にトリガします"
+"。\n"
+"\n"
+"**例:** 特定のユーザによって作成されたリードは、自動的に特定の営業チームに設"
+"定されるかもしれません。または案件が14日後もまだ保留のステータスの場合\n"
+"自動リマインダメールをトリガすることもできます。\n"
+
+#. module: base_automation
+#: model:ir.actions.act_window,name:base_automation.base_automation_act
+#: model:ir.module.module,shortdesc:base.module_base_automation
+#: model:ir.ui.menu,name:base_automation.menu_base_automation_form
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_tree
+msgid "Automation Rules"
+msgstr "自動化ルール"
+
 #. module: base_automation
 #. odoo-javascript
 #: code:addons/base_automation/static/src/base_automation_error_dialog.xml:0
@@ -224,14 +260,6 @@ msgstr "自動化ルール"
 #: model:ir.model.fields,field_description:base_automation.field_base_automation__name
 msgid "Automation Rule Name"
 msgstr "自動化ルール名"
-
-#. module: base_automation
-#: model:ir.actions.act_window,name:base_automation.base_automation_act
-#: model:ir.ui.menu,name:base_automation.menu_base_automation_form
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_tree
-msgid "Automation Rules"
-msgstr "自動化ルール"
 
 #. module: base_automation
 #: model:ir.actions.server,name:base_automation.ir_cron_data_base_automation_check_ir_actions_server

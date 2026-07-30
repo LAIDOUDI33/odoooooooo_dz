@@ -23,6 +23,17 @@ msgstr ""
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_payment_asiapay
+msgid "An payment provider based in Hong Kong covering most Asian countries."
+msgstr ""
+"Платёжный провайдер из Гонконга, охватывающий большинство азиатских стран."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_payment_asiapay
+msgid "Payment Provider: AsiaPay"
+msgstr "Платежный провайдер: AsiaPay"
+
 #. module: payment_asiapay
 #: model:payment.method,name:payment_asiapay.payment_method_alipay
 msgid "Alipay"

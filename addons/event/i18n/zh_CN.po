@@ -31,6 +31,44 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_event
+msgid ""
+"\n"
+"Organization and management of Events.\n"
+"======================================\n"
+"\n"
+"The event module allows you to efficiently organize events and all related "
+"tasks: planning, registration tracking,\n"
+"attendances, etc.\n"
+"\n"
+"Key Features\n"
+"------------\n"
+"* Manage your Events and Registrations\n"
+"* Use emails to automatically confirm and send acknowledgments for any event "
+"registration\n"
+msgstr ""
+"\n"
+"活动组织与管理\n"
+"======================================\n"
+"\n"
+"活动模块可有效地组织活动及所有相关任务：规划、登记跟踪、出勤等。\n"
+"\n"
+"关键功能\n"
+"------------\n"
+"* 管理您的活动和登记\n"
+"* 使用电子邮件自动确认，并向所有活动注册用户发送确认函\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_event
+msgid "Events Organization"
+msgstr "活动组织"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_event
+msgid "Trainings, Conferences, Meetings, Exhibitions, Registrations"
+msgstr "培训、学术会议、商务会议、展览、登记注册"
+
 #. module: event
 #: model:ir.model.fields,field_description:event.field_event_question__event_count
 #: model:ir.model.fields,field_description:event.field_res_partner__event_count

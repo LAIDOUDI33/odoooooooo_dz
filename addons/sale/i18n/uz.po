@@ -26,6 +26,36 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale
+#, fuzzy
+msgid ""
+"\n"
+"This module contains all the common features of Sales Management and "
+"eCommerce.\n"
+msgstr ""
+"Ushbu modul Savdoni boshqarish va elektron tijoratning barcha umumiy "
+"xususiyatlarini o‘z ichiga oladi."
+
+#. module: sale
+#: model:ir.module.module,shortdesc:base.module_sale
+#: model:ir.ui.menu,name:sale.menu_reporting_sales
+#: model:ir.ui.menu,name:sale.sale_menu_root
+#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
+#: model_terms:ir.ui.view,arch_db:sale.product_document_form
+#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
+#: model_terms:ir.ui.view,arch_db:sale.view_order_form
+#, fuzzy
+msgid "Sales"
+msgstr "Sotishlar"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale
+#, fuzzy
+msgid "Sales internal machinery"
+msgstr "Ichki savdo uskunalari"
+
 #. module: sale
 #. odoo-javascript
 #: code:addons/sale/static/src/views/sale_file_upload_kanban/sale_file_upload_kanban_renderer.js:0
@@ -4964,18 +4994,6 @@ msgstr "Sotish uchun tanlangan to‘lov usuli"
 #, fuzzy
 msgid "Sale orders to cancel"
 msgstr "Bekor qilinishi kerak bo‘lgan sotish buyurtmalari"
-
-#. module: sale
-#: model:ir.ui.menu,name:sale.menu_reporting_sales
-#: model:ir.ui.menu,name:sale.sale_menu_root
-#: model_terms:ir.ui.view,arch_db:sale.crm_team_view_kanban_dashboard
-#: model_terms:ir.ui.view,arch_db:sale.product_document_form
-#: model_terms:ir.ui.view,arch_db:sale.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:sale.res_partner_view_buttons
-#: model_terms:ir.ui.view,arch_db:sale.view_order_form
-#, fuzzy
-msgid "Sales"
-msgstr "Sotishlar"
 
 #. module: sale
 #: model:ir.model,name:sale.model_sale_advance_payment_inv

@@ -26,6 +26,26 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_hr_skills
+#, fuzzy
+msgid ""
+"\n"
+"Search project tasks according to the assignees' skills\n"
+msgstr "Loyiha vazifalarini ijrochilarning malakalariga ko‘ra qidirish"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_hr_skills
+#, fuzzy
+msgid "Project - Skills"
+msgstr "Loyiha - Ko‘nikmalar"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_hr_skills
+#, fuzzy
+msgid "Project skills"
+msgstr "Loyiha ko‘nikmalari"
+
 #. module: project_hr_skills
 #: model:ir.model,website_form_label:project_hr_skills.model_project_task
 #, fuzzy

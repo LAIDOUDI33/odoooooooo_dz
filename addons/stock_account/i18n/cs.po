@@ -30,6 +30,49 @@ msgstr ""
 "<= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_stock_account
+msgid ""
+"\n"
+"WMS Accounting module\n"
+"======================\n"
+"This module makes the link between the 'stock' and 'account' modules and "
+"allows you to create accounting entries to value your stock movements\n"
+"\n"
+"Key Features\n"
+"------------\n"
+"* Stock Valuation (periodical or automatic)\n"
+"* Invoice from Picking\n"
+"\n"
+"Dashboard / Reports for Warehouse Management includes:\n"
+"------------------------------------------------------\n"
+"* Stock Inventory Value at given date (support dates in the past)\n"
+msgstr ""
+"\n"
+"Modul WMS Účetnictví\n"
+"========================\n"
+"Tento modul vytváří propojení mezi moduly \"zásoby\" a \"účty\" a umožňuje "
+"vám vytvářet účetní záznamy, které hodnotí pohyby zásob\n"
+"\n"
+"Klíčové vlastnosti\n"
+"------------\n"
+"* Ocenění zásob (periodické nebo automatické)\n"
+"* Faktura z výdeje\n"
+"\n"
+"Dashboard / přehledy pro správu skladů zahrnují:\n"
+"------------------------------------------------------\n"
+"* Hodnotu zásob k danému datu (data podpory v minulosti)\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_stock_account
+msgid "Inventory, Logistic, Valuation, Accounting"
+msgstr "Inventář, logistika, oceňování, účetnictví"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_stock_account
+msgid "WMS Accounting"
+msgstr "Účetnictví WMS"
+
 #. module: stock_account
 #. odoo-python
 #: code:addons/stock_account/models/stock_quant.py:0

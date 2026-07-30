@@ -22,6 +22,17 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_sms
+msgid "Project - SMS"
+msgstr "المشروع - الرسائل النصية القصيرة"
+
+#. module: base
+#: model:ir.module.module,description:base.module_project_sms
+#: model:ir.module.module,summary:base.module_project_sms
+msgid "Send text messages when project/task stage move"
+msgstr "أرسل الرسائل النصية عندما تتحرك مرحلة مهمة/مشروع"
+
 #. module: project_sms
 #: model:ir.model,website_form_label:project_sms.model_project_task
 msgid "Create a Task"

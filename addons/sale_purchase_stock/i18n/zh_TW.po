@@ -22,6 +22,26 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_purchase_stock
+msgid ""
+"\n"
+"Add relation information between Sale Orders and Purchase Orders if Make to "
+"Order (MTO) is activated on one sold product.\n"
+msgstr ""
+"\n"
+"若出售產品已啟用特別訂製（MTO），會加入銷售訂單與採購訂單之間的關係資訊。\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_purchase_stock
+msgid "MTO Sale <-> Purchase"
+msgstr "MTO 銷售 <-> 採購"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_purchase_stock
+msgid "SO/PO relation in case of MTO"
+msgstr "MT 情況下的 SO/PO 關聯"
+
 #. module: sale_purchase_stock
 #: model:ir.model.fields,field_description:sale_purchase_stock.field_purchase_order__display_name
 #: model:ir.model.fields,field_description:sale_purchase_stock.field_purchase_order_line__display_name

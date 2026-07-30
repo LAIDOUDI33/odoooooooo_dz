@@ -23,6 +23,31 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_eg_edi_eta
+msgid ""
+"\n"
+"Egypt Tax Authority Invoice Integration\n"
+"==============================================================================\n"
+"Integrates with the ETA portal to automatically send and sign the Invoices "
+"to the Tax Authority.\n"
+msgstr ""
+"\n"
+"تكامل فواتير مصلحة الضرائب المصرية\n"
+"==============================================================================\n"
+"تتكامل مع بوابة مصلحة الضرائب المصرية لإرسال الفواتير وتوقيعها تلقائياً إلى "
+"مصلحة الضرائب.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_eg_edi_eta
+msgid "Egypt E-Invoicing"
+msgstr "الفوترة الإلكترونية في مصر"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_l10n_eg_edi_eta
+msgid "Egypt Tax Authority Invoice Integration"
+msgstr ""
+
 #. module: l10n_eg_edi_eta
 #: model_terms:ir.ui.view,arch_db:l10n_eg_edi_eta.egyptian_invoice
 msgid "<strong class=\"text-center\">ETA QR Code</strong>"

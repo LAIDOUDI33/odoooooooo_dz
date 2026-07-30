@@ -26,6 +26,18 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_payment_authorize
+#, fuzzy
+msgid "An payment provider covering the US, Australia, and Canada."
+msgstr "AQSH, Avstraliya va Kanadani qamrab oluvchi to‘lov provayderi."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_payment_authorize
+#, fuzzy
+msgid "Payment Provider: Authorize.Net"
+msgstr "To‘lov provayderi: Authorize.Net"
+
 #. module: payment_authorize
 #: model_terms:ir.ui.view,arch_db:payment_authorize.inline_form
 #, fuzzy

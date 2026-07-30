@@ -19,6 +19,20 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_ee
+msgid ""
+"\n"
+"This is the base module to manage the accounting chart for Estonia in Odoo.\n"
+msgstr ""
+"\n"
+"See on moodul Eesti raamatupidamise kontoplaani haldamiseks.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_ee
+msgid "Estonia - Accounting"
+msgstr "Eesti - Raamatupidamine"
+
 #. module: l10n_ee
 #: model:ir.model,name:l10n_ee.model_account_chart_template
 msgid "Account Chart Template"

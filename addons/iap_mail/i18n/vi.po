@@ -20,6 +20,17 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_iap_mail
+#: model:ir.module.module,summary:base.module_iap_mail
+msgid "Bridge between IAP and mail"
+msgstr "Cầu nối giữa iAP và thư"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_iap_mail
+msgid "IAP / Mail"
+msgstr "IAP/Mail"
+
 #. module: iap_mail
 #: model_terms:ir.ui.view,arch_db:iap_mail.enrich_company_by_dnb
 msgid ""

@@ -28,6 +28,29 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_product_margin
+msgid ""
+"\n"
+"Adds a reporting menu in products that computes sales, purchases, margins "
+"and other interesting indicators based on invoices.\n"
+"=============================================================================================================================\n"
+"\n"
+"The wizard to launch the report has several options to help you get the data "
+"you need.\n"
+msgstr ""
+"\n"
+"Lisab toodetele aruandlusmenüü, mis arvutab arvete põhjal müügi, ostu, "
+"kasumimarginaali ja teised huvitavad indikaatorid.\n"
+"=============================================================================================================================\n"
+"\n"
+"Aruande avamisel käivitub abiline, mis aitab teil saada vajalikud andmed.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_product_margin
+msgid "Margins by Products"
+msgstr "Marginaalid toodete kaupa"
+
 #. module: product_margin
 #: model:ir.model.fields,field_description:product_margin.field_product_product__purchase_num_invoiced
 msgid "# Invoiced in Purchase"

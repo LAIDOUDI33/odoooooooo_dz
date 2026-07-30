@@ -20,6 +20,11 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_calendar
+msgid "Display Working Hours in Calendar"
+msgstr "Toon werkuren in kalender"
+
 #. module: hr_calendar
 #: model_terms:ir.ui.view,arch_db:hr_calendar.homework_location_wizard_view_form
 msgid "<i class=\"fa fa-clock-o ms-1\" title=\"Date\"/>"

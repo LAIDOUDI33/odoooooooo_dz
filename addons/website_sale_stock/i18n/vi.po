@@ -25,6 +25,35 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_sale_stock
+msgid ""
+"\n"
+"Manage the inventory of your products and display their availability status "
+"in your eCommerce store.\n"
+"In case of stockout, you can decide to block further sales or to keep "
+"selling.\n"
+"A default behavior can be selected in the Website settings.\n"
+"Then it can be made specific at the product level.\n"
+msgstr ""
+"\n"
+"Quản lý tồn kho sản phẩm và hiển thị tình trạng còn hàng của chúng trong cửa "
+"hàng Thương mại điện tử của bạn.\n"
+"Trong trường hợp hết hàng, bạn có thể quyết định chặn bán thêm hoặc tiếp tục "
+"bán.\n"
+"Một hành vi mặc định có thể được chọn trong cài đặt Trang web.\n"
+"Sau đó, hành vi này có thể được thực hiện cụ thể ở cấp độ sản phẩm.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_sale_stock
+msgid "Manage product inventory & availability"
+msgstr "Quản lý tồn kho sản phẩm và tình trạng còn hàng"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_sale_stock
+msgid "Product Availability"
+msgstr "Tình trạng còn hàng của sản phẩm"
+
 #. module: website_sale_stock
 #. odoo-javascript
 #: code:addons/website_sale_stock/static/src/js/product_card/product_card.js:0

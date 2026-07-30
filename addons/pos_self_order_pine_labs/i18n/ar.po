@@ -20,6 +20,20 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_self_order_pine_labs
+msgid ""
+"An addon for the Self Order App (KIOSK) that allows customers to pay using "
+"the Pine Labs POS Terminal."
+msgstr ""
+"مكوّن إضافي لتطبيق الطلبات الذاتية (كشك) يتيح للعملاء الدفع باستخدام جهاز POS "
+"Terminal من Pine Labs."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_self_order_pine_labs
+msgid "POS Self Order Pine Labs"
+msgstr "نقاط بيع الطلبات الذاتية Pine Labs"
+
 #. module: pos_self_order_pine_labs
 #: model:ir.model.fields,field_description:pos_self_order_pine_labs.field_pos_payment_method__display_name
 msgid "Display Name"

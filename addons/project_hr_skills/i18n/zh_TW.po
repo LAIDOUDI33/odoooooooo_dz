@@ -22,6 +22,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_hr_skills
+msgid ""
+"\n"
+"Search project tasks according to the assignees' skills\n"
+msgstr ""
+"\n"
+"根據被指派人員的技能搜尋專案任務\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_hr_skills
+msgid "Project - Skills"
+msgstr "專案 - 技能"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_hr_skills
+msgid "Project skills"
+msgstr "專案技能"
+
 #. module: project_hr_skills
 #: model:ir.model,website_form_label:project_hr_skills.model_project_task
 msgid "Create a Task"

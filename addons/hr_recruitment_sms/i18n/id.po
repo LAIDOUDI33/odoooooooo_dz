@@ -19,6 +19,17 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_recruitment_sms
+#: model:ir.module.module,summary:base.module_hr_recruitment_sms
+msgid "Mass mailing sms to job applicants"
+msgstr "Email massal sms untuk pelamar pekerjaan"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_recruitment_sms
+msgid "Recruitment - SMS"
+msgstr "Rekrutmen - SMS"
+
 #. module: hr_recruitment_sms
 #: model:ir.model,name:hr_recruitment_sms.model_hr_applicant
 msgid "Applicant"

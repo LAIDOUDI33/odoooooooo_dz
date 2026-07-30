@@ -40,6 +40,52 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_gamification
+msgid ""
+"\n"
+"Gamification process\n"
+"====================\n"
+"The Gamification module provides ways to evaluate and motivate the users of "
+"Odoo.\n"
+"\n"
+"The users can be evaluated using goals and numerical objectives to reach.\n"
+"**Goals** are assigned through **challenges** to evaluate and compare "
+"members of a team with each others and through time.\n"
+"\n"
+"For non-numerical achievements, **badges** can be granted to users. From a "
+"simple \"thank you\" to an exceptional achievement, a badge is an easy way "
+"to exprimate gratitude to a user for their good work.\n"
+"\n"
+"Both goals and badges are flexibles and can be adapted to a large range of "
+"modules and actions. When installed, this module creates easy goals to help "
+"new users to discover Odoo and configure their user profile.\n"
+msgstr ""
+"\n"
+"Pelillistämisprosessi\n"
+"====================\n"
+"Pelillistäminen-moduuli tarjoaa keinoja arvioida ja motivoida Odoon "
+"käyttäjiä.\n"
+"\n"
+"Käyttäjiä voidaan arvioida päämäärien ja saavutettavien numeeristen "
+"tavoitteiden avulla.\n"
+"**Tavoitteet** asetetaan **haasteiden** avulla, jotta tiimin jäseniä voidaan "
+"arvioida ja verrata toisiinsa sekä katsoa kehitystä ajan kuluessa.\n"
+"\n"
+"Muita kuin numeerisia saavutuksia varten käyttäjille voidaan myöntää "
+"**ansiomerkkejä**. Ansiomerkki on helppo tapa kiittää käyttäjää hyvästä "
+"työstä.\n"
+"\n"
+"Sekä tavoitteet että ansiomerkit ovat joustavia, ja niitä voidaan räätälöidä "
+"monenlaisiin moduuleihin ja toimintoihin. Kun tämä moduuli on asennettu, se "
+"luo helppoja tavoitteita, jotka auttavat uusia käyttäjiä tutustumaan "
+"Odooseen ja määrittämään käyttäjäprofiilinsa.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_gamification
+msgid "Gamification"
+msgstr "Pelillistäminen"
+
 #. module: gamification
 #: model:ir.model.fields,field_description:gamification.field_gamification_challenge__user_count
 #: model:ir.model.fields,field_description:gamification.field_gamification_karma_rank__rank_users_count

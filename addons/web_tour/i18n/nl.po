@@ -24,6 +24,26 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_web_tour
+msgid ""
+"\n"
+"Odoo Web tours.\n"
+"========================\n"
+"\n"
+msgstr ""
+"\n"
+"Odoo Web tours.\n"
+"========================\n"
+"\n"
+
+#. module: web_tour
+#: model:ir.actions.act_window,name:web_tour.tour_action
+#: model:ir.module.module,shortdesc:base.module_web_tour
+#: model:ir.ui.menu,name:web_tour.menu_tour_action
+msgid "Tours"
+msgstr "Rondleidingen"
+
 #. module: web_tour
 #. odoo-javascript
 #: code:addons/web_tour/static/src/js/tour_recorder/tour_recorder.js:0
@@ -350,12 +370,6 @@ msgstr "Tour"
 #: model:ir.model,name:web_tour.model_web_tour_tour_step
 msgid "Tour's step"
 msgstr "Tour's stap"
-
-#. module: web_tour
-#: model:ir.actions.act_window,name:web_tour.tour_action
-#: model:ir.ui.menu,name:web_tour.menu_tour_action
-msgid "Tours"
-msgstr "Rondleidingen"
 
 #. module: web_tour
 #. odoo-javascript

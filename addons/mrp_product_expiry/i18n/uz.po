@@ -26,6 +26,21 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_mrp_product_expiry
+#, fuzzy
+msgid ""
+"\n"
+"Technical module.\n"
+msgstr "Texnik modul."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mrp_product_expiry
+#: model:ir.module.module,summary:base.module_mrp_product_expiry
+#, fuzzy
+msgid "Manufacturing Expiry"
+msgstr "Ishlab chiqarish muddati"
+
 #. module: mrp_product_expiry
 #: model_terms:ir.ui.view,arch_db:mrp_product_expiry.confirm_expiry_view_mrp_inherit
 #, fuzzy

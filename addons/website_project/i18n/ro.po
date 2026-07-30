@@ -20,6 +20,29 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_project
+msgid ""
+"\n"
+"Generate tasks in Project app from a form published on your website. This "
+"module requires the use of the *Form Builder* module in order to build the "
+"form.\n"
+msgstr ""
+"\n"
+"Generează sarcini în aplicația Proiect dintr-un formular publicat pe website-"
+"ul tău. Acest modul necesită utilizarea modulului *Form Builder* pentru a "
+"construi formularul.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_project
+msgid "Add a task suggestion form to your website"
+msgstr "Adăugați un formular de sugestii de sarcini pe site-ul dvs."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_project
+msgid "Online Task Submission"
+msgstr "Trimiterea sarcinilor online"
+
 #. module: website_project
 #. odoo-javascript
 #: code:addons/website_project/static/src/js/website_project_editor.js:0

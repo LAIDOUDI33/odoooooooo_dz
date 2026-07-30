@@ -21,6 +21,17 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_mass_mailing_sale_sms
+msgid "Add sale order info on mass mailing sms"
+msgstr "Aggiungere informazioni sull'ordine di vendita agli sms di massa"
+
+#. module: base
+#: model:ir.module.module,description:base.module_mass_mailing_sale_sms
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_sale_sms
+msgid "Mass mailing sms on sale orders"
+msgstr "Invio massivo di sms su ordini di vendita"
+
 #. module: mass_mailing_sale_sms
 #: model:ir.model.fields,field_description:mass_mailing_sale_sms.field_utm_campaign__display_name
 msgid "Display Name"

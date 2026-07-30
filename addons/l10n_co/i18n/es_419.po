@@ -19,6 +19,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_co
+msgid "Colombia - Accounting"
+msgstr "Colombia - Contabilidad"
+
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_co
+msgid "Colombian Accounting and Tax Preconfiguration"
+msgstr "Contabilidad de Colombia y preconfiguración de impuestos"
+
 #. module: l10n_co
 #: model:ir.model,name:l10n_co.model_account_chart_template
 msgid "Account Chart Template"

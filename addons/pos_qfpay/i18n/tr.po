@@ -22,6 +22,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_qfpay
+msgid "Integrate your POS with the QFPay terminal in Hong Kong"
+msgstr "Satış Noktası'nızı Hong Kong'daki QFPay terminali ile entegre edin"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_qfpay
+msgid "POS QFPay"
+msgstr "Satış Noktası QFPay"
+
 #. module: pos_qfpay
 #: model:ir.model.fields.selection,name:pos_qfpay.selection__pos_payment_method__qfpay_payment_type__alipay
 msgid "Alipay"

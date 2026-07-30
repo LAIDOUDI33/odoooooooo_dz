@@ -26,6 +26,46 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_pos_pine_labs
+#, fuzzy
+msgid ""
+"\n"
+"Allow Pine Labs POS payments\n"
+"==============================\n"
+"\n"
+"This module is available only for companies that use INR currency.\n"
+"It enables customers to pay for their orders using debit/credit cards and "
+"UPI through Pine Labs POS terminals.\n"
+"A Pine Labs merchant account is required to process transactions.\n"
+"Features include:\n"
+"\n"
+"* Quick payments by swiping, scanning, or tapping your credit/debit card or "
+"UPI QR code at the payment terminal.\n"
+"* Supported cards: Visa, MasterCard, RuPay.\n"
+msgstr ""
+"Pine Labs POS to‘lovlariga ruxsat berish ================================ "
+"Ushbu modul faqat INR valyutasidan foydalanadigan kompaniyalar uchun mavjud. "
+"U mijozlarga Pine Labs POS terminallari orqali debet/kredit kartalari va UPI "
+"yordamida buyurtmalarni to‘lash imkonini beradi. Tranzaksiyalarni qayta "
+"ishlash uchun Pine Labs sotuvchi hisobi talab qilinadi. Xususiyatlarga "
+"quyidagilar kiradi: * To‘lov terminalida kredit/debet karta yoki UPI QR "
+"kodini surish, skanerlash yoki teginish orqali tezkor to‘lovlar. * Qo‘llab-"
+"quvvatlanadigan kartalar: Visa, MasterCard, RuPay."
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_pine_labs
+#, fuzzy
+msgid "Integrate your POS with Pine Labs payment terminals"
+msgstr ""
+"POS tizimingizni Pine Labs to‘lov terminallari bilan integratsiya qiling"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_pine_labs
+#, fuzzy
+msgid "POS Pine Labs"
+msgstr "POS Pine Labs"
+
 #. module: pos_pine_labs
 #: model:ir.model.fields,help:pos_pine_labs.field_pos_payment_method__pine_labs_client
 #, fuzzy

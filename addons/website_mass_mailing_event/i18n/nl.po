@@ -19,6 +19,33 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_mass_mailing_event
+msgid ""
+"\n"
+"Add pre-filled event snippets for the mass_mailing html builder, with links "
+"to the matching website event page.\n"
+"The snippet is linked to specified events and will load a snapshot of their "
+"data to be sent by email.\n"
+msgstr ""
+"\n"
+"Voeg vooraf ingevulde evenementensnippets toe voor de mass_mailing html-"
+"builder, met links naar de bijbehorende evenementenpagina op de website.\n"
+"Het fragment is gekoppeld aan gespecificeerde evenementen en laadt een "
+"momentopname van hun gegevens om per e-mail te verzenden.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_mass_mailing_event
+msgid "Add pre-filled snippets in mass_mailing with an event snapshot"
+msgstr ""
+"Voeg vooraf ingevulde snippets toe in mass_mailing met een momentopname van "
+"het evenement"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_mass_mailing_event
+msgid "Mass mailing on website events"
+msgstr "Bulkmailing bij website-evenementen"
+
 #. module: website_mass_mailing_event
 #: model_terms:ir.ui.view,arch_db:website_mass_mailing_event.s_event_aside
 #: model_terms:ir.ui.view,arch_db:website_mass_mailing_event.s_event_card

@@ -28,6 +28,16 @@ msgstr ""
 "<= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_payment
+msgid "Payment Engine"
+msgstr "Základ plateb"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_payment
+msgid "The payment engine used by payment provider modules."
+msgstr "Základ plateb, jež používají moduly poskytovatelů plateb."
+
 #. module: payment
 #. odoo-python
 #: code:addons/payment/models/payment_provider.py:0

@@ -19,6 +19,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_stripe
+msgid "Integrate your POS with a Stripe payment terminal"
+msgstr "Ühenda Stripe makseterminal kassaga"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_stripe
+msgid "POS Stripe"
+msgstr "Stripe kassa"
+
 #. module: pos_stripe
 #. odoo-javascript
 #: code:addons/pos_stripe/static/src/app/payment_stripe.js:0

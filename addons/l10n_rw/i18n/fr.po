@@ -19,6 +19,28 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_rw
+msgid ""
+"\n"
+"Rwandan localisation containing:\n"
+"- COA\n"
+"- Taxes\n"
+"- Tax report\n"
+"- Fiscal position\n"
+msgstr ""
+"\n"
+"La localisation rwandaise comprend :\n"
+"- Plan comptable\n"
+"- Impôts\n"
+"- Déclaration fiscale\n"
+"- Position fiscale\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_rw
+msgid "Rwanda - Accounting"
+msgstr "Rwanda - Comptabilité"
+
 #. module: l10n_rw
 #: model:account.report.line,name:l10n_rw.tax_report_exempted_sales
 msgid "10- Exempted Sales"

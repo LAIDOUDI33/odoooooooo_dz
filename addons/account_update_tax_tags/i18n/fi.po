@@ -20,6 +20,37 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_update_tax_tags
+msgid ""
+"\n"
+"This module allows updating tax grids on existing accounting entries.\n"
+"In debug mode a button to update your entries' tax grids will be available\n"
+"in Accounting settings.\n"
+"This is typically useful after some legal changes were done on the tax "
+"report,\n"
+"requiring a new tax configuration.\n"
+msgstr ""
+"\n"
+"Tämän moduulin avulla voidaan päivittää olemassa olevien "
+"kirjanpitomerkintöjen verotaulukot.\n"
+"Vianmääritys-tilassa on käytettävissä painike, jolla voit päivittää "
+"kirjausten verotauluko\n"
+"Kirjanpidon asetuksissa.\n"
+"Tämä on tyypillisesti, kun veroraporttiin on tehty joitakin oikeudellisia "
+"muutoksia,\n"
+"jotka edellyttävät uutta verojen konfigurointia.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_update_tax_tags
+msgid "Account - Allow updating tax grids"
+msgstr "Tili - Salli verotaulukoiden päivittäminen"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_account_update_tax_tags
+msgid "Allow updating tax grids on existing entries"
+msgstr "Salli olemassa olevien merkintöjen verotaulukoiden päivittäminen"
+
 #. module: account_update_tax_tags
 #: model:ir.model.fields,field_description:account_update_tax_tags.field_account_update_tax_tags_wizard__company_id
 msgid "Company"

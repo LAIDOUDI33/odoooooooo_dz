@@ -19,6 +19,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_bo
+msgid ""
+"\n"
+"Bolivian accounting chart and tax localization.\n"
+"\n"
+"Plan contable boliviano e impuestos de acuerdo a disposiciones vigentes\n"
+msgstr ""
+"\n"
+"Plan de cuentas y localización fiscal en Bolivia.\n"
+"\n"
+"Plan de cuentas e impuestos de acuerdo a las disposiciones vigentes en "
+"Bolivia.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_bo
+msgid "Bolivia - Accounting"
+msgstr "Bolivia - Contabilidad"
+
 #. module: l10n_bo
 #: model:ir.model,name:l10n_bo.model_account_chart_template
 msgid "Account Chart Template"

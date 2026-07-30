@@ -19,6 +19,17 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_spreadsheet_dashboard_hr_expense
+#: model:ir.module.module,summary:base.module_spreadsheet_dashboard_hr_expense
+msgid "Spreadsheet"
+msgstr "Full de càlcul"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_dashboard_hr_expense
+msgid "Spreadsheet dashboard for expenses"
+msgstr "Tauler de control de fulls de càlcul per a despeses"
+
 #. module: spreadsheet_dashboard_hr_expense
 #. odoo-javascript
 #: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0

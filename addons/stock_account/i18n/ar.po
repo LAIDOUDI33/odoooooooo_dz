@@ -26,6 +26,49 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_stock_account
+msgid ""
+"\n"
+"WMS Accounting module\n"
+"======================\n"
+"This module makes the link between the 'stock' and 'account' modules and "
+"allows you to create accounting entries to value your stock movements\n"
+"\n"
+"Key Features\n"
+"------------\n"
+"* Stock Valuation (periodical or automatic)\n"
+"* Invoice from Picking\n"
+"\n"
+"Dashboard / Reports for Warehouse Management includes:\n"
+"------------------------------------------------------\n"
+"* Stock Inventory Value at given date (support dates in the past)\n"
+msgstr ""
+"\n"
+"تطبيق المحاسبة لنظام إدارة المستودعات\n"
+"======================\n"
+"يضع هذا التطبيق الرابطة بين تطبيقي 'المخزون' و 'الحساب' ويتيح لك إنشاء "
+"القيود المحاسبية لتقييم حركات مخزونك\n"
+"\n"
+"الخصائص الأساسية\n"
+"------------\n"
+"* تقييم المخزون (دورياً أو تلقائياً)\n"
+"* الفوترة من عملية الانتقاء\n"
+"\n"
+"تشمل لوحة البيانات/ تقارير إدارة المستودعات:\n"
+"------------------------------------------------------\n"
+"* قيمة البضاعة الموجودة في المخزون في تاريخ محدد (يدعم التواريخ في الماضي)\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_stock_account
+msgid "Inventory, Logistic, Valuation, Accounting"
+msgstr "المخزون، اللوجستية، التقييم، المحاسبة"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_stock_account
+msgid "WMS Accounting"
+msgstr "المحاسبة لنظام إدارة المستودعات (WMS)"
+
 #. module: stock_account
 #. odoo-python
 #: code:addons/stock_account/models/stock_quant.py:0

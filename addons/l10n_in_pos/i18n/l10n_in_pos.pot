@@ -15,6 +15,16 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_in_pos
+msgid "GST Point of Sale"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_in_pos
+msgid "Indian - Point of Sale"
+msgstr ""
+
 #. module: l10n_in_pos
 #: model_terms:ir.ui.view,arch_db:l10n_in_pos.pos_orderline_receipt_information
 msgid "<span>HSN Code: </span>"

@@ -21,6 +21,39 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_test
+msgid ""
+"\n"
+"Asserts on accounting.\n"
+"======================\n"
+"With this module you can manually check consistencies and inconsistencies of "
+"accounting module from menu Reporting/Accounting/Accounting Tests.\n"
+"\n"
+"You can write a query in order to create Consistency Test and you will get "
+"the result of the test\n"
+"in PDF format which can be accessed by Menu Reporting -> Accounting Tests, "
+"then select the test\n"
+"and print the report from Print button in header area.\n"
+msgstr ""
+"\n"
+"Boekhouding.\n"
+"======================\n"
+"Met deze module kun je handmatig consistenties en inconsistenties "
+"controleren van de boekhoudmodule vanuit het menu Rapportage/Boekhouding/"
+"Financiële testen.\n"
+"\n"
+"Je kunt een query schrijven om een consistentietest uit te voeren en je "
+"krijgt het resultaat van de test\n"
+"in pdf-formaat, toegankelijk vanuit het menu Rapportage/Boekhoudkundige "
+"testen. Selecteer vervolgens de test\n"
+"en druk het rapport af via de knop 'Afdrukken' in de header.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_test
+msgid "Accounting Consistency Tests"
+msgstr "Boekhouding consistentie test"
+
 #. module: account_test
 #: model_terms:ir.ui.view,arch_db:account_test.report_accounttest
 msgid ""

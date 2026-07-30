@@ -24,6 +24,35 @@ msgstr ""
 ">= 2 && n <= 4 ? 1 : n % 1 != 0 ? 2: 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_expense
+msgid ""
+"\n"
+"Reinvoice Employee Expense\n"
+"==========================\n"
+"\n"
+"Create some products for which you can re-invoice the costs.\n"
+"This module allow to reinvoice employee expense, by setting the SO directly "
+"on the expense.\n"
+msgstr ""
+"\n"
+"Prefakturovať výdavky zamestnancov\n"
+"==========================\n"
+"\n"
+"Vytvorte niektoré produkty, za ktoré môžete prefakturovať náklady.\n"
+"Tento modul umožňuje prefakturovať výdavky zamestnancov nastavením SO priamo "
+"na daný výdavok.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_expense
+msgid "Quotation, Sales Orders, Delivery & Invoicing Control"
+msgstr "Cenové ponuky, objednávky predaja, dodanie & kontrola fakturácie"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_expense
+msgid "Sales Expense"
+msgstr "Predajné náklady"
+
 #. module: sale_expense
 #: model:ir.model.fields,field_description:sale_expense.field_sale_order__expense_count
 msgid "# of Expenses"

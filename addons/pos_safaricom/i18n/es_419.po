@@ -19,6 +19,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_safaricom
+msgid "Integrate your POS with the Safaricom Payment Provider"
+msgstr "Integra tu PdV con el proveedor de pagos Safaricom"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_safaricom
+msgid "POS Safaricom"
+msgstr "PdV Safaricom"
+
 #. module: pos_safaricom
 #. odoo-javascript
 #: code:addons/pos_safaricom/static/src/app/components/popups/mpesa_transaction_popup.xml:0

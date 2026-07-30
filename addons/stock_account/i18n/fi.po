@@ -37,6 +37,50 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_stock_account
+msgid ""
+"\n"
+"WMS Accounting module\n"
+"======================\n"
+"This module makes the link between the 'stock' and 'account' modules and "
+"allows you to create accounting entries to value your stock movements\n"
+"\n"
+"Key Features\n"
+"------------\n"
+"* Stock Valuation (periodical or automatic)\n"
+"* Invoice from Picking\n"
+"\n"
+"Dashboard / Reports for Warehouse Management includes:\n"
+"------------------------------------------------------\n"
+"* Stock Inventory Value at given date (support dates in the past)\n"
+msgstr ""
+"\n"
+"WMS-kirjanpitomoduuli\n"
+"======================\n"
+"Tämä moduuli muodostaa yhteyden 'varasto'- ja 'tili'-moduulien välille, ja "
+"sen avulla voit luoda kirjanpitovientejä varastosi siirtojen arvon "
+"määrittämiseksi\n"
+"\n"
+"Tärkeimmät ominaisuudet\n"
+"------------\n"
+"* Varastojen arvostus (säännöllinen tai automaattinen)\n"
+"* Laskutus keräilystä\n"
+"\n"
+"Varastonhallinnan koontinäyttö/raportit sisältää:\n"
+"------------------------------------------------------\n"
+"* Varaston inventaarion arvo tiettynä päivänä (tukee menneitä päivämääriä)\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_stock_account
+msgid "Inventory, Logistic, Valuation, Accounting"
+msgstr "Varastointi, logistiikka, arvostus, kirjanpito"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_stock_account
+msgid "WMS Accounting"
+msgstr "WMS Kirjanpito"
+
 #. module: stock_account
 #. odoo-python
 #: code:addons/stock_account/models/stock_quant.py:0

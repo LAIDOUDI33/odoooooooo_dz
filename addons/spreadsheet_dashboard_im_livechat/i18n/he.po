@@ -19,6 +19,17 @@ msgstr ""
 "n % 10 == 0) ? 2 : 3));\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_spreadsheet_dashboard_im_livechat
+#: model:ir.module.module,summary:base.module_spreadsheet_dashboard_im_livechat
+msgid "Spreadsheet"
+msgstr "גליון אלקטרוני"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_dashboard_im_livechat
+msgid "Spreadsheet dashboard for live chat"
+msgstr ""
+
 #. module: spreadsheet_dashboard_im_livechat
 #. odoo-javascript
 #: code:addons/spreadsheet_dashboard_im_livechat/data/files/livechat_dashboard.json:0

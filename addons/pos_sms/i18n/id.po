@@ -20,6 +20,16 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_sms
+msgid "POS - SMS"
+msgstr "POS - SMS"
+
+#. module: base
+#: model:ir.module.module,description:base.module_pos_sms
+msgid "This module integrates the Point of Sale with SMS"
+msgstr "Modul ini mengintegrasikan POS dengan SMS"
+
 #. module: pos_sms
 #: model:sms.template,body:pos_sms.sms_template_data_point_of_sale
 msgid ""

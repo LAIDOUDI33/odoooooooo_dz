@@ -19,6 +19,24 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_website_sms
+msgid "Allows to send sms to website visitor"
+msgstr "Permet d'envoyer des SMS aux visiteurs du site web"
+
+#. module: base
+#: model:ir.module.module,description:base.module_website_sms
+msgid ""
+"Allows to send sms to website visitor if the visitor is linked to a partner."
+msgstr ""
+"Permet d'envoyer des SMS au visiteur du site web si le visiteur est lié à un "
+"partenaire."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_sms
+msgid "Send SMS to Visitor"
+msgstr "Envoyer un SMS aux visiteurs"
+
 #. module: website_sms
 #: model:ir.model.fields,field_description:website_sms.field_website_visitor__display_name
 msgid "Display Name"

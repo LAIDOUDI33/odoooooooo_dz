@@ -23,6 +23,28 @@ msgstr ""
 "0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_mass_mailing_event
+msgid ""
+"\n"
+"Mass mail event attendees\n"
+"=========================\n"
+"\n"
+"Bridge module adding UX requirements to ease mass mailing of event "
+"attendees.\n"
+msgstr ""
+"\n"
+"E-mail di massa ai partecipanti di un evento\n"
+"=========================================\n"
+"\n"
+"Modulo ponte che aggiunge requisiti dell'esperienza utente (UX) per "
+"semplificare l'invio di e-mail di massa ai partecipanti di un evento.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_event
+msgid "Mass mailing on attendees"
+msgstr "Invio email di massa ai partecipanti"
+
 #. module: mass_mailing_event
 #: model_terms:ir.ui.view,arch_db:mass_mailing_event.event_event_view_form_inherit_mass_mailing
 msgid "Contact Attendees"

@@ -15,6 +15,44 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_ec
+msgid ""
+"\n"
+"Functional\n"
+"----------\n"
+"\n"
+"This module adds accounting features for Ecuadorian localization, which\n"
+"represent the minimum requirements to operate a business in Ecuador in compliance\n"
+"with local regulation bodies such as the ecuadorian tax authority -SRI- and the\n"
+"Superintendency of Companies -Super Intendencia de Compañías-\n"
+"\n"
+"Follow the next configuration steps:\n"
+"1. Go to your company and configure your country as Ecuador\n"
+"2. Install the invoicing or accounting module, everything will be handled automatically\n"
+"\n"
+"Highlights:\n"
+"* Ecuadorian chart of accounts will be automatically installed, based on example provided by Super Intendencia de Compañías\n"
+"* List of taxes (including withholds) will also be installed, you can switch off the ones your company doesn't use\n"
+"* Fiscal position, document types, list of local banks, list of local states, etc, will also be installed\n"
+"\n"
+"Technical\n"
+"---------\n"
+"Master Data:\n"
+"* Chart of Accounts, based on recomendation by Super Cías\n"
+"* Ecuadorian Taxes, Tax Tags, and Tax Groups\n"
+"* Ecuadorian Fiscal Positions\n"
+"* Document types (there are about 41 purchase documents types in Ecuador)\n"
+"* Identification types\n"
+"* Ecuador banks\n"
+"* Partners: Consumidor Final, SRI, IESS, and also basic VAT validation\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_ec
+msgid "Ecuadorian Accounting"
+msgstr ""
+
 #. module: l10n_ec
 #: model:ir.model,name:l10n_ec.model_account_chart_template
 msgid "Account Chart Template"

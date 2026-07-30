@@ -20,6 +20,36 @@ msgstr ""
 "n%100==4 ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_presence
+msgid ""
+"\n"
+"Control Employees Presence\n"
+"==========================\n"
+"\n"
+"Based on:\n"
+"    * The IP Address\n"
+"    * The User's Session\n"
+"    * The Sent Emails\n"
+"\n"
+"Allows to contact directly the employee in case of unjustified absence.\n"
+msgstr ""
+"\n"
+"Nadzor prisotnosti zaposlenih\n"
+"==========================\n"
+"\n"
+"Na podlagi:\n"
+"    * IP-naslov\n"
+"    * Uporabnikove seje\n"
+"    * Poslane e-pošte\n"
+"\n"
+"Omogoča neposreden stik z zaposlenim v primeru neupravičene odsotnosti.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_presence
+msgid "Employee Presence Control"
+msgstr "Nadzor prisotnosti zaposlenih"
+
 #. module: hr_presence
 #: model:mail.template,body_html:hr_presence.mail_template_presence
 msgid ""

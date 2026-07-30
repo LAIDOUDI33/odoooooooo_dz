@@ -20,6 +20,16 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_cloud_storage_azure
+msgid "Cloud Storage Azure"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_cloud_storage_azure
+msgid "Store chatter attachments in the Azure cloud"
+msgstr ""
+
 #. module: cloud_storage_azure
 #. odoo-python
 #: code:addons/cloud_storage_azure/models/ir_attachment.py:0

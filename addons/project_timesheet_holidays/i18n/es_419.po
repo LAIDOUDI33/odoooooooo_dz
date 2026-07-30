@@ -21,6 +21,35 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_timesheet_holidays
+msgid ""
+"\n"
+"Bridge module to integrate leaves in timesheet\n"
+"================================================\n"
+"\n"
+"This module allows to automatically log timesheets when employees are\n"
+"on leaves. Project and task can be configured company-wide.\n"
+msgstr ""
+"\n"
+"Módulo de enlace para integrar los permisos en Hojas de horas\n"
+"================================================\n"
+"\n"
+"Este módulo permite registrar de forma automática los\n"
+"momentos en los que los empleados\n"
+"están ausentes. Los proyectos y las tareas pueden configurarse en toda la "
+"empresa.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_timesheet_holidays
+msgid "Schedule timesheet when on time off"
+msgstr "Programe hojas de horas para tiempo personal"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_timesheet_holidays
+msgid "Timesheet when on Time Off"
+msgstr "Hojas de horas durante tiempo personal"
+
 #. module: project_timesheet_holidays
 #: model:ir.model,name:project_timesheet_holidays.model_account_analytic_line
 msgid "Analytic Line"

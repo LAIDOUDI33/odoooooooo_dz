@@ -26,6 +26,23 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_mrp_subcontracting_dropshipping
+#, fuzzy
+msgid ""
+"\n"
+"This bridge module allows to manage subcontracting with the dropshipping "
+"module.\n"
+msgstr ""
+"Ushbu ko‘prik moduli yuk tashish moduli bilan subpudratni boshqarish "
+"imkonini beradi."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mrp_subcontracting_dropshipping
+#, fuzzy
+msgid "Dropship and Subcontracting Management"
+msgstr "Drop-shipping va subpudratni boshqarish"
+
 #. module: mrp_subcontracting_dropshipping
 #: model:ir.model,name:mrp_subcontracting_dropshipping.model_res_company
 msgid "Company"

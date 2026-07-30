@@ -20,6 +20,24 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_http_routing
+msgid ""
+"\n"
+"Proposes advanced routing options not available in web or base to keep\n"
+"base modules simple.\n"
+msgstr ""
+"\n"
+"Menyarankan opsi advanced routing yang tidak tersedia di web atau dasar "
+"agar\n"
+"modul dasar tetap sederhana.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_http_routing
+#: model:ir.module.module,summary:base.module_http_routing
+msgid "Web Routing"
+msgstr "Routing Web"
+
 #. module: http_routing
 #: model_terms:ir.ui.view,arch_db:http_routing.400
 msgid "400: Bad Request"

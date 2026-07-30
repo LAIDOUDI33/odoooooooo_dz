@@ -23,6 +23,32 @@ msgstr ""
 "n%100==4 ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_purchase_mrp
+msgid ""
+"\n"
+"This module provides facility to the user to install mrp and purchase "
+"modules at a time.\n"
+"========================================================================================\n"
+"\n"
+"It is basically used when we want to keep track of production orders "
+"generated\n"
+"from purchase order.\n"
+msgstr ""
+"\n"
+"Ta modul uporabniku omogoča hkratno namestitev in nakup modulov MRP - "
+"Proizvodnja.\n"
+"========================================================================================\n"
+"\n"
+"V bistvu se uporablja, kadar želimo spremljati ustvarjena proizvodna "
+"naročila\n"
+"iz naročilnice.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_purchase_mrp
+msgid "Purchase and MRP Management"
+msgstr "Nabava in upravljanje proizvodnje"
+
 #. module: purchase_mrp
 #: model_terms:ir.ui.view,arch_db:purchase_mrp.purchase_order_form_mrp
 msgid "<span class=\"o_stat_text\">Manufacturing</span>"

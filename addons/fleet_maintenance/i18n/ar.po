@@ -19,6 +19,21 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_fleet_maintenance
+msgid "Bridge between Fleet and Maintenance."
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_fleet_maintenance
+msgid "Integrates Fleet and Maintenance"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_fleet_maintenance
+msgid "Maintenance - Fleet"
+msgstr ""
+
 #. module: fleet_maintenance
 #: model:ir.model.fields,field_description:fleet_maintenance.field_fleet_vehicle__display_name
 #: model:ir.model.fields,field_description:fleet_maintenance.field_maintenance_equipment__display_name

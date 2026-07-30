@@ -21,6 +21,17 @@ msgstr ""
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_website_event_track_live_quiz
+msgid "Bridge module to support quiz features during \"live\" tracks. "
+msgstr ""
+"Модуль интеграции для поддержки функций викторины во время \"живых\" треков "
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_event_track_live_quiz
+msgid "Quiz on Live Event Tracks"
+msgstr "Викторина по живым трекам событий"
+
 #. module: website_event_track_live_quiz
 #. odoo-javascript
 #: code:addons/website_event_track_live_quiz/static/src/xml/website_event_track_quiz_templates.xml:0

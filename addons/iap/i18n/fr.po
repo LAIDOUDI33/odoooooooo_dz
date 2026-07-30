@@ -26,6 +26,31 @@ msgstr ""
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_iap
+msgid ""
+"\n"
+"This module provides standard tools (account model, context manager and "
+"helpers)\n"
+"to support In-App Purchase inside Odoo. "
+msgstr ""
+"\n"
+"Ce module fournit des outils standard (modèle de compte, gestionnaire de "
+"contexte et assistants)\n"
+"pour prendre en charge les achats intégrés dans Odoo. "
+
+#. module: base
+#: model:ir.module.module,summary:base.module_iap
+msgid "Basic models and helpers to support In-App Purchase."
+msgstr ""
+"Modèles de base et assistants pour prendre en charge les achats intégrés à "
+"l’application."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_iap
+msgid "In-App Purchase"
+msgstr "Achats in-App"
+
 #. module: iap
 #: model_terms:ir.ui.view,arch_db:iap.iap_account_view_form
 msgid "Account Information"

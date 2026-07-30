@@ -23,6 +23,26 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_mass_mailing
+msgid ""
+"\n"
+"This module brings a new building block with a mailing list widget to drop "
+"on any page of your website.\n"
+"On a simple click, your visitors can subscribe to mailing lists managed in "
+"the Email Marketing app.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_mass_mailing
+msgid "Attract visitors to subscribe to mailing lists"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_mass_mailing
+msgid "Newsletter Subscribe Button"
+msgstr ""
+
 #. module: website_mass_mailing
 #: model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_benefits_popup
 msgid ""

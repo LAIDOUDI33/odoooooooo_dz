@@ -20,6 +20,27 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_timesheet_margin
+msgid ""
+"\n"
+"Allows to compute accurate margin for Service sales.\n"
+"======================================================\n"
+msgstr ""
+"\n"
+"Izinkan untuk menghitung margin akurat untuk sales Layanan.\n"
+"======================================================\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_timesheet_margin
+msgid "Bridge module between Sales Margin and Sales Timesheet"
+msgstr "Modul bridge antara Sales Margin dan Sales Timesheet"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_timesheet_margin
+msgid "Service Margins in Sales Orders"
+msgstr "Margin Layanan di Sale Order"
+
 #. module: sale_timesheet_margin
 #: model:ir.model.fields,field_description:sale_timesheet_margin.field_sale_order_line__display_name
 msgid "Display Name"

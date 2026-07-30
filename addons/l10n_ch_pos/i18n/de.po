@@ -20,6 +20,22 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 5.14.3\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_ch_pos
+msgid ""
+"\n"
+"Swiss POS Localization\n"
+"=======================================================\n"
+msgstr ""
+"\n"
+"Kassensystem-Lokalisierung für die Schweiz\n"
+"=======================================================\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_ch_pos
+msgid "Swiss - Point of Sale"
+msgstr "Schweiz - Kassensystem"
+
 #. module: l10n_ch_pos
 #: model:ir.model.fields,field_description:l10n_ch_pos.field_pos_order__display_name
 msgid "Display Name"

@@ -23,6 +23,31 @@ msgstr ""
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_purchase
+msgid ""
+"\n"
+"Allows the outsourcing of services. This module allows one to sell services "
+"provided\n"
+"by external providers and will automatically generate purchase orders "
+"directed to the service seller.\n"
+msgstr ""
+"\n"
+"Разрешить передавать услуги на аутсорсинг. Этот модуль позволяет продавать "
+"услуги,\n"
+"предоставляемые внешними поставщиками, и автоматически генерировать заказы "
+"на покупку для продавца услуг.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_purchase
+msgid "Sale based on service outsourcing."
+msgstr "Продажа на основе аутсорсинга услуг."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_purchase
+msgid "Sale Purchase"
+msgstr "Продажа и закупка"
+
 #. module: sale_purchase
 #: model_terms:ir.ui.view,arch_db:sale_purchase.exception_purchase_on_sale_cancellation
 #: model_terms:ir.ui.view,arch_db:sale_purchase.exception_sale_on_purchase_cancellation

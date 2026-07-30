@@ -19,6 +19,16 @@ msgstr ""
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_online_payment_self_order
+msgid "POS Self-Order / Online Payment"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_online_payment_self_order
+msgid "Support online payment in self-order"
+msgstr ""
+
 #. module: pos_online_payment_self_order
 #: model:ir.model,name:pos_online_payment_self_order.model_res_config_settings
 msgid "Config Settings"

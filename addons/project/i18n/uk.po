@@ -27,6 +27,206 @@ msgstr ""
 "(n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_project
+msgid "Manage tasks and collaborate on projects"
+msgstr ""
+
+#. module: project
+#. odoo-python
+#: code:addons/project/controllers/portal.py:0
+#: model:ir.model,name:project.model_project_project
+#: model:ir.model.fields,field_description:project.field_project_milestone__project_id
+#: model:ir.model.fields,field_description:project.field_project_task__project_id
+#: model:ir.model.fields,field_description:project.field_project_task_burndown_chart_report__project_id
+#: model:ir.model.fields,field_description:project.field_report_project_task_user__project_id
+#: model:ir.module.module,shortdesc:base.module_project
+#: model:ir.ui.menu,name:project.menu_main_pm
+#: model:res.groups.privilege,name:project.res_groups_privilege_project
+#: model_terms:ir.ui.view,arch_db:project.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:project.edit_project
+#: model_terms:ir.ui.view,arch_db:project.portal_tasks_list
+#: model_terms:ir.ui.view,arch_db:project.project_project_view_activity
+#: model_terms:ir.ui.view,arch_db:project.project_project_view_form_simplified
+#: model_terms:ir.ui.view,arch_db:project.project_project_view_form_simplified_template
+#: model_terms:ir.ui.view,arch_db:project.rating_rating_view_form_project
+#: model_terms:ir.ui.view,arch_db:project.rating_rating_view_search_project
+#: model_terms:ir.ui.view,arch_db:project.rating_rating_view_tree_project
+#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:project.task_type_search
+#: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
+#: model_terms:ir.ui.view,arch_db:project.view_task_form2
+#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_project_fsm_base
+msgid "Project"
+msgstr "Проект"
+
+#. module: base
+#: model:ir.module.module,description:base.module_project
+msgid ""
+"Project Management\n"
+"------------------\n"
+"\n"
+"### Infinitely flexible. Incredibly easy to use.\n"
+"\n"
+"\n"
+"Odoo's collaborative and realtime <a href=\"https://www.odoo.com/app/"
+"project\">open source project management</a>\n"
+"helps your team get work done. Keep track of everything, from the big "
+"picture\n"
+"to the minute details, from the customer contract to the billing.\n"
+"\n"
+"Designed to Fit Your Own Process\n"
+"--------------------------------\n"
+"\n"
+"Organize projects around your own processes. Work on tasks and issues using "
+"the\n"
+"kanban view, schedule tasks using the gantt chart and control deadlines in "
+"the\n"
+"calendar view. Every project may have its own stages, allowing teams to\n"
+"optimize their job.\n"
+"\n"
+"Easy to Use\n"
+"-----------\n"
+"\n"
+"Get organized as fast as you can think. The easy-to-use interface takes no "
+"time\n"
+"to learn, and every action is instantaneous, so there’s nothing standing\n"
+"between you and your sweet productive flow.\n"
+"\n"
+"Work Together\n"
+"-------------\n"
+"\n"
+"### Real-time chats, document sharing, email integration\n"
+"\n"
+"Use the chatter to communicate with your team or customers and share "
+"comments\n"
+"and documents on tasks and issues. Integrate discussion fast with the email\n"
+"integration.\n"
+"\n"
+"Talk to other users or customers with the website live chat feature.\n"
+"\n"
+"Collaborative Writing\n"
+"---------------------\n"
+"\n"
+"### The power of etherpad, inside your tasks\n"
+"\n"
+"Collaboratively edit the same specifications or meeting minutes right "
+"inside\n"
+"the application. The integrated etherpad feature allows several people to\n"
+"work on the same tasks, at the same time.\n"
+"\n"
+"This is very efficient for scrum meetings, meeting minutes or complex\n"
+"specifications. Every user has their own color and you can replay the whole\n"
+"creation of the content.\n"
+"\n"
+"Get Work Done\n"
+"-------------\n"
+"\n"
+"Get alerts on followed events to stay up to date with what interests you. "
+"Use\n"
+"instant green/red visual indicators to scan through what has been done and "
+"what\n"
+"requires your attention.\n"
+"\n"
+"Timesheets, Contracts & Invoicing\n"
+"---------------------------------\n"
+"\n"
+"Projects are automatically integrated with customer contracts, allowing you "
+"to\n"
+"invoice based on time & materials and record timesheets easily.\n"
+"\n"
+"Track Issues\n"
+"------------\n"
+"\n"
+"Single out the issues that arise in a project in order to have a better "
+"focus\n"
+"on resolving them. Integrate customer interaction on every issue and get\n"
+"accurate reports on your team's performance.\n"
+"\n"
+msgstr ""
+"Управління проектом\n"
+"------------------\n"
+"\n"
+"### Безмежно гнучкий. Неймовірно простий у використанні.\n"
+"\n"
+"\n"
+"Співрпраця Odoo та <a href=\"https://www.odoo.com/app/project\">управління "
+"проектом з відкритим кодом</a>у реальному часі\n"
+"допомагає вашій команді виконувати роботу. Відстежуйте все, від загальної "
+"картини\n"
+" до дрібниць, від контракту клієнта до виставлення рахунків.\n"
+"\n"
+"Створено, щоби полегшити ваші процеси\n"
+"--------------------------------\n"
+"\n"
+"Організуйте проекти навколо ваших власних процесів. Працюйте над завданнями "
+"та проблемами за допомогою\n"
+" перегляду канбану, плануйте завдання за допомогою\n"
+" діаграми Ганта та контролюйте терміни у перегляді календаря. Кожен проект "
+"може мати свої етапи, що\n"
+" дозволяє командам оптимізувати свою роботу.\n"
+"\n"
+"Легкий у використанні\n"
+"-----------\n"
+"\n"
+"Організуйтеся так швидко, як тільки можете подумати. Простий у використанні "
+"інтерфейс не потребує часу на\n"
+" навчання, а кожна дія відбувається миттєво, тому між\n"
+" вами та вашим робочим процесом нічого не заважає.\n"
+"\n"
+"Співпрацюйте\n"
+"-------------\n"
+"\n"
+"### Чати в режимі реального часу, обмін документами, інтеграція електронної "
+"пошти\n"
+"\n"
+"Використовуйте розмову, щоб спілкуватися зі своєю командою або клієнтами та "
+"ділитися коментарями та\n"
+" документами щодо завдань і проблем. Швидко інтегруйте обговорення за "
+"допомогою інтеграції\n"
+" електронної пошти.\n"
+"\n"
+"Спілкуйтеся з іншими користувачами або клієнтами за допомогою функції живого "
+"чату на веб-сайті.\n"
+"\n"
+"Спільне редагування\n"
+"---------------------\n"
+"\n"
+"### Потужність etherpad всередині ваших завдань\n"
+"\n"
+"Спільно редагуйте ті самі специфікації або протоколи зустрічі прямо в "
+"програмі.\n"
+" Інтегрована функція etherpad дозволяє кільком людям\n"
+" працювати над тими ж завданнями одночасно.\n"
+"\n"
+"Це дуже ефективно для зустрічей Scrum, протоколів\n"
+" зустрічей або складних специфікацій. Кожен користувач\n"
+" має свій колір, і ви можете відтворити весь контент.\n"
+"\n"
+"Виконуйте роботу ефективно\n"
+"-------------\n"
+"\n"
+"Отримуйте сповіщення про події, за якими слідкуєте, щоб бути в курсі того, "
+"що вас цікавить. Використовуйте\n"
+" миттєві зелені/червоні візуальні індикатори, щоб\n"
+" переглянути, що було зроблено і що вимагає вашої уваги.\n"
+"\n"
+"Табелі, контракти та виставлення рахунків\n"
+"---------------------------------\n"
+"\n"
+"Проекти автоматично інтегруються з контрактами з клієнтами, що дозволяє "
+"легко виставляти рахунки на\n"
+" основі часу й матеріалів і легко записувати табелі.\n"
+"\n"
+"Слідкування за проблемами\n"
+"------------\n"
+"\n"
+"Виділіть проблеми, які виникають у проекті, щоб краще зосередитися на їх "
+"вирішенні. Інтегруйте взаємодію з\n"
+" клієнтами щодо кожного питання та отримуйте точні \n"
+"звіти про ефективність вашої команди.\n"
+"\n"
+
 #. module: project
 #: model:ir.model.fields.selection,name:project.selection__project_project__privacy_visibility__portal
 msgid " All internal users and invited portal users"
@@ -3491,33 +3691,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:project.project_update_view_tree
 msgid "Progress"
 msgstr "Прогрес"
-
-#. module: project
-#. odoo-python
-#: code:addons/project/controllers/portal.py:0
-#: model:ir.model,name:project.model_project_project
-#: model:ir.model.fields,field_description:project.field_project_milestone__project_id
-#: model:ir.model.fields,field_description:project.field_project_task__project_id
-#: model:ir.model.fields,field_description:project.field_project_task_burndown_chart_report__project_id
-#: model:ir.model.fields,field_description:project.field_report_project_task_user__project_id
-#: model:ir.ui.menu,name:project.menu_main_pm
-#: model:res.groups.privilege,name:project.res_groups_privilege_project
-#: model_terms:ir.ui.view,arch_db:project.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:project.edit_project
-#: model_terms:ir.ui.view,arch_db:project.portal_tasks_list
-#: model_terms:ir.ui.view,arch_db:project.project_project_view_activity
-#: model_terms:ir.ui.view,arch_db:project.project_project_view_form_simplified
-#: model_terms:ir.ui.view,arch_db:project.project_project_view_form_simplified_template
-#: model_terms:ir.ui.view,arch_db:project.rating_rating_view_form_project
-#: model_terms:ir.ui.view,arch_db:project.rating_rating_view_search_project
-#: model_terms:ir.ui.view,arch_db:project.rating_rating_view_tree_project
-#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:project.task_type_search
-#: model_terms:ir.ui.view,arch_db:project.view_project_project_filter
-#: model_terms:ir.ui.view,arch_db:project.view_task_form2
-#: model_terms:ir.ui.view,arch_db:project.view_task_search_form_project_fsm_base
-msgid "Project"
-msgstr "Проект"
 
 #. module: project
 #: model:ir.model.fields,field_description:project.field_project_project__account_id

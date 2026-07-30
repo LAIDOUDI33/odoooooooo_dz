@@ -26,6 +26,26 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_sale_slides
+#, fuzzy
+msgid "Sell Courses"
+msgstr "Kurslarni sotish"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_sale_slides
+#, fuzzy
+msgid "Sell your courses online"
+msgstr "Kurslaringizni onlayn sotish"
+
+#. module: base
+#: model:ir.module.module,description:base.module_website_sale_slides
+#, fuzzy
+msgid "Sell your courses using the e-commerce features of the website."
+msgstr ""
+"Veb-saytning elektron tijorat xususiyatlaridan foydalanib kurslaringizni "
+"sotish"
+
 #. module: website_sale_slides
 #: model_terms:ir.ui.view,arch_db:website_sale_slides.course_option_buy_course_now
 #, fuzzy

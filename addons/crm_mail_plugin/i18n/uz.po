@@ -26,6 +26,23 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_crm_mail_plugin
+#, fuzzy
+msgid "CRM Mail Plugin"
+msgstr "CRM pochta plagini"
+
+#. module: base
+#: model:ir.module.module,description:base.module_crm_mail_plugin
+#: model:ir.module.module,summary:base.module_crm_mail_plugin
+#, fuzzy
+msgid ""
+"Turn emails received in your mailbox into leads and log their content as "
+"internal notes."
+msgstr ""
+"Pochta qutingizga kelgan xatlarni potensial mijozlarga aylantiring va "
+"ularning mazmunini ichki qaydlar sifatida saqlang."
+
 #. module: crm_mail_plugin
 #. odoo-python
 #: code:addons/crm_mail_plugin/controllers/mail_plugin.py:0

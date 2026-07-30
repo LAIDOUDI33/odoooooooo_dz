@@ -26,6 +26,29 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_mail_plugin
+#, fuzzy
+msgid "Allows integration with mail plugins."
+msgstr "Pochta plaginlari bilan integratsiyalashga imkon beradi"
+
+#. module: base
+#: model:ir.module.module,description:base.module_mail_plugin
+#, fuzzy
+msgid ""
+"Integrate Odoo with your mailbox, get information about contacts directly "
+"inside your mailbox, log content of emails as internal notes"
+msgstr ""
+"Odoo ilovasini pochta qutingiz bilan integratsiya qiling, kontaktlar "
+"haqidagi ma'lumotlarni to‘g‘ridan-to‘g‘ri pochta qutingizda oling, xatlar "
+"mazmunini ichki qaydlar sifatida saqlang"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mail_plugin
+#, fuzzy
+msgid "Mail Plugin"
+msgstr "Pochta plagini"
+
 #. module: mail_plugin
 #. odoo-python
 #: code:addons/mail_plugin/controllers/mail_plugin.py:0

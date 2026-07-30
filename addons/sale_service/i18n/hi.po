@@ -18,6 +18,26 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_service
+msgid ""
+"\n"
+"Allows to display sale information in the SOL services apps\n"
+"===========================================================\n"
+"Additional information is displayed in the name of the SOL when it is used "
+"in services apps (project and planning). \n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_service
+msgid "Interaction between Sales and services apps (project and planning)"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_service
+msgid "Sales - Service"
+msgstr ""
+
 #. module: sale_service
 #. odoo-javascript
 #: code:addons/sale_service/static/src/components/so_line_create_button/so_line_create_button.xml:0

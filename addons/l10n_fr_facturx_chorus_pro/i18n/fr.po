@@ -20,6 +20,22 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 5.14.3\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_fr_facturx_chorus_pro
+msgid ""
+"\n"
+"Add support to fill three fields used when using Chorus Pro, especially when "
+"invoicing public services.\n"
+msgstr ""
+"\n"
+"Ajouter la prise en charge du remplissage de trois champs utilisés avec "
+"Chorus Pro, notamment lors de la facturation des services publics.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_fr_facturx_chorus_pro
+msgid "France - BIS3 integration for Chorus Pro"
+msgstr "France - Intégration BIS3 pour Chorus Pro"
+
 #. module: l10n_fr_facturx_chorus_pro
 #: model:ir.model.fields,help:l10n_fr_facturx_chorus_pro.field_account_bank_statement_line__buyer_reference
 #: model:ir.model.fields,help:l10n_fr_facturx_chorus_pro.field_account_move__buyer_reference

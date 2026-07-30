@@ -18,6 +18,31 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_mass_mailing_event
+msgid ""
+"\n"
+"Add pre-filled event snippets for the mass_mailing html builder, with links "
+"to the matching website event page.\n"
+"The snippet is linked to specified events and will load a snapshot of their "
+"data to be sent by email.\n"
+msgstr ""
+"\n"
+"Thêm các đoạn snippet sự kiện được điền sẵn cho trình tạo HTML của "
+"mass_mailing, kèm liên kết đến trang sự kiện tương ứng trên trang web.\n"
+"Snippet này được liên kết với các sự kiện đã chỉ định và sẽ tải một bản "
+"snapshot dữ liệu của chúng để gửi qua email.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_mass_mailing_event
+msgid "Add pre-filled snippets in mass_mailing with an event snapshot"
+msgstr "Thêm các snippet được điền sẵn trong mass_mailing kèm snapshot sự kiện"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_mass_mailing_event
+msgid "Mass mailing on website events"
+msgstr ""
+
 #. module: website_mass_mailing_event
 #: model_terms:ir.ui.view,arch_db:website_mass_mailing_event.s_event_aside
 #: model_terms:ir.ui.view,arch_db:website_mass_mailing_event.s_event_card

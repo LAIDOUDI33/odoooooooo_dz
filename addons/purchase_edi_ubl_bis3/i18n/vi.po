@@ -20,6 +20,26 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_purchase_edi_ubl_bis3
+msgid ""
+"\n"
+"Allows to export and import formats: UBL Bis 3.\n"
+"When generating the PDF on the order, the PDF will be embedded inside the "
+"xml for all UBL formats. This allows the\n"
+"receiver to retrieve the PDF with only the xml file.\n"
+msgstr ""
+"\n"
+"Cho phép xuất và nhập định dạng: UBL Bis 3.\n"
+"Khi tạo tệp PDF cho đơn hàng, PDF sẽ được nhúng trong xml cho tất cả các "
+"định dạng UBL. Điều này cho phép\n"
+"người nhận lấy tệp PDF chỉ với tệp xml.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_purchase_edi_ubl_bis3
+msgid "Import/Export electronic orders with UBL"
+msgstr "Nhập/Xuất đơn hàng điện tử với UBL"
+
 #. module: purchase_edi_ubl_bis3
 #. odoo-python
 #: code:addons/purchase_edi_ubl_bis3/models/purchase_edi_xml_ubl_bis3.py:0

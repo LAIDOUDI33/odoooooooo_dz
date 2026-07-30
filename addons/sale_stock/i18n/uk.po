@@ -26,6 +26,47 @@ msgstr ""
 "100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_stock
+msgid ""
+"\n"
+"Manage sales quotations and orders\n"
+"==================================\n"
+"\n"
+"This module makes the link between the sales and warehouses management "
+"applications.\n"
+"\n"
+"Preferences\n"
+"-----------\n"
+"* Shipping: Choice of delivery at once or partial delivery\n"
+"* Invoicing: choose how invoices will be paid\n"
+"* Incoterms: International Commercial terms\n"
+"\n"
+msgstr ""
+"\n"
+"Керуйте комерційними пропозиціями та замовленнями на продаж\n"
+"==================================\n"
+"\n"
+"Цей модуль робить зв'язок між додатками управління продажами та складами.\n"
+"\n"
+"Налаштування\n"
+"-----------\n"
+"* Доставка: Вибір доставки відразу або частково\n"
+"* Виставлення рахунку: оберіть як оплачувати рахунок\n"
+"* Інкотермс: Міжнародні комерційні терміни\n"
+"\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_stock
+msgid "Quotation, Sales Orders, Delivery & Invoicing Control"
+msgstr ""
+"Комерційна пропозиція, Замовлення на продаж, Контроль доставки та рахунку"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_stock
+msgid "Sales and Warehouse Management"
+msgstr "Управління продажами та складом"
+
 #. module: sale_stock
 #: model_terms:ir.ui.view,arch_db:sale_stock.exception_on_picking
 msgid ""

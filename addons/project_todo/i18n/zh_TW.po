@@ -23,6 +23,20 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_project_todo
+msgid "Organize your work with memos and to-do lists"
+msgstr "用備忘錄及待辦清單組織你的工作"
+
+#. module: project_todo
+#. odoo-javascript
+#. odoo-python
+#: code:addons/project_todo/models/res_users.py:0
+#: code:addons/project_todo/static/src/webclient/share_target/todo_share_target_item.js:0
+#: model:ir.module.module,shortdesc:base.module_project_todo
+msgid "To-Do"
+msgstr "待辦事項"
+
 #. module: project_todo
 #: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
 msgid ""
@@ -660,14 +674,6 @@ msgid ""
 "The To-do description lacks any past content that could be restored at the "
 "moment."
 msgstr "待辦事項描述目前沒有任何可恢復的過往內容。"
-
-#. module: project_todo
-#. odoo-javascript
-#. odoo-python
-#: code:addons/project_todo/models/res_users.py:0
-#: code:addons/project_todo/static/src/webclient/share_target/todo_share_target_item.js:0
-msgid "To-Do"
-msgstr "待辦事項"
 
 #. module: project_todo
 #: model:ir.ui.menu,name:project_todo.menu_todo_todos

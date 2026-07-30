@@ -18,6 +18,27 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_sale_mrp
+msgid ""
+"\n"
+"Manage the inventory of your Kit products and display their availability "
+"status in your eCommerce store.\n"
+msgstr ""
+"\n"
+"Kit ürünlerinizin envanterini yönetin ve e-ticaret mağazanızda stok "
+"durumlarını görüntüleyin.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_sale_mrp
+msgid "Kit Availability"
+msgstr "Kit Uygunluğu"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_sale_mrp
+msgid "Manage Kit product inventory & availability"
+msgstr "Kit ürün envanterini ve uygunluğunu yönetin"
+
 #. module: website_sale_mrp
 #: model:ir.model.fields,field_description:website_sale_mrp.field_sale_order__display_name
 msgid "Display Name"

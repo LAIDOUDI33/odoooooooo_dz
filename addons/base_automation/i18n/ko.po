@@ -24,6 +24,40 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_base_automation
+msgid ""
+"\n"
+"This module allows to implement automation rules for any object.\n"
+"================================================================\n"
+"\n"
+"Use automation rules to automatically trigger actions for various screens.\n"
+"\n"
+"**Example:** A lead created by a specific user may be automatically set to a "
+"specific\n"
+"Sales Team, or an opportunity which still has status pending after 14 days "
+"might\n"
+"trigger an automatic reminder email.\n"
+msgstr ""
+"\n"
+"이 모듈을 통해 모든 객체에 대해 자동화 규칙을 구현할 수 있습니다.\n"
+"================================================================\n"
+"\n"
+"자동화된 규칙을 사용하여 다양한 화면에 대한 작업을 자동으로 트리거합니다.\n"
+"\n"
+"**예:** 특정 사용자가 생성한 잠재 고객을 특정 영업 팀으로 자동 설정하거나,\n"
+"14일 후에도 여전히 보류 중인 상태로 있는 기회가\n"
+"자동 미리 알림 이메일을 트리거할 수 있습니다.\n"
+
+#. module: base_automation
+#: model:ir.actions.act_window,name:base_automation.base_automation_act
+#: model:ir.module.module,shortdesc:base.module_base_automation
+#: model:ir.ui.menu,name:base_automation.menu_base_automation_form
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
+#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_tree
+msgid "Automation Rules"
+msgstr "자동화 규칙"
+
 #. module: base_automation
 #. odoo-javascript
 #: code:addons/base_automation/static/src/base_automation_error_dialog.xml:0
@@ -223,14 +257,6 @@ msgstr "자동화 규칙"
 #: model:ir.model.fields,field_description:base_automation.field_base_automation__name
 msgid "Automation Rule Name"
 msgstr "자동화 규칙 이름"
-
-#. module: base_automation
-#: model:ir.actions.act_window,name:base_automation.base_automation_act
-#: model:ir.ui.menu,name:base_automation.menu_base_automation_form
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_kanban
-#: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_tree
-msgid "Automation Rules"
-msgstr "자동화 규칙"
 
 #. module: base_automation
 #: model:ir.actions.server,name:base_automation.ir_cron_data_base_automation_check_ir_actions_server

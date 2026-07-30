@@ -20,6 +20,18 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_event_booth_sale_exhibitor
+msgid "Booths Sale/Exhibitors Bridge"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_event_booth_sale_exhibitor
+msgid ""
+"Bridge module between website_event_booth_exhibitor and "
+"website_event_booth_sale."
+msgstr ""
+
 #. module: website_event_booth_sale_exhibitor
 #: model:ir.model.fields,field_description:website_event_booth_sale_exhibitor.field_event_booth_registration__display_name
 msgid "Display Name"

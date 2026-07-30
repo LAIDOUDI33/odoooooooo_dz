@@ -20,6 +20,23 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 5.14.3\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_ar_pos
+msgid ""
+"\n"
+"This module brings the technical requirement for the Argentinean "
+"regulation.\n"
+"Install this if you are using the Point of Sale app in Argentina.\n"
+msgstr ""
+"\n"
+"Este módulo aporta los requisitos técnicos para la regulación argentina.\n"
+"Instálelo si está usando la aplicación Punto de venta en Argentina.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_ar_pos
+msgid "Argentinean - Point of Sale with AR Doc"
+msgstr "Argentina - Punto de venta con documentación argentina"
+
 #. module: l10n_ar_pos
 #: model:ir.model,name:l10n_ar_pos.model_l10n_ar_afip_responsibility_type
 msgid "ARCA Responsibility Type"

@@ -22,6 +22,32 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_attachment_indexation
+msgid ""
+"\n"
+"Attachments list and document indexation\n"
+"========================================\n"
+"* Show attachment on the top of the forms\n"
+"* Document Indexation: odt, pdf, xlsx, docx\n"
+"\n"
+"The `pdfminer.six` Python library has to be installed in order to index PDF "
+"files\n"
+msgstr ""
+"\n"
+"Vedhæftelser liste og dokument indeksering\n"
+"========================================\n"
+"* Vis vedhæftelse i toppen af formularerne\n"
+"* Dokument indeksering: odt, pdf, xlsx, docx\n"
+"\n"
+"Python biblioteket `pdfminer.six` skal være installeret, før man kan "
+"indeksere PDF filer\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_attachment_indexation
+msgid "Attachments List and Document Indexation"
+msgstr "Vedhæftnings liste og dokument indeksering"
+
 #. module: attachment_indexation
 #: model:ir.model,name:attachment_indexation.model_ir_attachment
 msgid "Attachment"

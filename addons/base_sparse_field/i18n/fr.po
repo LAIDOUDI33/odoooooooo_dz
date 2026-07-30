@@ -25,6 +25,33 @@ msgstr ""
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_base_sparse_field
+msgid ""
+"\n"
+"The purpose of this module is to implement \"sparse\" fields, i.e., fields\n"
+"that are mostly null. This implementation circumvents the PostgreSQL\n"
+"limitation on the number of columns in a table. The values of all sparse\n"
+"fields are stored in a \"serialized\" field in the form of a JSON mapping.\n"
+msgstr ""
+"\n"
+"Le but de ce module est de mettre en œuvre des champs \"isolés\", c'est-à-"
+"dire des champs\n"
+"quasiment nuls. Cette mise en œuvre contourne la limite PostgreSQL\n"
+" du nombre de colonnes d'un tableau. Les valeurs de tous les champs\n"
+" isolés sont stockées dans un champ \"sérialisé\" sous la forme d'un mappage "
+"JSON.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_base_sparse_field
+msgid "Implementation of sparse fields."
+msgstr "Mise en œuvre de champs isolés."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_base_sparse_field
+msgid "Sparse Fields"
+msgstr "Champs isolés"
+
 #. module: base_sparse_field
 #: model:ir.model,name:base_sparse_field.model_base
 msgid "Base"

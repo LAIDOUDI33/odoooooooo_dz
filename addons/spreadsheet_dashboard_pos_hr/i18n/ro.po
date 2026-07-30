@@ -20,6 +20,17 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_spreadsheet_dashboard_pos_hr
+#: model:ir.module.module,summary:base.module_spreadsheet_dashboard_pos_hr
+msgid "Spreadsheet"
+msgstr "Foaie de calcul"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_dashboard_pos_hr
+msgid "Spreadsheet dashboard for point of sale"
+msgstr "Spreadsheet dashboard for point of sale"
+
 #. module: spreadsheet_dashboard_pos_hr
 #. odoo-javascript
 #: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0

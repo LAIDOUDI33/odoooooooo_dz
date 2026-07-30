@@ -45,6 +45,58 @@ msgstr ""
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_fleet
+msgid ""
+"\n"
+"Vehicle, leasing, insurances, cost\n"
+"==================================\n"
+"With this module, Odoo helps you managing all your vehicles, the\n"
+"contracts associated to those vehicle as well as services, costs\n"
+"and many other features necessary to the management of your fleet\n"
+"of vehicle(s)\n"
+"\n"
+"Main Features\n"
+"-------------\n"
+"* Add vehicles to your fleet\n"
+"* Manage contracts for vehicles\n"
+"* Reminder when a contract reach its expiration date\n"
+"* Add services, odometer values for all vehicles\n"
+"* Show all costs associated to a vehicle or to a type of service\n"
+"* Analysis graph for costs\n"
+msgstr ""
+"\n"
+"Pojazd, leasing, ubezpieczenia, koszty\n"
+"==================================\n"
+"Dzięki temu modułowi Odoo pomaga zarządzać wszystkimi pojazdami, umowami\n"
+"umowami związanymi z tymi pojazdami, a także usługami, kosztami\n"
+"i wieloma innymi funkcjami niezbędnymi do zarządzania flotą\n"
+"pojazdów\n"
+"\n"
+"Główne funkcje\n"
+"-------------\n"
+"* Dodawanie pojazdów do floty\n"
+"* Zarządzanie umowami dla pojazdów\n"
+"* Przypomnienie, gdy umowa osiągnie datę wygaśnięcia\n"
+"* Dodawanie usług, wartości licznika kilometrów dla wszystkich pojazdów\n"
+"* Pokaż wszystkie koszty związane z pojazdem lub rodzajem usługi\n"
+"* Wykres analizy kosztów\n"
+
+#. module: fleet
+#: model:ir.module.module,shortdesc:base.module_fleet
+#: model:ir.ui.menu,name:fleet.fleet_vehicle_menu
+#: model:ir.ui.menu,name:fleet.fleet_vehicles
+#: model:ir.ui.menu,name:fleet.menu_root
+#: model:res.groups.privilege,name:fleet.res_groups_privilege_fleet
+#: model_terms:ir.ui.view,arch_db:fleet.res_config_settings_view_form
+msgid "Fleet"
+msgstr "Flota"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_fleet
+msgid "Manage your fleet and track car costs"
+msgstr "Zarządzaj swoją flotą i śledź koszty samochodu"
+
 #. module: fleet
 #: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_kanban
 msgid "<i class=\"fa fa-map-marker\" title=\"Location\"/>"
@@ -1126,15 +1178,6 @@ msgstr "Data pierwszej umowy"
 #: model_terms:ir.ui.view,arch_db:fleet.fleet_vehicle_view_form
 msgid "Fiscality"
 msgstr "Fiskalność"
-
-#. module: fleet
-#: model:ir.ui.menu,name:fleet.fleet_vehicle_menu
-#: model:ir.ui.menu,name:fleet.fleet_vehicles
-#: model:ir.ui.menu,name:fleet.menu_root
-#: model:res.groups.privilege,name:fleet.res_groups_privilege_fleet
-#: model_terms:ir.ui.view,arch_db:fleet.res_config_settings_view_form
-msgid "Fleet"
-msgstr "Flota"
 
 #. module: fleet
 #: model:ir.model,name:fleet.model_fleet_vehicle_cost_report

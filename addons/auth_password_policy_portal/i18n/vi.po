@@ -19,6 +19,11 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_auth_password_policy_portal
+msgid "Password Policy support for Signup"
+msgstr "Chính sách mật khẩu hỗ trợ đăng ký"
+
 #. module: auth_password_policy_portal
 #: model:ir.model.fields,field_description:auth_password_policy_portal.field_ir_http__display_name
 msgid "Display Name"

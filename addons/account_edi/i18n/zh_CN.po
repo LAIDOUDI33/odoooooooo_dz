@@ -19,6 +19,35 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_edi
+msgid ""
+"\n"
+"Electronic Data Interchange\n"
+"=======================================\n"
+"EDI is the electronic interchange of business information using a "
+"standardized format.\n"
+"\n"
+"This is the base module for import and export of invoices in various EDI "
+"formats, and the\n"
+"the transmission of said documents to various parties involved in the "
+"exchange (other company,\n"
+"governements, etc.)\n"
+msgstr ""
+"\n"
+"电子数据交换\n"
+"=======================================\n"
+"电子数据交换（EDI）是使用标准化格式进行业务信息的电子交换。\n"
+"\n"
+"这是一个基础模块，用于导入和导出各种 EDI 格式的发票，以及\n"
+"将上述文件传输给参与交换的各方（其他公司、政府等）、\n"
+"政府等）\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_edi
+msgid "Import/Export Invoices From XML/PDF"
+msgstr "从 XML/PDF 导入/导出发票"
+
 #. module: account_edi
 #. odoo-python
 #: code:addons/account_edi/models/account_move.py:0

@@ -24,6 +24,16 @@ msgstr ""
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 5.14.3\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_fr_hr_holidays
+msgid "France - Time Off"
+msgstr "France - Congés"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_l10n_fr_hr_holidays
+msgid "Management of leaves for part-time workers in France"
+msgstr "Gestion des congés pour des travailleurs à temps partiel"
+
 #. module: l10n_fr_hr_holidays
 #. odoo-python
 #: code:addons/l10n_fr_hr_holidays/models/hr_leave.py:0

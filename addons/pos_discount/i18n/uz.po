@@ -26,6 +26,30 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_pos_discount
+#, fuzzy
+msgid ""
+"\n"
+"\n"
+"This module allows the cashier to quickly give percentage-based\n"
+"discount to a customer.\n"
+"\n"
+msgstr ""
+"Ushbu modul kassirga mijozga tezda foizli chegirma berish imkonini beradi."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_discount
+#, fuzzy
+msgid "Point of Sale Discounts"
+msgstr "Savdo nuqtasi chegirmalari"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_discount
+#, fuzzy
+msgid "Simple Discounts in the Point of Sale "
+msgstr "Savdo nuqtasidagi oddiy chegirmalar"
+
 #. module: pos_discount
 #: model_terms:ir.ui.view,arch_db:pos_discount.pos_session_sales_details
 msgid "<strong>Amount of global discounts</strong>:"

@@ -20,6 +20,21 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_stock_product_expiry
+msgid ""
+"Modifications to the forecast widget on SO lines to show fresh stock, i.e. "
+"ignoring stock to be removed due to expiration."
+msgstr ""
+"Modificări ale widgetului de prognoză pe liniile SO pentru a afișa stocul "
+"proaspăt, adică ignorând stocul care urmează să fie eliminat din cauza "
+"expirării."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_stock_product_expiry
+msgid "Sale Stock Product Expiry"
+msgstr "Vânzare Stoc Expirarea produsului"
+
 #. module: sale_stock_product_expiry
 #: model:ir.model.fields,field_description:sale_stock_product_expiry.field_account_move__display_name
 #: model:ir.model.fields,field_description:sale_stock_product_expiry.field_sale_order_line__display_name

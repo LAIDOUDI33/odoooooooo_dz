@@ -26,6 +26,26 @@ msgstr ""
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_board
+msgid ""
+"\n"
+"Lets the user create a custom dashboard.\n"
+"========================================\n"
+"\n"
+"Allows users to create custom dashboard.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_board
+msgid "Build your own dashboards"
+msgstr "Crie seus próprios painéis"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_board
+msgid "Dashboards"
+msgstr "Painéis"
+
 #. module: board
 #. odoo-javascript
 #: code:addons/board/static/src/board_controller.xml:0

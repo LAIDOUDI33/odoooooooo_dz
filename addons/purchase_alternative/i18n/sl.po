@@ -19,6 +19,30 @@ msgstr ""
 "n%100==4 ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_purchase_alternative
+msgid ""
+"\n"
+"This module allows you to manage your Purchase Alternative.\n"
+"===========================================================\n"
+"\n"
+"It helps users compare product lines across RFQs and decide to order "
+"specific products\n"
+"from different vendors, enabling more flexible and cost-effective purchasing "
+"decisions.\n"
+"create a call for tender by adding alternative requests for quotation to "
+"different vendors.\n"
+"Make your choice by selecting the best combination of lead time, OTD and/or "
+"total amount.\n"
+"By comparing product lines you can also decide to order some products from\n"
+"one vendor and others from another vendor.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_purchase_alternative
+msgid "Purchase Alternative"
+msgstr ""
+
 #. module: purchase_alternative
 #: model:ir.model.fields,field_description:purchase_alternative.field_purchase_alternative_warning__alternative_po_ids
 #: model:ir.model.fields,field_description:purchase_alternative.field_purchase_order__alternative_po_ids

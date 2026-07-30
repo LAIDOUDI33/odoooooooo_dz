@@ -40,6 +40,48 @@ msgstr ""
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_event_sale
+msgid ""
+"\n"
+"Creating registration with sales orders.\n"
+"========================================\n"
+"\n"
+"This module allows you to automate and connect your registration creation "
+"with\n"
+"your main sale flow and therefore, to enable the invoicing feature of "
+"registrations.\n"
+"\n"
+"It defines a new kind of service products that offers you the possibility "
+"to\n"
+"choose an event category associated with it. When you encode a sales order "
+"for\n"
+"that product, you will be able to choose an existing event of that category "
+"and\n"
+"when you confirm your sales order it will automatically create a "
+"registration for\n"
+"this event.\n"
+msgstr ""
+"\n"
+"Tworzenie rejestracji za pomocą zamówień sprzedaży.\n"
+"========================================\n"
+"\n"
+"Ten moduł pozwala zautomatyzować i połączyć tworzenie rejestracji z\n"
+"głównym strumieniem sprzedaży, a tym samym włączyć funkcję fakturowania "
+"rejestracji.\n"
+"\n"
+"Definiuje nowy rodzaj produktów usługowych, który oferuje możliwość\n"
+"wyboru powiązanej z nim kategorii zdarzeń. Po zakodowaniu zamówienia "
+"sprzedaży dla\n"
+"tego produktu będzie można wybrać istniejące wydarzenie tej kategorii, a\n"
+"po potwierdzeniu zamówienia sprzedaży automatycznie utworzy rejestrację dla\n"
+"tego zdarzenia.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_event_sale
+msgid "Events Sales"
+msgstr "Wydarzenia sprzedaży"
+
 #. module: event_sale
 #: model_terms:ir.ui.view,arch_db:event_sale.event_registration_change_exception
 msgid ""

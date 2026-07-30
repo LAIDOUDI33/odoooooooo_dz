@@ -19,6 +19,16 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_pos_account_tax_python
+msgid "Add code to manage custom taxes to the POS assets bundle"
+msgstr "加入代碼，用作管理 POS 資產套裝中的自訂稅項"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_account_tax_python
+msgid "Allow custom taxes in POS"
+msgstr "允許在 POS 使用自訂稅項"
+
 #. module: pos_account_tax_python
 #: model:ir.model.fields,field_description:pos_account_tax_python.field_account_tax__display_name
 msgid "Display Name"

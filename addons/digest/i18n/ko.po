@@ -24,6 +24,22 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_digest
+msgid ""
+"\n"
+"Send KPI Digests periodically\n"
+"=============================\n"
+msgstr ""
+"\n"
+"KPI 다이제스트 정기적으로 보내기\n"
+"=============================\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_digest
+msgid "KPI Digests"
+msgstr "KPI 요약"
+
 #. module: digest
 #: model_terms:ir.ui.view,arch_db:digest.digest_mail_main
 msgid "<span class=\"button\" id=\"button_open_report\">➔ Open Report</span>"

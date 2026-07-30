@@ -23,6 +23,16 @@ msgstr ""
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_online_payment_self_order
+msgid "POS Self-Order / Online Payment"
+msgstr "POS — Самообслуживание / Онлайн-оплата"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_online_payment_self_order
+msgid "Support online payment in self-order"
+msgstr "Поддержка онлайн-платежей в самостоятельном заказе"
+
 #. module: pos_online_payment_self_order
 #: model:ir.model,name:pos_online_payment_self_order.model_res_config_settings
 msgid "Config Settings"

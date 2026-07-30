@@ -19,6 +19,18 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_qr_code_sepa
+msgid ""
+"\n"
+"This module adds support for SEPA Credit Transfer QR-code generation.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_qr_code_sepa
+msgid "Account SEPA QR Code"
+msgstr "Konto SEPA QR kood"
+
 #. module: account_qr_code_sepa
 #: model:ir.model,name:account_qr_code_sepa.model_res_partner_bank
 msgid "Bank Account"
