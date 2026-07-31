@@ -1,5 +1,6 @@
-import { Interaction } from "@web/public/interaction";
+import { getCSSVariableValue, getHtmlStyle } from "@html_editor/utils/formatting";
 import { registry } from "@web/core/registry";
+import { Interaction } from "@web/public/interaction";
 
 export class MegaMenuDropdown extends Interaction {
     static selector = "header#top";
@@ -8,6 +9,7 @@ export class MegaMenuDropdown extends Interaction {
             "t-on-mouseenter": this.onHoverMegaMenu,
             "t-on-mousedown": this.onTriggerMegaMenu,
             "t-on-keyup": this.onTriggerMegaMenu,
+            "t-on-show.bs.dropdown": this.onMegaMenuShow,
         },
         _root: {
             "t-on-mousedown": this.onTriggerExtraMenu, // delegated to ".o_extra_menu_items"
@@ -26,6 +28,12 @@ export class MegaMenuDropdown extends Interaction {
                 this.desktopMegaMenuToggleEls.push(megaMenuToggleEl);
             }
         }
+        this.useMenuContainerPosition = ["sales_one", "sales_four"].includes(
+            getCSSVariableValue("header-template", getHtmlStyle(this.el.ownerDocument)).replaceAll(
+                "'",
+                ""
+            )
+        );
         this.updateActiveMenuLinks();
     }
 
@@ -115,13 +123,31 @@ export class MegaMenuDropdown extends Interaction {
      */
     onHoverMegaMenu(ev) {
         // Hoverable menus are clicked in mobile view
+        const megaMenuToggleEl = ev.currentTarget;
         if (
             !this.el.classList.contains("o_hoverable_dropdown") ||
-            ev.currentTarget.closest(".o_header_mobile")
+            megaMenuToggleEl.closest(".o_header_mobile")
         ) {
             return;
         }
-        this.moveMegaMenu(ev.currentTarget);
+        this.moveMegaMenu(megaMenuToggleEl);
+
+        const megaMenuRelativeEl = megaMenuToggleEl.closest(
+            this.useMenuContainerPosition ? ".o_main_nav .container" : ".navbar"
+        );
+        const megaMenuRelativeRect = megaMenuRelativeEl.getBoundingClientRect();
+
+        // Position the invisible hover bridge between the toggle and the mega
+        // menu to prevent the mega menu from closing unintentionally.
+        const toggleRect = megaMenuToggleEl.getBoundingClientRect();
+        megaMenuToggleEl.style.setProperty(
+            "--o-mega-menu-bridge-height",
+            `${Math.round(megaMenuRelativeRect.bottom - toggleRect.bottom)}px`
+        );
+        megaMenuToggleEl.style.setProperty(
+            "--o-mega-menu-bridge-top",
+            `${Math.round(toggleRect.bottom - megaMenuRelativeRect.top)}px`
+        );
     }
 
     /**
@@ -138,6 +164,28 @@ export class MegaMenuDropdown extends Interaction {
             .closest(".o_extra_menu_items")
             .querySelectorAll(".o_mega_menu_toggle");
         megaMenuToggleEls.forEach((el) => this.moveMegaMenu(el));
+    }
+
+    /**
+     * Called when a mega menu dropdown is about to be shown.
+     *
+     * @private
+     * @param {Event} ev
+     */
+    onMegaMenuShow(ev) {
+        const megaMenuToggleEl = ev.currentTarget;
+        if (megaMenuToggleEl.closest(".o_header_mobile") || !this.useMenuContainerPosition) {
+            return;
+        }
+        const megaMenuRelativeEl = megaMenuToggleEl.closest(".o_main_nav .container");
+        const megaMenuRelativeRect = megaMenuRelativeEl.getBoundingClientRect();
+        // Ensure the mega menu is in the correct navbar before accessing it.
+        // This is necessary because show.bs.dropdown can fire before
+        // onHoverMegaMenu (which normally handles the move), particularly
+        // when switching from mobile to desktop view.
+        this.moveMegaMenu(megaMenuToggleEl);
+        const megaMenuEl = megaMenuToggleEl.parentElement.querySelector(".o_mega_menu");
+        megaMenuEl.style.top = `${megaMenuRelativeRect.bottom}px`;
     }
 }
 
