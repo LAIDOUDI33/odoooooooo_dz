@@ -9,6 +9,7 @@ import {
     t,
     untrack,
     useEffect,
+    useListener,
     useProps,
     xml,
 } from "@odoo/owl";
@@ -93,7 +94,7 @@ export function onExternalClick(ref, cb) {
  * Should provide a list of refs, and can add callbacks when elements are
  * hovered-in (onHover), hovered-out (onAway), hovering for some time (onHovering).
  *
- * @param {Function | Function[]} refs signal refs that determine whether this is in state "hovering".
+ * @param {import("@odoo/owl").Signal<HTMLElement> | import("@odoo/owl").Signal<HTMLElement>[]} refs signal refs that determine whether this is in state "hovering".
  * @param {Object} param1
  * @param {() => void} [param1.onHover] callback when hovering the ref names.
  * @param {() => void} [param1.onAway] callback when stop hovering the ref names.
@@ -128,15 +129,16 @@ export function useHover(refs, { onHover, onAway, stateObserver, onHovering } = 
         _count: 0,
         _isHover: false,
         _targets: targets,
+        /** @param {{ ref: import("@odoo/owl").Signal<HTMLElement> }} target */
         addTarget(target) {
             state._targets.push(target);
             const handleMouseenter = (ev) => onmouseenter(ev);
             const handleMouseleave = (ev) => onmouseleave(ev);
-            const el = resolveRefEl(target.ref);
+            const el = target.ref();
             el.addEventListener("mouseenter", handleMouseenter, true);
             el.addEventListener("mouseleave", handleMouseleave, true);
             return () => {
-                const el = resolveRefEl(target.ref);
+                const el = target.ref();
                 el?.removeEventListener("mouseenter", handleMouseenter, true);
                 el?.removeEventListener("mouseleave", handleMouseleave, true);
                 const idx = state._targets.findIndex((t) => t === target);
@@ -146,6 +148,7 @@ export function useHover(refs, { onHover, onAway, stateObserver, onHovering } = 
             };
         },
     });
+    /** @param {boolean} hovering */
     function setHover(hovering) {
         if (hovering && !wasHovering) {
             state.isHover = true;
@@ -172,12 +175,13 @@ export function useHover(refs, { onHover, onAway, stateObserver, onHovering } = 
         }
         wasHovering = hovering;
     }
+    /** @param {MouseEvent} ev */
     function onmouseenter(ev) {
         if (state.isHover) {
             return;
         }
         for (const target of state._targets) {
-            const el = resolveRefEl(target.ref);
+            const el = target.ref();
             if (!el) {
                 continue;
             }
@@ -194,12 +198,13 @@ export function useHover(refs, { onHover, onAway, stateObserver, onHovering } = 
             }
         }
     }
+    /** @param {MouseEvent} ev */
     function onmouseleave(ev) {
         if (!state.isHover) {
             return;
         }
         for (const target of state._targets) {
-            const el = resolveRefEl(target.ref);
+            const el = target.ref();
             if (!el) {
                 continue;
             }
@@ -217,18 +222,8 @@ export function useHover(refs, { onHover, onAway, stateObserver, onHovering } = 
     }
 
     for (const target of targets) {
-        useLazyExternalListener(
-            () => resolveRefEl(target.ref),
-            "mouseenter",
-            (ev) => onmouseenter(ev),
-            true
-        );
-        useLazyExternalListener(
-            () => resolveRefEl(target.ref),
-            "mouseleave",
-            (ev) => onmouseleave(ev),
-            true
-        );
+        useListener(target.ref, "mouseenter", (ev) => onmouseenter(ev), true);
+        useListener(target.ref, "mouseleave", (ev) => onmouseleave(ev), true);
     }
 
     if (stateObserver) {
@@ -236,7 +231,7 @@ export function useHover(refs, { onHover, onAway, stateObserver, onHovering } = 
             // Note: stateObserver is essentially used with useDropdownState()?.isOpen.
             // While isOpen can become false, the ref.el can still be there for a short period of time.
             // Relying on isOpen becoming false forces good syncing of isHover state on dropdown close.
-            if ((lastHoveredTarget && !resolveRefEl(lastHoveredTarget.ref)) || !open) {
+            if ((lastHoveredTarget && !lastHoveredTarget?.ref?.()) || !open) {
                 setHover(false);
                 lastHoveredTarget = null;
             }
@@ -263,7 +258,7 @@ export class UseHoverOverlay extends Component {
         onMounted(() => {
             this.props.hover._contains.push(overlayContains);
             removeTarget = this.props.hover.addTarget({
-                ref: { el: resolveRefEl(this.root).closest(".o-overlay-item") },
+                ref: signal(this.root().closest(".o-overlay-item")),
             });
         });
         onWillUnmount(() => {

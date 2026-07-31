@@ -15,8 +15,8 @@ export class MessageReactionList extends Component {
     static template = "mail.MessageReactionList";
     static components = { Dropdown };
 
+    dropdownMenuRef = signal.ref();
     reactionButtonRef = signal.ref();
-    reactionListRef = signal.ref();
 
     setup() {
         super.setup(...arguments);
@@ -30,7 +30,7 @@ export class MessageReactionList extends Component {
         this.reaction = propComputed("reaction", t.instanceOf(this.store.MessageReactions.Class));
         this.ui = useService("ui");
         this.preview = useDropdownState();
-        this.hover = useHover([this.reactionButtonRef, this.reactionListRef], {
+        this.hover = useHover([this.reactionButtonRef, this.dropdownMenuRef], {
             onHover: () => (this.preview.isOpen = true),
             onAway: () => (this.preview.isOpen = false),
             stateObserver: () => [this.preview?.isOpen],
