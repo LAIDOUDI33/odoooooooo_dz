@@ -46,7 +46,7 @@ function checkHeaderBlurValue(expectedValue) {
                     return parseFloat(blurValue) === expectedValue;
                 },
                 {
-                    message: `Expected --o-bg-blur to be ${expectedValue}.}`,
+                    message: `Expected --o-bg-blur to be ${expectedValue}.`,
                 }
             );
         },
@@ -86,7 +86,13 @@ registry.category("web_tour.tours").add("header_bg_blur_option", {
             content: "Check that the blur option is hidden again",
             trigger: `:not(${headerBlurRangeSelector})`,
         },
-        checkHeaderBlurValue(0),
+        {
+            content: "Click on the 'undo' button.",
+            trigger: ".o-snippets-top-actions button[data-icon='undo']",
+            run: "click",
+        },
+        // Check that the blue value restored to the previous one.
+        checkHeaderBlurValue(5),
         selectHeader(),
         {
             content: "Open the header background color picker",
@@ -116,6 +122,44 @@ registry.category("web_tour.tours").add("header_bg_blur_option", {
         {
             content: "Check that the blur option appears for transparent gradients",
             trigger: headerBlurRangeSelector,
+        },
+        {
+            content: "Activate mobile preview",
+            trigger: ".o-snippets-top-actions button[data-action='mobile']",
+            run: "click",
+        },
+        {
+            content: "Check that the mobile preview is active",
+            trigger: ".o-snippets-top-actions button[data-action='mobile'].active",
+        },
+        {
+            content: `Check that the blur is present in the mobile preview`,
+            trigger: ":iframe #wrapwrap > header nav.o_header_mobile",
+            async run({ waitUntil }) {
+                await waitUntil(
+                    () => !!getComputedStyle(this.anchor).getPropertyValue("backdrop-filter"),
+                    {
+                        message: `Backdrop filter should've been applied.`,
+                    }
+                );
+            },
+        },
+        {
+            content: "Open the sidebar",
+            trigger: ":iframe header button[data-bs-target='#top_menu_collapse_mobile']",
+            run: "click",
+        },
+        {
+            content: `Check that the blur is present on the sidebar`,
+            trigger: ":iframe #wrapwrap > header.o_top_menu_collapse_shown .o_navbar_mobile",
+            async run({ waitUntil }) {
+                await waitUntil(
+                    () => !!getComputedStyle(this.anchor).getPropertyValue("backdrop-filter"),
+                    {
+                        message: `Backdrop filter should've been applied.`,
+                    }
+                );
+            },
         },
     ],
 });

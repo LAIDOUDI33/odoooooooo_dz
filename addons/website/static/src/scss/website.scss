@@ -952,7 +952,7 @@ font[class*='bg-'] {
 }
 
 // Background blur option
-.o_bg_blur_option {
+.o_bg_blur_option, header nav {
     &, .o_navbar_mobile {
         --o-blur-factor: MIN(calc(1 + var(--o-bg-blur) * .05), var(--o-bg-blur-enhance, 1.25));
         backdrop-filter: contrast(var(--o-blur-factor)) brightness(var(--o-blur-factor)) blur(calc(var(--o-bg-blur, 0) * 1px));
@@ -963,15 +963,15 @@ font[class*='bg-'] {
     }
 }
 
-header nav.o_bg_blur_option {
+header {
     // We want to share the header nav's blur with the mobile navbar.
-    &, .o_navbar_mobile {
+    nav, .o_navbar_mobile {
         --o-bg-blur: #{o-website-value('header-bg-blur')};
     }
 
     // Avoid nested backdrop-filter conflict: nav blur hides the mobile
     // offcanvas blur when it's open.
-    &:has(.o_navbar_mobile.o_top_menu_collapse_shown) {
+    &.o_top_menu_collapse_shown nav:has(.o_navbar_mobile) {
         backdrop-filter: none;
     }
 }
