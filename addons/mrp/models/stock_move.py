@@ -593,6 +593,9 @@ class StockMove(models.Model):
     def _is_consuming(self):
         return super()._is_consuming() or self.picking_type_id.code == 'mrp_operation'
 
+    def _is_kit(self):
+        return super()._is_kit() or self.bom_line_id
+
     def _get_backorder_move_vals(self):
         self.ensure_one()
         return {

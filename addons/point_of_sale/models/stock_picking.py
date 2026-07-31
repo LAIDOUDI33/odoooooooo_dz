@@ -276,8 +276,55 @@ class StockMove(models.Model):
         existing_lots = moves_remaining._create_production_lots_for_pos_order(related_order_lines)
         move_lines_to_create = []
         if are_qties_done:
-            for move in moves_remaining:
+            sorted_moves = moves_remaining.sorted(key=lambda m: bool(m._is_kit()))
+            taken_qty_by_quant = defaultdict(float)
+
+            def _get_ml_vals(move_record, qty_needed, quants_recordset, fallback_lot_record):
+                vals_list = []
+                qty_left = qty_needed
+
+                for quant in quants_recordset:
+                    if qty_left <= 0:
+                        break
+
+                    available_qty = quant.quantity - taken_qty_by_quant[quant.id]
+                    if available_qty <= 0:
+                        continue
+
+                    qty_chg = min(qty_left, available_qty)
+                    ml_vals = dict(move_record._prepare_move_line_vals(qty_chg))
+                    qty_left -= qty_chg
+
+                    taken_qty_by_quant[quant.id] += qty_chg
+
+                    ml_vals.update({
+                        'quant_id': quant.id,
+                        'lot_name': quant.lot_id.name,
+                        'lot_id': quant.lot_id.id,
+                    })
+                    vals_list.append(ml_vals)
+
+                if qty_left > 0:
+                    ml_vals = dict(move_record._prepare_move_line_vals(qty_left))
+                    if fallback_lot_record:
+                        ml_vals.update({
+                            'lot_name': fallback_lot_record.name,
+                            'lot_id': fallback_lot_record.id,
+                        })
+                    vals_list.append(ml_vals)
+                return vals_list
+
+            for move in sorted_moves:
                 move.move_line_ids.quantity = 0
+
+                # prevent kit from taking component's lot by default
+                if move._is_kit() and move.product_id.tracking != 'none':
+                    qty = move.product_uom_qty
+                    quants = self.env['stock.quant']._gather(move.product_id, move.location_id, strict=False)
+                    quants = quants.filtered(lambda q: q.lot_id and q.quantity > 0.0)
+                    move_lines_to_create.extend(_get_ml_vals(move, qty, quants, False))
+                    continue
+
                 for line in lines_data[move.product_id.id]['order_lines']:
                     for lot in line.pack_lot_ids.filtered(lambda l: l.lot_name):
                         qty = self._get_lot_line_qty(line, move, lines_data)
@@ -289,24 +336,7 @@ class StockMove(models.Model):
                                     [('lot_id', '=', existing_lot.id), ('quantity', '>', '0.0'), ('location_id', 'child_of', move.location_id.id)],
                                     order='id desc',
                                 )
-                            qty_left_to_assign = qty
-                            for quant in quants:
-                                if qty_left_to_assign <= 0:
-                                    break
-                                qty_chg = min(qty_left_to_assign, quant.quantity)
-                                ml_vals = dict(move._prepare_move_line_vals(qty_chg))
-                                qty_left_to_assign -= qty_chg
-                                ml_vals.update({
-                                    'quant_id': quant.id,
-                                })
-                                move_lines_to_create.append(ml_vals)
-                            if qty_left_to_assign > 0:
-                                ml_vals = dict(move._prepare_move_line_vals(qty_left_to_assign))
-                                ml_vals.update({
-                                    'lot_name': existing_lot.name,
-                                    'lot_id': existing_lot.id,
-                                })
-                                move_lines_to_create.append(ml_vals)
+                            move_lines_to_create.extend(_get_ml_vals(move, qty, quants, existing_lot))
                         else:
                             ml_vals = dict(move._prepare_move_line_vals(qty))
                             ml_vals.update({'lot_name': lot.lot_name})
@@ -315,6 +345,8 @@ class StockMove(models.Model):
             self.env['stock.move.line'].create(move_lines_to_create)
         else:
             for move in moves_remaining:
+                if move._is_kit() and move.product_id.tracking != 'none':
+                    continue
                 for line in lines_data[move.product_id.id]['order_lines']:
                     for lot in line.pack_lot_ids.filtered(lambda l: l.lot_name):
                         qty = self._get_lot_line_qty(line, move, lines_data)
