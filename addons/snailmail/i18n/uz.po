@@ -26,6 +26,23 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_snailmail
+#, fuzzy
+msgid ""
+"\n"
+"Allows users to send documents by post\n"
+"=====================================================\n"
+msgstr ""
+"Foydalanuvchilarga hujjatlarni pochta orqali yuborish imkonini beradi "
+"========================================================="
+
+#. module: snailmail
+#: model:iap.service,name:snailmail.iap_service_snailmail
+#: model:ir.module.module,shortdesc:base.module_snailmail
+msgid "Snail Mail"
+msgstr "Oddiy pochta"
+
 #. module: snailmail
 #: model:ir.model.fields.selection,name:snailmail.selection__snailmail_letter__error_code__attachment_error
 #, fuzzy
@@ -460,11 +477,6 @@ msgstr "Yuborildi"
 #, fuzzy
 msgid "Sent by"
 msgstr "Yuboruvchi"
-
-#. module: snailmail
-#: model:iap.service,name:snailmail.iap_service_snailmail
-msgid "Snail Mail"
-msgstr ""
 
 #. module: snailmail
 #. odoo-python

@@ -18,6 +18,26 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_purchase
+msgid ""
+"\n"
+"Allows the outsourcing of services. This module allows one to sell services "
+"provided\n"
+"by external providers and will automatically generate purchase orders "
+"directed to the service seller.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_purchase
+msgid "Sale based on service outsourcing."
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_purchase
+msgid "Sale Purchase"
+msgstr ""
+
 #. module: sale_purchase
 #: model_terms:ir.ui.view,arch_db:sale_purchase.exception_purchase_on_sale_cancellation
 #: model_terms:ir.ui.view,arch_db:sale_purchase.exception_sale_on_purchase_cancellation

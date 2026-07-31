@@ -19,6 +19,21 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_crm_livechat
+msgid "Adds a stat button on lead form view to access their livechat sessions."
+msgstr "영업제안 양식 화면에 시작 버튼을 추가하여 실시간 채널 세션에 접근합니다."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_crm_livechat
+msgid "Lead Livechat Sessions"
+msgstr "영업제안 실시간 채팅 세션"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_crm_livechat
+msgid "View livechat sessions for leads"
+msgstr "영업제안 실시간 채팅 세션 보기"
+
 #. module: website_crm_livechat
 #: model:ir.model.fields,field_description:website_crm_livechat.field_crm_lead__visitor_sessions_count
 msgid "# Sessions"

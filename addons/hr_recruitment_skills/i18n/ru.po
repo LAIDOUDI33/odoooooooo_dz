@@ -23,6 +23,16 @@ msgstr ""
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_recruitment_skills
+msgid "Manage skills of your employees"
+msgstr "Управление навыками ваших сотрудников"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_recruitment_skills
+msgid "Recruitment - Skills Management"
+msgstr "Набор персонала — Управление навыками"
+
 #. module: hr_recruitment_skills
 #: model:ir.model,name:hr_recruitment_skills.model_hr_applicant
 #: model:ir.model.fields,field_description:hr_recruitment_skills.field_hr_applicant_skill__applicant_id

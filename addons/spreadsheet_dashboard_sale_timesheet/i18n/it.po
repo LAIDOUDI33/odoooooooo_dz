@@ -20,6 +20,17 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_spreadsheet_dashboard_sale_timesheet
+#: model:ir.module.module,summary:base.module_spreadsheet_dashboard_sale_timesheet
+msgid "Spreadsheet"
+msgstr "Fogli di calcolo"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_dashboard_sale_timesheet
+msgid "Spreadsheet dashboard for time sheets"
+msgstr "Fogli di calcolo dashboard per fogli ore"
+
 #. module: spreadsheet_dashboard_sale_timesheet
 #. odoo-javascript
 #: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0

@@ -25,6 +25,30 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_base_import_module
+msgid ""
+"\n"
+"Import a custom data module\n"
+"===========================\n"
+"\n"
+"This module allows authorized users to import a custom data module (.xml "
+"files and static assests)\n"
+"for customization purpose.\n"
+msgstr ""
+"\n"
+"Impor modul data kustom\n"
+"===========================\n"
+"\n"
+"Modul ini memungkinkan user yang berwenang untuk mengimpor modul data kustom "
+"(file .xml dan aset-aset statik)\n"
+"untuk tujuan kustomisasi.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_base_import_module
+msgid "Base import module"
+msgstr "Base import module"
+
 #. module: base_import_module
 #. odoo-python
 #: code:addons/base_import_module/models/ir_module.py:0

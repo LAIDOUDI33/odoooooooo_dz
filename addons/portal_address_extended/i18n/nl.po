@@ -19,6 +19,35 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_portal_address_extended
+msgid ""
+"\n"
+"Extended Addresses Management (Customer Portal)\n"
+"===============================================\n"
+"\n"
+"This bridge module adds support for city dropdowns\n"
+"in the customer portal for the countries where cities are enforced.\n"
+"\n"
+msgstr ""
+"\n"
+"Uitgebreid adresbeheer (klantenportaal)\n"
+"===============================================\n"
+"\n"
+"Deze brugmodule voegt ondersteuning toe voor stadskeuzelijsten\n"
+"in het klantenportaal voor de landen waar steden verplicht zijn.\n"
+"\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_portal_address_extended
+msgid "Add extra fields on addresses for Customer Portal"
+msgstr "Voeg extra velden toe aan adressen voor het klantenportaal"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_portal_address_extended
+msgid "Extended Addresses - Customer portal"
+msgstr "Uitgebreide adressen - Klantenportaal"
+
 #. module: portal_address_extended
 #: model_terms:ir.ui.view,arch_db:portal_address_extended.address_extended_form_fields
 msgid "City"

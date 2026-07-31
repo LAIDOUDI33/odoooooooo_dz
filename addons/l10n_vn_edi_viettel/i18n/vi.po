@@ -16,6 +16,29 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_vn_edi_viettel
+msgid ""
+"\n"
+"Vietnam - E-invoicing\n"
+"=====================\n"
+"Using SInvoice by Viettel\n"
+msgstr ""
+"\n"
+"Việt Nam - Hóa đơn điện tử\n"
+" ======================= \n"
+"Sử dụng SInvoice của Viettel\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_l10n_vn_edi_viettel
+msgid "E-invoicing using SInvoice by Viettel"
+msgstr "Hóa đơn điện tử sử dụng SInvoice của Viettel"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_vn_edi_viettel
+msgid "Vietnam - E-invoicing"
+msgstr "Việt Nam - Hóa đơn Điện tử"
+
 #. module: l10n_vn_edi_viettel
 #. odoo-python
 #: code:addons/l10n_vn_edi_viettel/models/sinvoice.py:0

@@ -19,6 +19,22 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_cy
+msgid ""
+"\n"
+"Basic package for Cyprus that contains the chart of accounts, taxes, tax "
+"reports,...\n"
+msgstr ""
+"\n"
+"Kıbrıs için hesap planı, vergiler, vergi raporları vb. içeren temel "
+"paket,...\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_cy
+msgid "Cyprus - Accounting"
+msgstr "Kıbrıs - Muhasebe"
+
 #. module: l10n_cy
 #: model:ir.model,name:l10n_cy.model_account_chart_template
 msgid "Account Chart Template"

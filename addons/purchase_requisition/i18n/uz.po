@@ -26,6 +26,39 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_purchase_requisition
+#, fuzzy
+msgid ""
+"\n"
+"This module allows you to manage your Purchase Agreements.\n"
+"===========================================================\n"
+"\n"
+"Manage calls for tenders and blanket orders. Calls for tenders are used to "
+"get\n"
+"competing offers from different vendors and select the best ones. Blanket "
+"orders\n"
+"are agreements you have with vendors to benefit from a predetermined "
+"pricing.\n"
+msgstr ""
+"Ushbu modul Xarid kelishuvlaringizni boshqarish imkonini beradi. "
+"============================================================= Tenderlar va "
+"umumiy buyurtmalarni boshqarish. Tenderlar turli sotuvchilardan "
+"raqobatbardosh takliflarni olish va eng yaxshilarini tanlash uchun "
+"ishlatiladi. Umumiy buyurtmalar - bu oldindan belgilangan narxlardan "
+"foydalanish uchun sotuvchilar bilan tuzilgan kelishuvlardir."
+
+#. module: purchase_requisition
+#: model:ir.actions.act_window,name:purchase_requisition.action_purchase_requisition
+#: model:ir.actions.report,name:purchase_requisition.action_report_purchase_requisitions
+#: model:ir.module.module,shortdesc:base.module_purchase_requisition
+#: model:ir.ui.menu,name:purchase_requisition.menu_purchase_requisition_pro_mgt
+#: model_terms:ir.ui.view,arch_db:purchase_requisition.view_purchase_requisition_form
+#: model_terms:ir.ui.view,arch_db:purchase_requisition.view_purchase_requisition_tree
+#, fuzzy
+msgid "Purchase Agreements"
+msgstr "Xarid shartnomalari"
+
 #. module: purchase_requisition
 #: model:ir.actions.report,print_report_name:purchase_requisition.action_report_purchase_requisitions
 #, fuzzy
@@ -667,16 +700,6 @@ msgstr "Xarid shartnomasi"
 #, fuzzy
 msgid "Purchase Agreement:"
 msgstr "Xarid shartnomasi:"
-
-#. module: purchase_requisition
-#: model:ir.actions.act_window,name:purchase_requisition.action_purchase_requisition
-#: model:ir.actions.report,name:purchase_requisition.action_report_purchase_requisitions
-#: model:ir.ui.menu,name:purchase_requisition.menu_purchase_requisition_pro_mgt
-#: model_terms:ir.ui.view,arch_db:purchase_requisition.view_purchase_requisition_form
-#: model_terms:ir.ui.view,arch_db:purchase_requisition.view_purchase_requisition_tree
-#, fuzzy
-msgid "Purchase Agreements"
-msgstr "Xarid shartnomalari"
 
 #. module: purchase_requisition
 #: model:ir.model,name:purchase_requisition.model_purchase_order

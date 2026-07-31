@@ -22,6 +22,16 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_cloud_storage_azure
+msgid "Cloud Storage Azure"
+msgstr "Облачное хранилище Azure"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_cloud_storage_azure
+msgid "Store chatter attachments in the Azure cloud"
+msgstr "Хранение вложений чата в облаке Azure"
+
 #. module: cloud_storage_azure
 #. odoo-python
 #: code:addons/cloud_storage_azure/models/ir_attachment.py:0

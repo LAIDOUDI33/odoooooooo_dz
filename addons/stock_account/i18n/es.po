@@ -26,6 +26,50 @@ msgstr ""
 "0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_stock_account
+msgid ""
+"\n"
+"WMS Accounting module\n"
+"======================\n"
+"This module makes the link between the 'stock' and 'account' modules and "
+"allows you to create accounting entries to value your stock movements\n"
+"\n"
+"Key Features\n"
+"------------\n"
+"* Stock Valuation (periodical or automatic)\n"
+"* Invoice from Picking\n"
+"\n"
+"Dashboard / Reports for Warehouse Management includes:\n"
+"------------------------------------------------------\n"
+"* Stock Inventory Value at given date (support dates in the past)\n"
+msgstr ""
+"\n"
+"Módulo contables del SGA\n"
+"==============================\n"
+"Este módulo sirve como enlace entre los módulos 'stock' y 'account' y le "
+"permite crear asientos contables para valorar los movimientos de stock.\n"
+"\n"
+"Características clave\n"
+"------------\n"
+"* Valoración de stock (periódica o automática)\n"
+"* Facturación desde albarán de picking\n"
+"\n"
+"El tablero y los informes para la gestión de almacén incluye:\n"
+"-------------------------------------------------------------\n"
+"* Valoración de stock en una fecha específica (compatible con fechas "
+"anteriores)\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_stock_account
+msgid "Inventory, Logistic, Valuation, Accounting"
+msgstr "Inventario, logística, valoración, contabilidad"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_stock_account
+msgid "WMS Accounting"
+msgstr "Contabilidad del SGA"
+
 #. module: stock_account
 #. odoo-python
 #: code:addons/stock_account/models/stock_quant.py:0

@@ -19,6 +19,11 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_calendar_google
+msgid "HR Calendar with Google Calendar"
+msgstr ""
+
 #. module: hr_calendar_google
 #. odoo-python
 #: code:addons/hr_calendar_google/models/google_sync.py:0

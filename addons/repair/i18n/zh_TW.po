@@ -24,6 +24,50 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_repair
+msgid ""
+"\n"
+"The aim is to have a complete module to manage all products repairs.\n"
+"====================================================================\n"
+"\n"
+"The following topics are covered by this module:\n"
+"------------------------------------------------------\n"
+"    * Add/remove products in the reparation\n"
+"    * Impact for stocks\n"
+"    * Warranty concept\n"
+"    * Repair quotation report\n"
+"    * Notes for the technician and for the final customer\n"
+msgstr ""
+"\n"
+"旨在擁有更完整的模組以管理所有的產品修復.\n"
+"====================================================================\n"
+"\n"
+" 此模組涵蓋以下主題:\n"
+"------------------------------------------------------\n"
+" * 在修復中增加/移除產品\n"
+" * 庫存影響\n"
+" * 擔保概念\n"
+" * 修復報價報表\n"
+" * 技術員和最終客戶的注意事項\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_repair
+msgid "Repair damaged products"
+msgstr "修復毀壞的產品"
+
+#. module: repair
+#. odoo-python
+#: code:addons/repair/models/stock_warehouse.py:0
+#: model:ir.module.module,shortdesc:base.module_repair
+#: model:ir.ui.menu,name:repair.menu_repair_order
+#: model:ir.ui.menu,name:repair.repair_menu
+#: model:stock.picking.type,name:repair.picking_type_warehouse0_repair
+#: model_terms:ir.ui.view,arch_db:repair.view_partner_form
+#: model_terms:ir.ui.view,arch_db:repair.view_sale_order_form_inherit_repair
+msgid "Repairs"
+msgstr "維修"
+
 #. module: repair
 #. odoo-python
 #: code:addons/repair/models/stock_warehouse.py:0
@@ -1211,17 +1255,6 @@ msgstr "已維修"
 #: model:ir.model.fields,field_description:repair.field_stock_lot__repaired_count
 msgid "Repaired count"
 msgstr "已完成維修數目"
-
-#. module: repair
-#. odoo-python
-#: code:addons/repair/models/stock_warehouse.py:0
-#: model:ir.ui.menu,name:repair.menu_repair_order
-#: model:ir.ui.menu,name:repair.repair_menu
-#: model:stock.picking.type,name:repair.picking_type_warehouse0_repair
-#: model_terms:ir.ui.view,arch_db:repair.view_partner_form
-#: model_terms:ir.ui.view,arch_db:repair.view_sale_order_form_inherit_repair
-msgid "Repairs"
-msgstr "維修"
 
 #. module: repair
 #: model_terms:ir.ui.view,arch_db:repair.view_repair_order_form

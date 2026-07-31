@@ -19,6 +19,45 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_pos_razorpay
+msgid ""
+"\n"
+"Allow Razorpay POS payments\n"
+"==============================\n"
+"\n"
+"This module allows customers to pay for their orders with debit/credit\n"
+"cards and UPI. The transactions are processed by Razorpay POS. A Razorpay "
+"merchant account is necessary. It allows the\n"
+"following:\n"
+"\n"
+"* Fast payment by just swiping/scanning a credit/debit card or a QR code "
+"while on the payment screen\n"
+"* Supported cards: Visa, MasterCard, Rupay, UPI\n"
+msgstr ""
+"\n"
+"Razorpay POS Төлбөрийг Зөвшөөрөх\n"
+"==============================\n"
+"\n"
+"Энэхүү модуль нь харилцагчдад захиалгаа төлөхөд дебит/кредит картууд болон "
+"UPI-ээр төлбөр хийх боломжийг олгоно. Гүйлгээ нь Razorpay POS-оор "
+"боловсруулагдана. Razorpay худалдааны данс шаардлагатай. Модуль нь дараах "
+"боломжуудыг олгоно:\n"
+"\n"
+"* Төлбөрийн дэлгэц дээр кредит/дебит картыг эсвэл QR кодыг зүгээр л сэгсрэх/"
+"скан хийх замаар хурдан төлбөр хийх\n"
+"* Дэмжигдсэн картууд: Visa, MasterCard, Rupay, UPI\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_razorpay
+msgid "Integrate your POS with a Razorpay payment terminal"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_razorpay
+msgid "POS Razorpay"
+msgstr ""
+
 #. module: pos_razorpay
 #. odoo-javascript
 #: code:addons/pos_razorpay/static/src/app/utls/payment/payment_razorpay.js:0

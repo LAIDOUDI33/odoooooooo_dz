@@ -15,6 +15,26 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_lv
+msgid ""
+"\n"
+"Chart of Accounts (COA) Template for Latvia's Accounting.\n"
+"This module also includes:\n"
+"* Tax groups,\n"
+"* Most common Latvian Taxes,\n"
+"* Fiscal positions,\n"
+"* Latvian bank list.\n"
+"\n"
+"author is Allegro IT (visit for more information https://www.allegro.lv)\n"
+"co-author is Chick.Farm (visit for more information https://www.myacc.cloud)\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_lv
+msgid "Latvia - Accounting"
+msgstr ""
+
 #. module: l10n_lv
 #: model:account.account.tag,name:l10n_lv.tag_pvn_a
 msgid "A"

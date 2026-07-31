@@ -19,6 +19,27 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_auth_passkey_portal
+msgid ""
+"\n"
+"The implementation of Passkeys using the webauthn protocol.\n"
+"===========================================================\n"
+"\n"
+"Passkeys are a secure alternative to a username and a password.\n"
+"When a user logs in with a Passkey, MFA will not be required.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_auth_passkey_portal
+msgid "Passkeys for portal users"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_auth_passkey_portal
+msgid "Passkeys Portal"
+msgstr ""
+
 #. module: auth_passkey_portal
 #: model_terms:ir.ui.view,arch_db:auth_passkey_portal.passkeys_portal_hook
 msgid "Add Passkey"

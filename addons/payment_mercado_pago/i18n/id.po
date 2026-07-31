@@ -21,6 +21,16 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_payment_mercado_pago
+msgid "A payment provider covering several countries in Latin America."
+msgstr "Penyedia pembayaran mencakup beberapa negara di Amerika Latin."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_payment_mercado_pago
+msgid "Payment Provider: Mercado Pago"
+msgstr "Penyedia Pembayaran: Mercado Pago"
+
 #. module: payment_mercado_pago
 #: model_terms:ir.ui.view,arch_db:payment_mercado_pago.payment_provider_form
 msgid "Access Token"

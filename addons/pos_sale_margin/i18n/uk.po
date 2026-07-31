@@ -19,6 +19,29 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_pos_sale_margin
+msgid ""
+"\n"
+"\n"
+"This module adds enable you to view the margin of your Point of Sale orders "
+"in the Sales Margin report.\n"
+msgstr ""
+"\n"
+"\n"
+"Цей модуль дає змогу переглядати націнку ваших замовлень у точках продажу у "
+"звіті про націнку продажів.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_sale_margin
+msgid "Link module between Point of Sale and Sales Margin"
+msgstr "Модуль зв'язку між Точкою продажу і Маржою продажів"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_sale_margin
+msgid "POS - Sale Margin"
+msgstr "POS - Маржа продажу"
+
 #. module: pos_sale_margin
 #: model:ir.model.fields,field_description:pos_sale_margin.field_sale_report__display_name
 msgid "Display Name"

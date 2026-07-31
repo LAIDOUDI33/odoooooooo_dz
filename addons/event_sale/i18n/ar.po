@@ -24,6 +24,46 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_event_sale
+msgid ""
+"\n"
+"Creating registration with sales orders.\n"
+"========================================\n"
+"\n"
+"This module allows you to automate and connect your registration creation "
+"with\n"
+"your main sale flow and therefore, to enable the invoicing feature of "
+"registrations.\n"
+"\n"
+"It defines a new kind of service products that offers you the possibility "
+"to\n"
+"choose an event category associated with it. When you encode a sales order "
+"for\n"
+"that product, you will be able to choose an existing event of that category "
+"and\n"
+"when you confirm your sales order it will automatically create a "
+"registration for\n"
+"this event.\n"
+msgstr ""
+"\n"
+"إنشاء تسجيل باستخدام أمر البيع.\n"
+"========================================\n"
+"\n"
+"يتيح لك هذا التطبيق أتمتة وتوصيل عملية إنشاء تسجيلك بسير\n"
+"عمل المبيعات الرئيسي لديك، وبالتالي، يقوم بتمكين خاصية الفوترة للتسجيلات.\n"
+"\n"
+"يحدد نوعاً جديداً من منتجات الخدمات التي تمنحك إمكانية\n"
+"اختيار فئة فعالية مرتبطة بها. عندما تقوم بترميز أمر بيع لذلك\n"
+"المنتج، ستكون قادراً على اختيار فعالية موجودة بالفعل لتلك الفئة\n"
+"عندما تقوم بتأكيد أمر بيعك، سيقوم بإنشاء تسجيل تلقائياً\n"
+"لهذه الفعالية.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_event_sale
+msgid "Events Sales"
+msgstr "مبيعات الفعاليات"
+
 #. module: event_sale
 #: model_terms:ir.ui.view,arch_db:event_sale.event_registration_change_exception
 msgid ""

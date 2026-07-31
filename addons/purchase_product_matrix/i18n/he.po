@@ -28,6 +28,24 @@ msgstr ""
 "n % 10 == 0) ? 2 : 3));\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_purchase_product_matrix
+msgid ""
+"\n"
+"This module allows to fill Purchase Orders rapidly\n"
+"by choosing product variants quantity through a Grid Entry.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_purchase_product_matrix
+msgid "Add variants to your purchase orders through an Order Grid Entry."
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_purchase_product_matrix
+msgid "Purchase Matrix"
+msgstr "מטריצת קנייה"
+
 #. module: purchase_product_matrix
 #: model:ir.model.fields,field_description:purchase_product_matrix.field_purchase_order_line__product_template_attribute_value_ids
 msgid "Attribute Values"

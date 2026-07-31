@@ -25,6 +25,35 @@ msgstr ""
 "<= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_crm
+msgid ""
+"\n"
+"Add capability to your website forms to generate leads or opportunities in "
+"the CRM app.\n"
+"Forms has to be customized inside the *Website Builder* in order to generate "
+"leads.\n"
+"\n"
+"This module includes contact phone and mobile numbers validation."
+msgstr ""
+"\n"
+"Přidá možnost pro vaše webové formuláře vytvářet prospekty nebo příležitosti "
+"v aplikaci CRM.\n"
+"Aby generovaly prospekty, musí být formuláře nastaveny s pomocí *Website "
+"Builder* .\n"
+"\n"
+"Tento modul obsahuje ověření běžného telefonního a mobilního čísla kontaktu."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_crm
+msgid "Contact Form"
+msgstr "Kontaktní formulář"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_crm
+msgid "Generate leads from a contact form"
+msgstr "Vygenerujte potenciální zákazníky z kontaktního formuláře"
+
 #. module: website_crm
 #: model:ir.model.fields,field_description:website_crm.field_website_visitor__lead_count
 msgid "# Leads"

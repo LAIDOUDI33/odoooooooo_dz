@@ -23,6 +23,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_event_booth
+msgid ""
+"\n"
+"Display your booths on your website for the users to register.\n"
+msgstr ""
+"\n"
+"在網站上展示您的展位，供用戶註冊。\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_event_booth
+msgid "Events, display your booths on your website"
+msgstr "活動，在您的網站上展示您的展位"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_event_booth
+msgid "Online Event Booths"
+msgstr "線上活動展位"
+
 #. module: website_event_booth
 #: model_terms:ir.ui.view,arch_db:website_event_booth.event_booth_registration
 msgid "<i class=\"oi me-1\" data-icon=\"map\"/>\"View Plan"

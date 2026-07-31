@@ -26,6 +26,33 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_skills
+#, fuzzy
+msgid ""
+"\n"
+"Skills and Resume for HR\n"
+"========================\n"
+"\n"
+"This module introduces skills and resume management for employees.\n"
+msgstr ""
+"HR uchun ko‘nikmalar va rezyume\n"
+"========================\n"
+"\n"
+"Ushbu modul xodimlar uchun ko‘nikmalar va rezyume boshqarishni taqdim etadi."
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_skills
+#, fuzzy
+msgid "Manage skills, knowledge and resume of your employees"
+msgstr "Xodimlarning ko‘nikmalari, bilimlari va rezumesini boshqarish"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_skills
+#, fuzzy
+msgid "Skills Management"
+msgstr "Ko‘nikmalarni boshqarish"
+
 #. module: hr_skills
 #. odoo-python
 #: code:addons/hr_skills/models/hr_skill_type.py:0

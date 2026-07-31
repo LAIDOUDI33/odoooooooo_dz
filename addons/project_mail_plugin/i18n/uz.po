@@ -26,6 +26,28 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_project_mail_plugin
+#, fuzzy
+msgid "Integrate your inbox with projects"
+msgstr "Kiruvchi xabarlaringizni loyihalar bilan birlashtiring"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_mail_plugin
+#, fuzzy
+msgid "Project Mail Plugin"
+msgstr "Loyiha pochta plagini"
+
+#. module: base
+#: model:ir.module.module,description:base.module_project_mail_plugin
+#, fuzzy
+msgid ""
+"Turn emails received in your mailbox into tasks and log their content as "
+"internal notes."
+msgstr ""
+"Pochta qutingizga kelgan xatlarni vazifalarga aylantiring va ularning "
+"mazmunini ichki qaydlar sifatida saqlang."
+
 #. module: project_mail_plugin
 #. odoo-javascript
 #: code:addons/project_mail_plugin/static/src/to_translate/translations_gmail.xml:0

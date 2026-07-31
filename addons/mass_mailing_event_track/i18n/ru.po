@@ -23,6 +23,28 @@ msgstr ""
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_mass_mailing_event_track
+msgid ""
+"\n"
+"Mass mail event track speakers\n"
+"==============================\n"
+"\n"
+"Bridge module adding UX requirements to ease mass mailing of event track "
+"speakers.\n"
+msgstr ""
+"\n"
+"Массовая рассылка докладчикам треков мероприятий\n"
+"==============================\n"
+"\n"
+"Мостовой модуль, добавляющий требования UX для облегчения массовой рассылки "
+"докладчикам треков мероприятий.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_event_track
+msgid "Mass mailing on track speakers"
+msgstr "Массовая рассылка спикерам треков"
+
 #. module: mass_mailing_event_track
 #: model_terms:ir.ui.view,arch_db:mass_mailing_event_track.event_event_view_form_inherit_mass_mailing_track
 msgid "Contact Speakers"

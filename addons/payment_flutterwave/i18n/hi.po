@@ -19,6 +19,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_payment_flutterwave
+msgid "A Nigerian payment provider covering several African countries."
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_payment_flutterwave
+msgid "Payment Provider: Flutterwave"
+msgstr "पेमेंट प्रोवाइडर: Flutterwave"
+
 #. module: payment_flutterwave
 #: model:payment.method,name:payment_flutterwave.payment_method_amex
 msgid "American Express"

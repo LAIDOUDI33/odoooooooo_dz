@@ -20,6 +20,32 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_account
+msgid ""
+"\n"
+"Allows the computation of some section for the project profitability\n"
+"==================================================================================================\n"
+"This module allows the computation of the 'Vendor Bills', 'Other Costs' and "
+"'Other Revenues' section for the project profitability, in the project "
+"update view.\n"
+msgstr ""
+"\n"
+"프로젝트 수익성과 관련하여 일부 섹션에 계산 허용\n"
+"==================================================================================================\n"
+"이 모듈을 사용하면 프로젝트 업데이트 화면에서 프로젝트 수익성에 대한 "
+"'공급업체 청구서', '기타 비용' 및 '기타 수익' 섹션을 계산할 수 있습니다.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_account
+msgid "Project - Account"
+msgstr "프로젝트 - 계정"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_account
+msgid "project profitability items computation"
+msgstr "프로젝트 수익성 항목 계산"
+
 #. module: project_account
 #: model:ir.embedded.actions,name:project_account.project_embedded_action_analytic_items
 #: model:ir.embedded.actions,name:project_account.project_embedded_action_analytic_items_dashboard

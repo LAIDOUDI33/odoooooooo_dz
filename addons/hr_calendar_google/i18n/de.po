@@ -19,6 +19,11 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_calendar_google
+msgid "HR Calendar with Google Calendar"
+msgstr "Personalwesen: Kalender mit Google Kalender"
+
 #. module: hr_calendar_google
 #. odoo-python
 #: code:addons/hr_calendar_google/models/google_sync.py:0

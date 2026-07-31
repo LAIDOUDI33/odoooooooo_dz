@@ -26,6 +26,37 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_tax_python
+msgid ""
+"\n"
+"A tax defined as python code consists of two snippets of python code which "
+"are executed in a local environment containing data such as the unit price, "
+"product or partner.\n"
+"\n"
+"\"Applicable Code\" defines if the tax is to be applied.\n"
+"\n"
+"\"Python Code\" defines the amount of the tax.\n"
+msgstr ""
+"\n"
+"En skatt som definieras som pythonkod består av två delar pythonkod som "
+"exekveras i en lokal miljö som innehåller data såsom enhetspris, produkt "
+"eller partner.\n"
+"\n"
+"\"Tillämplig kod\" definierar om skatten ska tillämpas.\n"
+"\n"
+"\"Python Code\" definierar skattens storlek.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_tax_python
+msgid "Define Taxes as Python Code"
+msgstr "Ange skatter som Python-kod"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_account_tax_python
+msgid "Use python code to define taxes"
+msgstr "Använd pythonkod för att definiera skatter"
+
 #. module: account_tax_python
 #: model:ir.model.fields,help:account_tax_python.field_account_tax__amount_type
 msgid ""

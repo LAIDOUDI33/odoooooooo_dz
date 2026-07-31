@@ -35,6 +35,30 @@ msgstr ""
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_pos_sale
+msgid ""
+"\n"
+"\n"
+"This module adds a custom Sales Team for the Point of Sale. This enables you "
+"to view and manage your point of sale sales with more ease.\n"
+msgstr ""
+"\n"
+"\n"
+"Ten moduł dodaje niestandardowy zespół sprzedaży dla punktu sprzedaży. "
+"Umożliwia to łatwiejsze przeglądanie i zarządzanie sprzedażą w punkcie "
+"sprzedaży.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_sale
+msgid "Link module between Point of Sale and Sales"
+msgstr "Moduł łączący Punkt Sprzedaży i Sprzedaż"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_sale
+msgid "POS - Sales"
+msgstr "POS - Sprzedaż"
+
 #. module: pos_sale
 #. odoo-python
 #: code:addons/pos_sale/models/sale_order.py:0

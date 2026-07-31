@@ -32,6 +32,35 @@ msgstr ""
 "n%100==4 ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_timesheet
+msgid ""
+"\n"
+"Allows to sell timesheets in your sales order\n"
+"=============================================\n"
+"\n"
+"This module set the right product on all timesheet lines\n"
+"according to the order/contract you work on. This allows to\n"
+"have real delivered quantities in sales orders.\n"
+msgstr ""
+"\n"
+"Omogoča prodajo časovnic v naročilu\n"
+"===================================\n"
+"\n"
+"Ta modul nastavi pravi izdelek na vse knjižbe časovnic\n"
+"glede na naročilo/pogodbo na kateri delaš.\n"
+"To omogoča, da so v naročilih realne dostavljene količine.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_timesheet
+msgid "Sales Timesheet"
+msgstr "Prodajne časovnice"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_timesheet
+msgid "Sell based on timesheets"
+msgstr "Prodaja po časovnicah"
+
 #. module: sale_timesheet
 #. odoo-python
 #: code:addons/sale_timesheet/models/sale_order.py:0

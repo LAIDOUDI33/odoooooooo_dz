@@ -19,6 +19,16 @@ msgstr ""
 "n % 10 == 0) ? 2 : 3));\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_self_order_event
+msgid "Link module between PoS Self Order and PoS Event"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_self_order_event
+msgid "POS Self Order - Event"
+msgstr ""
+
 #. module: pos_self_order_event
 #. odoo-javascript
 #: code:addons/pos_self_order_event/static/src/app/pages/event_page/event_page.js:0

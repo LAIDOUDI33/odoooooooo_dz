@@ -19,6 +19,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_crm_sale_project
+msgid "CRM - Project"
+msgstr "CRM - Proyectos"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_crm_sale_project
+msgid "Project Generation from Opportunities"
+msgstr "Generación de proyecto desde las oportunidades"
+
 #. module: crm_sale_project
 #: model_terms:ir.ui.view,arch_db:crm_sale_project.crm_lead_view_form
 msgid "<span class=\"o_stat_text\"> Projects</span>"

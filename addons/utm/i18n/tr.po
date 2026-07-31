@@ -36,6 +36,20 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_utm
+msgid ""
+"\n"
+"Enable management of UTM trackers: campaign, medium, source.\n"
+msgstr ""
+"\n"
+"UTM izleyicilerinin yönetimini etkinleştirin: kampanya, araç, kaynak.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_utm
+msgid "UTM Trackers"
+msgstr "UTM İzleyici"
+
 #. module: utm
 #. odoo-python
 #: code:addons/utm/models/utm_source.py:0

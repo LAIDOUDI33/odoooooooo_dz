@@ -26,6 +26,63 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_edi_ubl_cii
+#, fuzzy
+msgid ""
+"\n"
+"Electronic invoicing module\n"
+"===========================\n"
+"\n"
+"Allows to export and import formats: E-FFF, UBL Bis 3, EHF3, NLCIUS, Factur-"
+"X (CII), XRechnung (UBL).\n"
+"When generating the PDF on the invoice, the PDF will be embedded inside the "
+"xml for all UBL formats. This allows the\n"
+"receiver to retrieve the PDF with only the xml file. Note that **EHF3 is "
+"fully implemented by UBL Bis 3** (`reference\n"
+"<https://anskaffelser.dev/postaward/g3/spec/current/billing-3.0/norway/"
+"#_implementation>`_).\n"
+"\n"
+"The formats can be chosen from the journal (Journal > Advanced Settings) "
+"linked to the invoice.\n"
+"\n"
+"Note that E-FFF, NLCIUS and XRechnung (UBL) are only available for Belgian, "
+"Dutch and German companies,\n"
+"respectively. UBL Bis 3 is only available for companies which country is "
+"present in the `EAS list\n"
+"<https://docs.peppol.eu/poacc/billing/3.0/codelist/eas/>`_.\n"
+"\n"
+"Note also that in order for Chorus Pro to automatically detect the \"PDF/A-3 "
+"(Factur-X)\" format, you need to activate\n"
+"the \"Factur-X PDF/A-3\" option on the journal. This option will also "
+"validate the xml against the Factur-X and Chorus\n"
+"Pro rules and show the errors.\n"
+msgstr ""
+"Elektron hisob-faktura moduli ============================= \n"
+"\n"
+"E-FFF, UBL Bis 3, EHF3, NLCIUS, Factur-X (CII), XRechnung (UBL) formatlarini "
+"eksport va import qilish imkoniyatini beradi. Hisob-fakturada PDF "
+"yaratilganda, barcha UBL formatlari uchun PDF faylini xml ichiga "
+"joylashtiradi. Bu qabul qiluvchiga faqat xml faylidan PDF ni olish imkonini "
+"beradi. Shuni ta'kidlash kerakki, **EHF3 ni UBL Bis 3 to‘liq amalga "
+"oshiradi** ('havola <https://anskaffelser.dev/postaward/g3/spec/current/"
+"billing-3.0/norway/#_implementation>'_).  Formatlarni hisob-fakturaga "
+"bog‘langan jurnaldan (Jurnal > Kengaytirilgan sozlamalar) tanlash mumkin.  "
+"E'tibor bering, E-FFF, NLCIUS va XRechnung (UBL) faqat mos ravishda Belgiya, "
+"Niderlandiya va Germaniya kompaniyalari uchun mavjud. UBL Bis 3 esa faqat "
+"'EAS ro‘yxati <https://docs.peppol.eu/poacc/billing/3.0/codelist/eas/>'_da "
+"mavjud bo‘lgan davlatlardagi kompaniyalar uchun amal qiladi.  Shuningdek, "
+"Chorus Pro \"PDF/A-3 (Factur-X)\" formatini avtomatik aniqlashi uchun "
+"jurnalda \"Factur-X PDF/A-3\" opsiyasini faollashtirish lozim. Bu opsiya, "
+"shuningdek, xml ni Factur-X va Chorus Pro qoidalariga muvofiq tekshiradi "
+"hamda xatolarni ko‘rsatadi."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_edi_ubl_cii
+#, fuzzy
+msgid "Import/Export electronic invoices with UBL/CII"
+msgstr "UBL/CII yordamida elektron hisob-fakturalarni import/eksport qilish"
+
 #. module: account_edi_ubl_cii
 #. odoo-python
 #: code:addons/account_edi_ubl_cii/models/account_edi_ubl.py:0

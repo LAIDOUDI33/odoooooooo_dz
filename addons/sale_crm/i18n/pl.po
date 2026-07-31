@@ -36,6 +36,42 @@ msgstr ""
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_crm
+msgid ""
+"\n"
+"This module adds a shortcut on one or several opportunity cases in the CRM.\n"
+"===========================================================================\n"
+"\n"
+"This shortcut allows you to generate a sales order based on the selected "
+"case.\n"
+"If different cases are open (a list), it generates one sales order by case.\n"
+"The case is then closed and linked to the generated sales order.\n"
+"\n"
+"We suggest you to install this module, if you installed both the sale and "
+"the crm\n"
+"modules.\n"
+msgstr ""
+"\n"
+"Ten moduł dodaje skrót do jednejo lub więcej okazji sprzedaży w CRM.\n"
+"===========================================================================\n"
+"\n"
+"Ten skrót umożliwia utworzenie zamówienia sprzedaży na podstawie wybranego "
+"przypadku.\n"
+"Jeśli różne przypadki są otwarte (lista), dla każdego z nich tworzone jest "
+"jedno zamówienie sprzedaży.\n"
+"Przypadek zostaje następnie zamknięty i powiązany z utworzonym zamówieniem "
+"sprzedaży.\n"
+"\n"
+"Zalecamy zainstalowanie tego modułu, jeśli zainstalowałeś zarówno moduł "
+"sprzedaży,\n"
+"jak i CRM.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_crm
+msgid "Opportunity to Quotation"
+msgstr "Szansa do oferty"
+
 #. module: sale_crm
 #: model_terms:ir.ui.view,arch_db:sale_crm.crm_case_form_view_oppor
 msgid "<span class=\"o_stat_text\"> Orders</span>"

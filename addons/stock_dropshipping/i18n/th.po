@@ -22,6 +22,40 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_stock_dropshipping
+msgid ""
+"\n"
+"Manage drop shipping orders\n"
+"===========================\n"
+"\n"
+"This module adds a pre-configured Drop Shipping operation type\n"
+"as well as a procurement route that allow configuring Drop\n"
+"Shipping products and orders.\n"
+"\n"
+"When drop shipping is used the goods are directly transferred\n"
+"from vendors to customers (direct delivery) without\n"
+"going through the retailer's warehouse. In this case no\n"
+"internal transfer document is needed.\n"
+"\n"
+msgstr ""
+"\n"
+"จัดการคำสั่งซื้อดรอปชิปโดยตรง\n"
+"\n"
+"โมดูลนี้เพิ่มประเภทการดำเนินการดรอปชิปที่กำหนดค่าไว้ล่วงหน้า\n"
+"รวมถึงเส้นทางการจัดซื้อที่อนุญาตให้กำหนดค่าสินค้าและคำสั่งซื้อดรอปชิป\n"
+"\n"
+"เมื่อใช้การส่งสินค้าโดยตรง สินค้าจะถูกโอนโดยตรง\n"
+"จากผู้ขายไปยังลูกค้า (การส่งสินค้าโดยตรง) โดยไม่ผ่าน\n"
+"คลังสินค้าของผู้ค้าปลีก ในกรณีนี้ไม่จำเป็นต้องมีเอกสารการโอนภายใน\n"
+"\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_stock_dropshipping
+#: model:ir.module.module,summary:base.module_stock_dropshipping
+msgid "Drop Shipping"
+msgstr "ดรอปชิป"
+
 #. module: stock_dropshipping
 #: model:ir.model,name:stock_dropshipping.model_res_company
 msgid "Company"

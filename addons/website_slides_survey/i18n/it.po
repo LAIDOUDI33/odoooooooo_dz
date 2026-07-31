@@ -26,6 +26,25 @@ msgstr ""
 "0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_website_slides_survey
+msgid "Add certification capabilities to your courses"
+msgstr "Aggiungere le funzionalità di certificazione ai tuoi corsi"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_slides_survey
+msgid "Course Certifications"
+msgstr "Certificazioni corsi"
+
+#. module: base
+#: model:ir.module.module,description:base.module_website_slides_survey
+msgid ""
+"This module lets you use the full power of certifications within your "
+"courses."
+msgstr ""
+"Questo modulo ti permette di usare tutta la potenza delle certificazioni nei "
+"tuoi corsi."
+
 #. module: website_slides_survey
 #: model:ir.model.fields,field_description:website_slides_survey.field_slide_channel__members_certified_count
 msgid "# Certified Attendees"

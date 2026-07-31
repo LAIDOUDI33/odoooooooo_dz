@@ -26,6 +26,20 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_loyalty
+#, fuzzy
+msgid "Point of Sale - Coupons & Loyalty"
+msgstr "Savdo nuqtasi - Kuponlar va sodiqlik dasturi"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_loyalty
+#, fuzzy
+msgid "Use Coupons, Gift Cards and Loyalty programs in Point of Sale"
+msgstr ""
+"Sotuv nuqtasida kuponlar, sovg‘a kartalari va sodiqlik dasturlaridan "
+"foydalaning"
+
 #. module: pos_loyalty
 #: model:ir.model.fields,help:pos_loyalty.field_pos_order_line__reward_identifier_code
 #, fuzzy

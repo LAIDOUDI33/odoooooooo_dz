@@ -21,6 +21,20 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_event_crm_sale
+msgid ""
+"Add information of sale order linked to the registration for the creation of "
+"the lead."
+msgstr ""
+"Lägg till information om orders som är kopplad till registreringen för att "
+"skapa lead."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_event_crm_sale
+msgid "Event CRM Sale"
+msgstr "Event CRM försäljning"
+
 #. module: event_crm_sale
 #: model:ir.model.fields,field_description:event_crm_sale.field_event_registration__display_name
 msgid "Display Name"

@@ -26,6 +26,29 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_crm_sms
+#, fuzzy
+msgid ""
+"Allows to send sms to website visitor if the visitor is linked to a lead."
+msgstr ""
+"Agar tashrif buyuruvchi potensial mijozga bog‘langan bo‘lsa, unga SMS "
+"yuborish imkonini beradi"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_crm_sms
+#, fuzzy
+msgid "Allows to send sms to website visitor that have lead"
+msgstr ""
+"Potensial mijozga ega bo‘lgan veb-sayt tashrif buyuruvchisiga SMS yuborish "
+"imkonini beradi"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_crm_sms
+#, fuzzy
+msgid "Send SMS to Visitor with leads"
+msgstr "Potensial mijozlarga SMS yuborish"
+
 #. module: website_crm_sms
 #: model:ir.model.fields,field_description:website_crm_sms.field_website_visitor__display_name
 #, fuzzy

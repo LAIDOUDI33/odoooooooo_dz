@@ -19,6 +19,17 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_spreadsheet_dashboard_website_sale_slides
+#: model:ir.module.module,summary:base.module_spreadsheet_dashboard_website_sale_slides
+msgid "Spreadsheet"
+msgstr "Hoja de cálculo"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_dashboard_website_sale_slides
+msgid "Spreadsheet dashboard for eLearning"
+msgstr "Tablero de hojas de cálculo para eLearning"
+
 #. module: spreadsheet_dashboard_website_sale_slides
 #. odoo-javascript
 #: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_dashboard.json:0

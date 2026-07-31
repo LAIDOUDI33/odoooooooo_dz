@@ -24,6 +24,31 @@ msgstr ""
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_skills_survey
+msgid ""
+"\n"
+"Certification and Skills for HR\n"
+"===============================\n"
+"\n"
+"This module adds certification to resume for employees.\n"
+msgstr ""
+"\n"
+"Certificações e Habilidades para RH\n"
+"===============================\n"
+"\n"
+"Este módulo acrescenta certificação ao currículo dos funcionários.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_skills_survey
+msgid "Add certification to resume of your employees"
+msgstr "Adicione certificação ao currículo de seus funcionários"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_skills_survey
+msgid "Skills Certification"
+msgstr "Certificação de habilidades"
+
 #. module: hr_skills_survey
 #. odoo-python
 #: code:addons/hr_skills_survey/models/hr_resume_line.py:0

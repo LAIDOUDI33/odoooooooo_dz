@@ -20,6 +20,29 @@ msgstr ""
 "n%100==4 ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_stock_delivery
+msgid ""
+"\n"
+"Allows you to add delivery methods in pickings.\n"
+"===============================================\n"
+"\n"
+"When creating invoices from picking, the system is able to add and compute "
+"the shipping line.\n"
+msgstr ""
+"\n"
+"Pri ustvarjanju računov iz komisioniranja lahko sistem doda in izračuna "
+"odpremno postavko.\n"
+"===============================================\n"
+"\n"
+"Pri ustvarjanju računov iz komisioniranja lahko sistem doda in izračuna "
+"odpremno postavko.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_stock_delivery
+msgid "Delivery - Stock"
+msgstr "Dostava - Zaloga"
+
 #. module: stock_delivery
 #. odoo-python
 #: code:addons/stock_delivery/models/sale_order.py:0

@@ -40,6 +40,316 @@ msgstr ""
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_website
+msgid "Enterprise website builder"
+msgstr "Criador de Sites Enterprise"
+
+#. module: base
+#: model:ir.module.module,description:base.module_website
+msgid ""
+"Odoo Website Builder\n"
+"--------------------\n"
+"\n"
+"Get an awesome and <a href=\"https://www.odoo.com/app/website\">free "
+"website</a>,\n"
+"easily customizable with the Odoo <a href=\"https://www.odoo.com/app/"
+"website\">website builder</a>.\n"
+"\n"
+"Create enterprise grade website with our super easy builder. Use finely\n"
+"designed building blocks and edit everything inline.\n"
+"\n"
+"Benefit from out-of-the-box business features; e-Commerce, events, blogs, "
+"jobs\n"
+"announces, customer references, call-to-actions, etc.\n"
+"\n"
+"Edit Anything Inline\n"
+"--------------------\n"
+"\n"
+"Create beautiful websites with no technical knowledge. Odoo's unique *'edit\n"
+"inline'* approach makes website creation surprisingly easy. No more complex\n"
+"backend; just click anywhere to change any content.\n"
+"\n"
+"\"Want to change the price of a product? or put it in bold? Want to change "
+"a\n"
+"blog title?\" Just click and change. What you see is what you get. Really.\n"
+"\n"
+"Awesome. Astonishingly Beautiful.\n"
+"---------------------------------\n"
+"\n"
+"Odoo's building blocks allow to design modern websites that are not "
+"possible\n"
+"with traditional WYSIWYG page editors.\n"
+"\n"
+"Whether it's for products descriptions, blogs or static pages, you don't "
+"need\n"
+"to be a professional designer to create clean contents. Just drag and drop "
+"and\n"
+"customize predefined building blocks.\n"
+"\n"
+"Enterprise-Ready, out-of-the-box\n"
+"--------------------------------\n"
+"\n"
+"Activate ready-to-use enterprise features in just a click; e-commerce,\n"
+"call-to-actions, jobs announces, events, customer references, blogs, etc.\n"
+"\n"
+"Traditional eCommerce and CMS have poorly designed backends as it's not "
+"their\n"
+"core focus. With the Odoo integration, you benefit from the best management\n"
+"software to follow-up on your orders, your jobs applicants, your leads, "
+"etc.\n"
+"\n"
+"A Great Mobile Experience\n"
+"-------------------------\n"
+"\n"
+"Get a mobile friendly website thanks to our responsive design based on\n"
+"bootstrap. All your pages adapt automatically to the screen size. (mobile\n"
+"phones, tablets, desktop) You don't have to worry about mobile contents, it\n"
+"works by default.\n"
+"\n"
+"SEO tools at your finger tips\n"
+"-----------------------------\n"
+"\n"
+"The *Promote* tool suggests keywords according to Google most searched "
+"terms.\n"
+"Search Engine Optimization tools are ready to use, with no configuration\n"
+"required.\n"
+"\n"
+"Google Analytics tracks your shopping cart events by default. Sitemap and\n"
+"structured content are created automatically for Google indexation.\n"
+"\n"
+"Multi-Languages Made Easy\n"
+"-------------------------\n"
+"\n"
+"Get your website translated in multiple languages with no effort. Odoo "
+"proposes\n"
+"and propagates translations automatically across pages, following what you "
+"edit\n"
+"on the master page.\n"
+"\n"
+"Designer-Friendly Templates\n"
+"---------------------------\n"
+"\n"
+"Templates are awesome and easy to design. You don't need to develop to "
+"create\n"
+"new pages, themes or building blocks. We use a clean HTML structure, a\n"
+"[bootstrap](http://getbootstrap.com/) CSS.\n"
+"\n"
+"Customize every page on the fly with the integrated template editor. "
+"Distribute\n"
+"your work easily as an Odoo module.\n"
+"\n"
+"Fluid Grid Layouting\n"
+"--------------------\n"
+"\n"
+"Design perfect pages by drag and dropping building blocks. Move and scale "
+"them\n"
+"to fit the layout you are looking for.\n"
+"\n"
+"Building blocks are based on a responsive, mobile friendly fluid grid "
+"system\n"
+"that appropriately scales up to 12 columns as the device or viewport size\n"
+"increases.\n"
+"\n"
+"Professional Themes\n"
+"-------------------\n"
+"\n"
+"Design a custom theme or reuse pre-defined themes to customize the look and\n"
+"feel of your website.\n"
+"\n"
+"Test new color scheme easily; you can change your theme at any time in just "
+"a\n"
+"click.\n"
+"\n"
+"Integrated With Odoo Apps\n"
+"-------------------------\n"
+"\n"
+"### e-Commerce\n"
+"\n"
+"Promote products, sell online, optimize visitors' shopping experience.\n"
+"\n"
+"\n"
+"### Blog\n"
+"\n"
+"Write news, attract new visitors, build customer loyalty.\n"
+"\n"
+"\n"
+"### Online Events\n"
+"\n"
+"Schedule, organize, promote or sell events online; conferences, trainings, "
+"webinars, etc.\n"
+msgstr ""
+"Odoo Criador de Sites\n"
+"--------------------\n"
+"\n"
+"Tenha um site incrível e <a href=\"https://www.odoo.com/app/website\">"
+"gratuito</a>,\n"
+"facilmente personalizável com o Odoo <a href=\"https://www.odoo.com/app/"
+"website\">Criador de Sites</a>.\n"
+"\n"
+"Crie sites de nível empresarial com nosso construtor super fácil. Use blocos "
+"de construção finamente\n"
+"projetados e edite tudo em linha.\n"
+"\n"
+"Beneficie-se dos recursos de negócios prontos para uso; e-commerce, eventos, "
+"blog, empregos, anúncios, indicações de clientes, chamadas para ação etc.\n"
+"\n"
+"Edite tudo em linha\n"
+"--------------------\n"
+"\n"
+"Crie belos sites sem nenhum conhecimento técnico. A abordagem exclusiva de "
+"*'editar\n"
+"em linha'* do Odoo torna a criação de sites surpreendentemente fácil. Não há "
+"mais backend complexo; basta clicar em qualquer lugar para alterar qualquer "
+"conteúdo.\n"
+"\n"
+"Deseja alterar o preço de um produto ou colocá-lo em negrito? Deseja alterar "
+"o título de um blog? Basta clicar e alterar. O que você vê é o que você "
+"obtém. Literalmente.\n"
+"\n"
+"Incrível. Surpreendentemente bonito.\n"
+"---------------------------------\n"
+"\n"
+"Os blocos de construção do Odoo permitem criar sites modernos que não são "
+"possíveis\n"
+"com os editores de páginas WYSIWYG tradicionais.\n"
+"\n"
+"Seja para descrições de produtos, blogs ou páginas estáticas, você não "
+"precisa\n"
+"ser um designer profissional para criar conteúdos polidos. Basta arrastar e "
+"soltar e personalizar blocos de construção predefinidos.\n"
+"\n"
+"Pronto para a empresa, pronto para uso\n"
+"--------------------------------\n"
+"\n"
+"Ative os recursos empresariais prontos para uso com apenas um clique: e-"
+"commerce, chamadas para ação, anúncios de vagas de emprego, eventos, "
+"indicações de clientes, blog etc.\n"
+"\n"
+"O e-Commerce e o CMS tradicionais têm backends mal projetados, pois não é o "
+"seu foco principal. Com a integração do Odoo, você se beneficia do melhor "
+"software de gerenciamento para acompanhar seus pedidos, seus candidatos a "
+"vagas de emprego, seus leads etc.\n"
+"\n"
+"Uma ótima experiência móvel\n"
+"-------------------------\n"
+"\n"
+"Obtenha um site fácil de usar para dispositivos móveis graças ao nosso "
+"design responsivo baseado em\n"
+"bootstrap. Todas as suas páginas se adaptam automaticamente ao tamanho da "
+"tela (celulares, tablets, desktops). Você não precisa se preocupar com o "
+"conteúdo móvel, pois ele\n"
+"funciona por padrão.\n"
+"\n"
+"Ferramentas de SEO na ponta dos dedos\n"
+"-----------------------------\n"
+"\n"
+"A ferramenta *Promover* sugere palavras-chave de acordo com os termos mais "
+"pesquisados no Google.\n"
+"As ferramentas de otimização de mecanismos de pesquisa estão prontas para "
+"uso, sem necessidade de configuração.\n"
+"\n"
+"O Google Analytics rastreia os eventos do carrinho de compras por padrão. O "
+"Sitemap e o\n"
+"conteúdo estruturado são criados automaticamente para indexação pelo "
+"Google.\n"
+"\n"
+"Multi-idiomas sem esforço\n"
+"-------------------------\n"
+"\n"
+"Transforme seu site em vários idiomas facilmente. O Odoo propõe e propaga "
+"traduções automaticamente entre as páginas, seguindo o que você edita na "
+"página principal.\n"
+"\n"
+"Modelos fáceis para o designer\n"
+"---------------------------\n"
+"\n"
+"Os modelos são incríveis e fáceis de projetar. Você não precisa desenvolver "
+"para criar\n"
+"novas páginas, temas ou blocos de construção. Usamos uma estrutura HTML "
+"limpa, com\n"
+"[bootstrap](http://getbootstrap.com/) CSS.\n"
+"\n"
+"Personalize cada página rapidamente com o editor de modelos integrado. "
+"Distribua seu trabalho facilmente como um módulo do Odoo.\n"
+"\n"
+"Layout de grade fluido\n"
+"--------------------\n"
+"\n"
+"Desenhe páginas perfeitas arrastando e soltando blocos de construção. Mova-"
+"os e dimensione-os para que se ajustem ao layout que você deseja.\n"
+"\n"
+"Os blocos de construção são baseados em um sistema de grade fluida "
+"responsivo e compatível com dispositivos móveis\n"
+"que dimensiona adequadamente até 12 colunas à medida que o tamanho do "
+"dispositivo ou da janela de visualização\n"
+"aumenta.\n"
+"\n"
+"Temas profissionais\n"
+"-------------------\n"
+"\n"
+"Crie um tema personalizado ou reutilize temas predefinidos para personalizar "
+"a aparência e a\n"
+"experiência do seu site.\n"
+"\n"
+"Teste facilmente um novo esquema de cores; você pode alterar seu tema a "
+"qualquer momento com apenas um\n"
+"clique.\n"
+"\n"
+"Integrado aos aplicativos Odoo\n"
+"-------------------------\n"
+"\n"
+"### e-Commerce\n"
+"\n"
+"Promova produtos, venda online, otimize a experiência de compra dos "
+"visitantes.\n"
+"\n"
+"\n"
+"### Blog\n"
+"\n"
+"Escreva notícias, atraia novos visitantes, fidelize clientes.\n"
+"\n"
+"\n"
+"### Eventos online\n"
+"\n"
+"Programe, organize, promova ou venda eventos online; conferências, "
+"treinamentos, webinars etc.\n"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/builder/plugins/snippets_powerbox_plugin.js:0
+#: code:addons/website/static/src/components/fields/redirect_field.xml:0
+#: model:ir.actions.act_url,name:website.action_website
+#: model:ir.model,name:website.model_website
+#: model:ir.model.fields,field_description:website.field_ir_asset__website_id
+#: model:ir.model.fields,field_description:website.field_ir_attachment__website_id
+#: model:ir.model.fields,field_description:website.field_ir_ui_view__website_id
+#: model:ir.model.fields,field_description:website.field_product_document__website_id
+#: model:ir.model.fields,field_description:website.field_res_company__website_id
+#: model:ir.model.fields,field_description:website.field_res_partner__website_id
+#: model:ir.model.fields,field_description:website.field_res_users__website_id
+#: model:ir.model.fields,field_description:website.field_website_controller_page__website_id
+#: model:ir.model.fields,field_description:website.field_website_menu__website_id
+#: model:ir.model.fields,field_description:website.field_website_multi_mixin__website_id
+#: model:ir.model.fields,field_description:website.field_website_page__website_id
+#: model:ir.model.fields,field_description:website.field_website_page_properties__website_id
+#: model:ir.model.fields,field_description:website.field_website_page_properties_base__website_id
+#: model:ir.model.fields,field_description:website.field_website_published_multi_mixin__website_id
+#: model:ir.model.fields,field_description:website.field_website_rewrite__website_id
+#: model:ir.model.fields,field_description:website.field_website_snippet_filter__website_id
+#: model:ir.model.fields,field_description:website.field_website_visitor__website_id
+#: model:ir.module.module,shortdesc:base.module_website
+#: model:ir.ui.menu,name:website.menu_website_configuration
+#: model:res.groups.privilege,name:website.res_groups_privilege_website
+#: model_terms:ir.ui.view,arch_db:website.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:website.menu_search
+#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:website.view_server_action_search_website
+#: model_terms:ir.ui.view,arch_db:website.website_controller_pages_search_view
+#: model_terms:ir.ui.view,arch_db:website.website_visitor_view_search
+msgid "Website"
+msgstr "Site"
+
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_compact
 #: model_terms:ir.ui.view,arch_db:website.s_quotes_carousel_minimal
@@ -20361,40 +20671,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:website.s_services_pack
 msgid "Web design"
 msgstr ""
-
-#. module: website
-#. odoo-javascript
-#: code:addons/website/static/src/builder/plugins/snippets_powerbox_plugin.js:0
-#: code:addons/website/static/src/components/fields/redirect_field.xml:0
-#: model:ir.actions.act_url,name:website.action_website
-#: model:ir.model,name:website.model_website
-#: model:ir.model.fields,field_description:website.field_ir_asset__website_id
-#: model:ir.model.fields,field_description:website.field_ir_attachment__website_id
-#: model:ir.model.fields,field_description:website.field_ir_ui_view__website_id
-#: model:ir.model.fields,field_description:website.field_product_document__website_id
-#: model:ir.model.fields,field_description:website.field_res_company__website_id
-#: model:ir.model.fields,field_description:website.field_res_partner__website_id
-#: model:ir.model.fields,field_description:website.field_res_users__website_id
-#: model:ir.model.fields,field_description:website.field_website_controller_page__website_id
-#: model:ir.model.fields,field_description:website.field_website_menu__website_id
-#: model:ir.model.fields,field_description:website.field_website_multi_mixin__website_id
-#: model:ir.model.fields,field_description:website.field_website_page__website_id
-#: model:ir.model.fields,field_description:website.field_website_page_properties__website_id
-#: model:ir.model.fields,field_description:website.field_website_page_properties_base__website_id
-#: model:ir.model.fields,field_description:website.field_website_published_multi_mixin__website_id
-#: model:ir.model.fields,field_description:website.field_website_rewrite__website_id
-#: model:ir.model.fields,field_description:website.field_website_snippet_filter__website_id
-#: model:ir.model.fields,field_description:website.field_website_visitor__website_id
-#: model:ir.ui.menu,name:website.menu_website_configuration
-#: model:res.groups.privilege,name:website.res_groups_privilege_website
-#: model_terms:ir.ui.view,arch_db:website.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:website.menu_search
-#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:website.view_server_action_search_website
-#: model_terms:ir.ui.view,arch_db:website.website_controller_pages_search_view
-#: model_terms:ir.ui.view,arch_db:website.website_visitor_view_search
-msgid "Website"
-msgstr "Site"
 
 #. module: website
 #: model:ir.model.fields,field_description:website.field_res_partner__website_absolute_url

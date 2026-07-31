@@ -26,6 +26,38 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_presence
+#, fuzzy
+msgid ""
+"\n"
+"Control Employees Presence\n"
+"==========================\n"
+"\n"
+"Based on:\n"
+"    * The IP Address\n"
+"    * The User's Session\n"
+"    * The Sent Emails\n"
+"\n"
+"Allows to contact directly the employee in case of unjustified absence.\n"
+msgstr ""
+"Xodimlarning ishda bo‘lishini nazorat qilish\n"
+"============================\n"
+"\n"
+"Quyidagilar asosida:\n"
+"    * IP manzil\n"
+"    * Foydalanuvchi sessiyasi\n"
+"    * Yuborilgan elektron xatlar\n"
+"\n"
+"Asossiz ishga kelmaganda xodim bilan to‘g‘ridan-to‘g‘ri bog‘lanish imkonini "
+"beradi."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_presence
+#, fuzzy
+msgid "Employee Presence Control"
+msgstr "Xodimlar ishtirokini nazorat qilish"
+
 #. module: hr_presence
 #: model:mail.template,body_html:hr_presence.mail_template_presence
 #, fuzzy

@@ -18,6 +18,27 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_mrp_subcontracting_landed_costs
+msgid ""
+"\n"
+"This module allows users to more easily identify subcontracting orders when "
+"applying landed costs,\n"
+"by also displaying the associated picking reference in the search view.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_mrp_subcontracting_landed_costs
+msgid "Advanced views to manage landed cost for subcontracting orders"
+msgstr ""
+"Vistes avançades per gestionar el cost aterrat per a comandes de "
+"subcontractació"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mrp_subcontracting_landed_costs
+msgid "Landed Costs With Subcontracting order"
+msgstr "Costos aterrats amb ordre de subcontractació"
+
 #. module: mrp_subcontracting_landed_costs
 #: model:ir.model.fields,field_description:mrp_subcontracting_landed_costs.field_stock_landed_cost__display_name
 msgid "Display Name"

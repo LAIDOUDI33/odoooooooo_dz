@@ -20,6 +20,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_hr_expense
+msgid ""
+"Bridge created to add the number of expenses linked to an AA to a project "
+"form"
+msgstr ""
+"Conexão criada para adicionar o número de despesas vinculadas a uma "
+"contabilidade analítica a um formulário de projeto"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_hr_expense
+msgid "Project Expenses"
+msgstr "Projeto - Despesas"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_hr_expense
+msgid "Project expenses"
+msgstr "Projeto - Despesas"
+
 #. module: project_hr_expense
 #: model:ir.model.fields,field_description:project_hr_expense.field_hr_expense__display_name
 #: model:ir.model.fields,field_description:project_hr_expense.field_project_project__display_name

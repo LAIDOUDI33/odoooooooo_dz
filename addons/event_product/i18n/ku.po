@@ -20,6 +20,11 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_event_product
+msgid "Events Product"
+msgstr ""
+
 #. module: event_product
 #: model:ir.model.fields,help:event_product.field_event_event_ticket__description
 #: model:ir.model.fields,help:event_product.field_event_type_ticket__description

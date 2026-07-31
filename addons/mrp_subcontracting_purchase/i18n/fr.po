@@ -20,6 +20,22 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_mrp_subcontracting_purchase
+msgid ""
+"\n"
+"This bridge module adds some smart buttons between Purchase and "
+"Subcontracting\n"
+msgstr ""
+"\n"
+"Ce module passerelle ajoute des boutons intelligents entre Achats et la Sous-"
+"traitance.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mrp_subcontracting_purchase
+msgid "Purchase and Subcontracting Management"
+msgstr "Gestion des achats et de la sous-traitance"
+
 #. module: mrp_subcontracting_purchase
 #. odoo-python
 #: code:addons/mrp_subcontracting_purchase/models/stock_move.py:0

@@ -27,6 +27,43 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_timesheet
+msgid ""
+"\n"
+"This module implements a timesheet system.\n"
+"==========================================\n"
+"\n"
+"Each employee can encode and track their time spent on the different "
+"projects.\n"
+"\n"
+"Lots of reporting on time and employee tracking are provided.\n"
+"\n"
+"It is completely integrated with the cost accounting module. It allows you "
+"to set\n"
+"up a management by affair.\n"
+msgstr ""
+"\n"
+"โมดูลนี้ใช้ในการดำเนินการระบบที่บันทึกเวลาการทำงาน\n"
+"==========================================\n"
+"\n"
+"พนักงานแต่ละคนสามารถเข้ารหัสและติดตามเวลาที่ใช้ในโปรเจ็กต์ต่างๆได้\n"
+"\n"
+"มีการรายงานมากมายเกี่ยวกับเวลาและการติดตามพนักงาน\n"
+"\n"
+"มีการผสานการใช้งานเข้ากับโมดูลระบบบัญชีของต้นทุนโดยสมบูรณ์ ช่วยให้คุณสามารถตั้งค่าการจัดการตามเ"
+"รื่องได้\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_timesheet
+msgid "Task Logs"
+msgstr "บันทึกงาน"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_timesheet
+msgid "Track employee time on tasks"
+msgstr "ติดตามเวลาของพนักงานในการทำงาน"
+
 #. module: hr_timesheet
 #. odoo-python
 #: code:addons/hr_timesheet/models/project_project.py:0

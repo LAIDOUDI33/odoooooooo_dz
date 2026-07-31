@@ -23,6 +23,17 @@ msgstr ""
 "<= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_calendar_sms
+msgid "Calendar - SMS"
+msgstr "Kalendář - SMS"
+
+#. module: base
+#: model:ir.module.module,description:base.module_calendar_sms
+#: model:ir.module.module,summary:base.module_calendar_sms
+msgid "Send text messages as event reminders"
+msgstr "Odeslat textové zprávy jako připomenutí událostí"
+
 #. module: calendar_sms
 #: model:ir.model,name:calendar_sms.model_calendar_event
 msgid "Calendar Event"

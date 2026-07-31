@@ -20,6 +20,22 @@ msgstr ""
 "n % 10 == 0) ? 2 : 3));\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_web_hierarchy
+msgid ""
+"\n"
+"Odoo Web Hierarchy view\n"
+"=======================\n"
+"\n"
+"This module adds a new view called to be able to define a view to display\n"
+"an organization such as an Organization Chart for employees for instance.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_web_hierarchy
+msgid "Web Hierarchy"
+msgstr "היררכית אתר"
+
 #. module: web_hierarchy
 #: model:ir.model,name:web_hierarchy.model_ir_actions_act_window_view
 msgid "Action Window View"

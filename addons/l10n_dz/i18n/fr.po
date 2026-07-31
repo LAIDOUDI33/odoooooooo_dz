@@ -19,6 +19,24 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_dz
+msgid ""
+"\n"
+"This is the module to manage the accounting chart for Algeria in Odoo.\n"
+"======================================================================\n"
+"This module applies to companies based in Algeria.\n"
+msgstr ""
+"\n"
+"Il s'agit du module pour gérer le plan comptable de l'Algérie dans Odoo.\n"
+"======================================================================\n"
+"Ce module s'applique aux entreprises basées en Algérie.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_dz
+msgid "Algeria - Accounting"
+msgstr "Algérie - Comptabilité"
+
 #. module: l10n_dz
 #: model:ir.model,name:l10n_dz.model_account_chart_template
 msgid "Account Chart Template"

@@ -24,6 +24,26 @@ msgstr ""
 "n % 10 == 0) ? 2 : 3));\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_web_unsplash
+msgid ""
+"Explore the free high-resolution image library of Unsplash.com and find "
+"images to use in Odoo. An Unsplash search bar is added to the image library "
+"modal."
+msgstr ""
+"חקור את הספרייה החינמית של תמונות ברזולוציה גבוהה של Unsplash.com ומצא "
+"תמונות לשימוש ב- Odoo. סרגל חיפוש של Unsplash מתווסף לספריית מודול התמונות."
+
+#. module: base
+#: model:ir.module.module,summary:base.module_web_unsplash
+msgid "Find free high-resolution images from Unsplash"
+msgstr "מצא תמונות ברזולוציה גבוהה בחינם מ- Unsplash"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_web_unsplash
+msgid "Unsplash Image Library"
+msgstr "ספריית תמונות Unplash"
+
 #. module: web_unsplash
 #: model:ir.model.fields,field_description:web_unsplash.field_res_config_settings__unsplash_access_key
 msgid "Access Key"

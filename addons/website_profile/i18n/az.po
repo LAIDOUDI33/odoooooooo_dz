@@ -18,6 +18,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_website_profile
+msgid "Access the website profile of the users"
+msgstr "İstifadəçilərin veb-sayt profillərinə giriş"
+
+#. module: base
+#: model:ir.module.module,description:base.module_website_profile
+msgid ""
+"Allows to access the website profile of the users and see their statistics "
+"(karma, badges, etc..)"
+msgstr ""
+"İstifadəçi saytının profilinə daxil olmaq və onların statistikalarını "
+"(Karma, bəcik nişanı və s...) görmək imkanı verir"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_profile
+msgid "Website profile"
+msgstr "Veb sayt profili"
+
 #. module: website_profile
 #: model_terms:ir.ui.view,arch_db:website_profile.email_validation_banner
 msgid ""

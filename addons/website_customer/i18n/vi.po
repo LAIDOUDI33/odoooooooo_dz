@@ -24,6 +24,27 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_customer
+msgid ""
+"\n"
+"Publish your customers as business references on your website to attract new "
+"potential prospects.\n"
+msgstr ""
+"\n"
+"Đăng khách hàng lên trang web làm thông tin tham khảo về các dự án kinh "
+"doanh của bạn để thu hút khách hàng tiềm năng mới.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_customer
+msgid "Customer References"
+msgstr "Mã khách hàng"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_customer
+msgid "Publish your customer references"
+msgstr "Công khai thông tin giới thiệu khách hàng"
+
 #. module: website_customer
 #: model_terms:ir.ui.view,arch_db:website_customer.details
 msgid "<i class=\"oi me-2\" data-icon=\"chevron_backward\"/>Back to references"

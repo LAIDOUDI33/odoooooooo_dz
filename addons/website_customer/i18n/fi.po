@@ -32,6 +32,27 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_customer
+msgid ""
+"\n"
+"Publish your customers as business references on your website to attract new "
+"potential prospects.\n"
+msgstr ""
+"\n"
+"Julkaise asiakkaasi yritysreferensseinä verkkosivullasi houkutellaksesi "
+"uusia potentiaalisia asiakkaita.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_customer
+msgid "Customer References"
+msgstr "Asiakasviitteet"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_customer
+msgid "Publish your customer references"
+msgstr "Julkaise asiakasreferenssit"
+
 #. module: website_customer
 #: model_terms:ir.ui.view,arch_db:website_customer.details
 msgid "<i class=\"oi me-2\" data-icon=\"chevron_backward\"/>Back to references"

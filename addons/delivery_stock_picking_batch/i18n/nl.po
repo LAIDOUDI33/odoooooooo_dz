@@ -20,6 +20,30 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_delivery_stock_picking_batch
+msgid ""
+"\n"
+"This module makes the link between the batch pickings and carrier "
+"applications.\n"
+"\n"
+"Allows to prepare batches depending on their carrier\n"
+msgstr ""
+"\n"
+"Deze module maakt de koppeling tussen de batch en  vervoerderapplicaties.\n"
+"\n"
+"Maakt het mogelijk om batches te bereiden, afhankelijk van hun vervoerder\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_delivery_stock_picking_batch
+msgid "Batch Transfer, Carrier"
+msgstr "Batchoverdracht, vervoerder"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_delivery_stock_picking_batch
+msgid "Delivery Stock Picking Batch"
+msgstr "Levering via batch"
+
 #. module: delivery_stock_picking_batch
 #: model:ir.model.fields,help:delivery_stock_picking_batch.field_stock_picking_type__batch_max_weight
 msgid ""

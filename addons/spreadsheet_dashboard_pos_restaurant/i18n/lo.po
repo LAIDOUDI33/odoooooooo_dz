@@ -18,6 +18,17 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_spreadsheet_dashboard_pos_restaurant
+#: model:ir.module.module,summary:base.module_spreadsheet_dashboard_pos_restaurant
+msgid "Spreadsheet"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_spreadsheet_dashboard_pos_restaurant
+msgid "Spreadsheet dashboard for restaurants"
+msgstr ""
+
 #. module: spreadsheet_dashboard_pos_restaurant
 #. odoo-javascript
 #: code:addons/spreadsheet_dashboard_pos_restaurant/data/files/pos_restaurant_dashboard.json:0

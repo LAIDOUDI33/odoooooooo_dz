@@ -23,6 +23,34 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_timesheet_holidays
+msgid ""
+"\n"
+"Bridge module to integrate leaves in timesheet\n"
+"================================================\n"
+"\n"
+"This module allows to automatically log timesheets when employees are\n"
+"on leaves. Project and task can be configured company-wide.\n"
+msgstr ""
+"\n"
+"Bridge module untuk mengintegrasi cuti dalam timesheet\n"
+"================================================\n"
+"\n"
+"Modul ini memungkinkan timesheet untuk di-log secara otomatis saat\n"
+"karyawan sedang cuti. Project dan tugas dapat dikonfigurasi untuk seluruh "
+"perusahaan.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_timesheet_holidays
+msgid "Schedule timesheet when on time off"
+msgstr "Jadwalkan timesheet pada saat cuti"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_timesheet_holidays
+msgid "Timesheet when on Time Off"
+msgstr "Timesheet saat pada Cuti"
+
 #. module: project_timesheet_holidays
 #: model:ir.model,name:project_timesheet_holidays.model_account_analytic_line
 msgid "Analytic Line"

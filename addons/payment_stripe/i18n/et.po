@@ -24,6 +24,17 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_payment_stripe
+msgid "An Irish-American payment provider covering the US and many others."
+msgstr ""
+"Iiri-Ameerika makseteenuse pakkuja, mis katab USAd ja paljusid teisi riike."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_payment_stripe
+msgid "Payment Provider: Stripe"
+msgstr "Makseteenuse pakkuja: Stripe"
+
 #. module: payment_stripe
 #: model:payment.method,name:payment_stripe.payment_method_ach_direct_debit
 msgid "ACH Direct Debit"

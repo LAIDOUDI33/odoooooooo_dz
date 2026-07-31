@@ -20,6 +20,24 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_hr_expense
+msgid ""
+"Bridge created to add the number of expenses linked to an AA to a project "
+"form"
+msgstr ""
+"ตัวเชื่อมต่อที่สร้างขึ้นเพื่อเพิ่มจำนวนค่าใช้จ่ายที่เชื่อมโยงกับ AA ลงในแบบฟอร์มโปรเจ็กต์"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_hr_expense
+msgid "Project Expenses"
+msgstr "รายจ่ายของโปรเจ็กต์"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_hr_expense
+msgid "Project expenses"
+msgstr "ค่าใช้จ่ายของโปรเจ็กต์"
+
 #. module: project_hr_expense
 #: model:ir.model.fields,field_description:project_hr_expense.field_hr_expense__display_name
 #: model:ir.model.fields,field_description:project_hr_expense.field_project_project__display_name

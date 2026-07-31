@@ -26,6 +26,29 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_partner
+#, fuzzy
+msgid ""
+"\n"
+"This is a base module. It holds website-related stuff for Contact model "
+"(res.partner).\n"
+msgstr ""
+"Bu asosiy modul. U Kontakt modeli (res.partner) uchun veb-saytga oid "
+"ma'lumotlarni o‘z ichiga oladi."
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_partner
+#, fuzzy
+msgid "Partner module for website"
+msgstr "Veb-sayt uchun hamkor moduli"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_partner
+#, fuzzy
+msgid "Website Partner"
+msgstr "Veb-sayt hamkori"
+
 #. module: website_partner
 #: model:ir.model,name:website_partner.model_res_partner
 #, fuzzy

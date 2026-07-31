@@ -20,6 +20,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_project_stock
+msgid "Link Stock pickings to Project"
+msgstr "Lien entre les transferts de stock et le projet"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_stock
+msgid "Project Stock"
+msgstr "Stock projet"
+
 #. module: project_stock
 #: model:ir.model.fields,field_description:project_stock.field_project_project__display_name
 #: model:ir.model.fields,field_description:project_stock.field_stock_picking__display_name

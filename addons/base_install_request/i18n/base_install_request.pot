@@ -15,6 +15,19 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_base_install_request
+msgid ""
+"\n"
+"Allow internal users requesting a module installation\n"
+"=====================================================\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_base_install_request
+msgid "Base - Module Install Request"
+msgstr ""
+
 #. module: base_install_request
 #: model_terms:ir.ui.view,arch_db:base_install_request.mail_installation_request_template
 msgid ""

@@ -26,6 +26,18 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_fleet
+#, fuzzy
+msgid "Fleet History"
+msgstr "Flot tarixi"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_fleet
+#, fuzzy
+msgid "Get history of driven cars by employees"
+msgstr "Xodimlar haydagan avtomobillar tarixini olish"
+
 #. module: hr_fleet
 #: model_terms:ir.ui.view,arch_db:hr_fleet.fleet_vehicle_log_contract_view_form_inherit_hr
 #, fuzzy

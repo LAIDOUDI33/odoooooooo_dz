@@ -31,6 +31,20 @@ msgstr ""
 "1 : n % 1 != 0 ? 2: 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_rating
+msgid ""
+"\n"
+"This module allows a customer to give rating.\n"
+msgstr ""
+"\n"
+"Šis modulis leidžia klientui vertinti.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_rating
+msgid "Customer Rating"
+msgstr "Kliento vertinimas"
+
 #. module: rating
 #: model_terms:ir.ui.view,arch_db:rating.rating_external_page_invalid_partner
 msgid "\" or someone from the same company can give it a rating."

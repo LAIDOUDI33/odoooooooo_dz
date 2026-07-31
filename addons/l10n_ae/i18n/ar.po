@@ -20,6 +20,38 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_ae
+msgid ""
+"\n"
+"United Arab Emirates Accounting Module\n"
+"=======================================================\n"
+"United Arab Emirates accounting basic charts and localization.\n"
+"\n"
+"Activates:\n"
+"\n"
+"- Chart of Accounts\n"
+"- Taxes\n"
+"- Tax Report\n"
+"- Fiscal Positions\n"
+msgstr ""
+"\n"
+"تطبيق المحاسبة في الإمارات العربية المتحدة\n"
+"=======================================================\n"
+"شجرة الحسابات الأساسية للمحاسبة في الإمارات العربية المتحدة وتوطينها.\n"
+"\n"
+"يقوم بتفعيل كل من:\n"
+"\n"
+"- شجرة الحسابات\n"
+"- الضرائب\n"
+"- تقرير الضرائب\n"
+"- الأوضاع المالية\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_ae
+msgid "United Arab Emirates - Accounting"
+msgstr "الإمارات العربية المتحدة - المحاسبة"
+
 #. module: l10n_ae
 #: model:account.report.line,name:l10n_ae.tax_report_line_standard_rated_supplies
 msgid "1. Standard rated supplies in:"

@@ -20,6 +20,25 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_hr_skills
+msgid ""
+"\n"
+"Search project tasks according to the assignees' skills\n"
+msgstr ""
+"\n"
+"Caută sarcini de proiect în funcție de competențele persoanelor alocate\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_hr_skills
+msgid "Project - Skills"
+msgstr "Proiect - Competențe"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_hr_skills
+msgid "Project skills"
+msgstr "Competențe proiect"
+
 #. module: project_hr_skills
 #: model:ir.model,website_form_label:project_hr_skills.model_project_task
 msgid "Create a Task"

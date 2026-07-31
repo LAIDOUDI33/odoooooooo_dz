@@ -28,6 +28,26 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_payment
+msgid ""
+"\n"
+"This is a bridge module that adds multi-website support for payment "
+"providers.\n"
+msgstr ""
+"\n"
+"هذا تطبيق وسيط يضيف دعماً متعدد المواقع لمزودي الدفع.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_payment
+msgid "Payment integration with website"
+msgstr "دمج الدفع مع الموقع الإلكتروني"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_payment
+msgid "Website Payment"
+msgstr "الدفع عن طريق الموقع الإلكتروني"
+
 #. module: website_payment
 #: model_terms:ir.ui.view,arch_db:website_payment.res_config_settings_view_form
 msgid ""

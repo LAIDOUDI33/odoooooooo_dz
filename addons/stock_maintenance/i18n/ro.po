@@ -20,6 +20,29 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_stock_maintenance
+msgid ""
+"\n"
+"Stock in Maintenance\n"
+"====================\n"
+"Open the record of the serial number from an equipment form\n"
+msgstr ""
+"\n"
+"Stoc în întreținere\n"
+"====================\n"
+"Deschideți înregistrarea numărului de serie dintr-un formular de echipament\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_stock_maintenance
+msgid "See lots used in maintenance"
+msgstr "Vezi loturile utilizate în întreținere"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_stock_maintenance
+msgid "Stock - Maintenance"
+msgstr "Stoc - Întreținere"
+
 #. module: stock_maintenance
 #: model_terms:ir.ui.view,arch_db:stock_maintenance.stock_location_form_maintenance_equipments
 msgid ""

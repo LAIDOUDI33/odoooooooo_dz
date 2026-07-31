@@ -43,6 +43,36 @@ msgstr ""
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_timesheet
+msgid ""
+"\n"
+"Allows to sell timesheets in your sales order\n"
+"=============================================\n"
+"\n"
+"This module set the right product on all timesheet lines\n"
+"according to the order/contract you work on. This allows to\n"
+"have real delivered quantities in sales orders.\n"
+msgstr ""
+"\n"
+"Pozwala sprzedawać czas pracy w zamówieniu sprzedaży\n"
+"=============================================\n"
+"\n"
+"Ten moduł ustawia odpowiedni produkt we wszystkich pozycjach karty czasu "
+"pracy\n"
+"zgodnie z zamówieniem / kontraktem, nad którym pracujesz. To pozwala na\n"
+"sprzedaż faktycznie dostarczonych godzin pracy w zamówieniach sprzedaży.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_timesheet
+msgid "Sales Timesheet"
+msgstr "Arkusz sprzedaży"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_timesheet
+msgid "Sell based on timesheets"
+msgstr "Sprzedawaj na podstawie kart pracy"
+
 #. module: sale_timesheet
 #. odoo-python
 #: code:addons/sale_timesheet/models/sale_order.py:0

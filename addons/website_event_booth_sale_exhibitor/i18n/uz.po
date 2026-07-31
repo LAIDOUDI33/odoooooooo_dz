@@ -26,6 +26,22 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_event_booth_sale_exhibitor
+#, fuzzy
+msgid "Booths Sale/Exhibitors Bridge"
+msgstr "Do‘konlar savdosi/Ko‘rgazmachilar ko‘prigi"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_event_booth_sale_exhibitor
+#, fuzzy
+msgid ""
+"Bridge module between website_event_booth_exhibitor and "
+"website_event_booth_sale."
+msgstr ""
+"website_event_booth_exhibitor va website_event_booth_sale orasidagi ko‘prik "
+"moduli"
+
 #. module: website_event_booth_sale_exhibitor
 #: model:ir.model.fields,field_description:website_event_booth_sale_exhibitor.field_event_booth_registration__display_name
 #, fuzzy

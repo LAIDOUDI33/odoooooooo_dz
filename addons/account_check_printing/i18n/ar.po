@@ -24,6 +24,33 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_check_printing
+msgid ""
+"\n"
+"This module offers the basic functionalities to make payments by printing "
+"checks.\n"
+"It must be used as a dependency for modules that provide country-specific "
+"check templates.\n"
+"The check settings are located in the accounting journals configuration "
+"page.\n"
+msgstr ""
+"\n"
+"يمنحك هذا التطبيق الوظائف الأساسية للدفع عن طريق طباعة الشيكات.\n"
+"يجب استخدامه كتطبيق معتمد على تطبيق آخر، للتطبيقات التي توفر قوالب شيكات "
+"خاصة بالدولة.\n"
+"إعدادات الشيك موجودة في صفحة تهيئة دفاتر اليومية المحاسبية.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_check_printing
+msgid "Check Printing Base"
+msgstr "أساس طباعة الشيكات"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_account_check_printing
+msgid "Check printing basic features"
+msgstr "الخصائص الأساسية لطباعة الشيكات"
+
 #. module: account_check_printing
 #. odoo-python
 #: code:addons/account_check_printing/models/account_journal.py:0

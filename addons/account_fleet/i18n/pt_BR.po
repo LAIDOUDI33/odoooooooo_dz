@@ -20,6 +20,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_fleet
+msgid "Accounting/Fleet bridge"
+msgstr "Ponte entre Financeiro e Frota"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_account_fleet
+msgid "Manage accounting with fleets"
+msgstr "Gerencie o financeiro com frotas"
+
 #. module: account_fleet
 #: model_terms:ir.ui.view,arch_db:account_fleet.report_invoice_document
 msgid "1-ABC-123"

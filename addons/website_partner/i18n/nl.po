@@ -25,6 +25,27 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_partner
+msgid ""
+"\n"
+"This is a base module. It holds website-related stuff for Contact model "
+"(res.partner).\n"
+msgstr ""
+"\n"
+"Dit is een basismodule. Het bevat website gerelateerde inhoud voor het "
+"partnermodel (res.partner)\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_partner
+msgid "Partner module for website"
+msgstr "Partnermodule voor website"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_partner
+msgid "Website Partner"
+msgstr "Website Partner"
+
 #. module: website_partner
 #: model:ir.model,name:website_partner.model_res_partner
 msgid "Contact"

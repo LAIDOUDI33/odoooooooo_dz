@@ -22,6 +22,36 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_tax_python
+msgid ""
+"\n"
+"A tax defined as python code consists of two snippets of python code which "
+"are executed in a local environment containing data such as the unit price, "
+"product or partner.\n"
+"\n"
+"\"Applicable Code\" defines if the tax is to be applied.\n"
+"\n"
+"\"Python Code\" defines the amount of the tax.\n"
+msgstr ""
+"\n"
+"Pythonコードとして定義された税金は、単価、プロダクト、パートナーなどのデータ"
+"を含むローカル環境で実行されるPythonコードの2つのスニペットで構成されます。\n"
+"\n"
+"\"適用コード”は、税金を適用するかどうかを定義します。\n"
+"\n"
+"\"Pythonコード”は税額を定義します。\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_tax_python
+msgid "Define Taxes as Python Code"
+msgstr "Pythonコードで税金を定義"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_account_tax_python
+msgid "Use python code to define taxes"
+msgstr "Pythonコードを使用して税金を定義する"
+
 #. module: account_tax_python
 #: model:ir.model.fields,help:account_tax_python.field_account_tax__amount_type
 msgid ""

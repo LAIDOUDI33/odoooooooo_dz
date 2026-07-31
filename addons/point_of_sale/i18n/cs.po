@@ -34,6 +34,288 @@ msgstr ""
 "<= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_point_of_sale
+msgid "Handle checkouts and payments for shops and restaurants."
+msgstr "Zajišťujte pokladní služby a platby v obchodech a restauracích."
+
+#. module: base
+#: model:ir.module.module,description:base.module_point_of_sale
+msgid ""
+"Odoo Point of Sale\n"
+"-----------------------------\n"
+"\n"
+"Odoo's <a href=\"https://www.odoo.com/app/point-of-sale-shop\">Point of "
+"Sale</a>\n"
+"introduces a super clean interface with no installation required that runs\n"
+"online and offline on modern hardwares.\n"
+"\n"
+"It's full integration with the company inventory and accounting, gives you "
+"real\n"
+"time statistics and consolidations amongst all shops without the hassle of\n"
+"integrating several applications.\n"
+"\n"
+"Work with the hardware you already have\n"
+"---------------------------------------\n"
+"\n"
+"### In your web browser\n"
+"\n"
+"Odoo's POS is a web application that can run on any device that can display\n"
+"websites with little to no setup required.\n"
+"\n"
+"### Touchscreen or Keyboard?\n"
+"\n"
+"The Point of Sale works perfectly on any kind of touch enabled device, "
+"whether\n"
+"it's multi-touch tablets like an iPad or keyboardless resistive touchscreen\n"
+"terminals.\n"
+"\n"
+"### Scales and Printers\n"
+"\n"
+"Barcode scanners and printers are supported out of the box with no setup\n"
+"required. Scales, cashboxes, and other peripherals can be used with the "
+"proxy\n"
+"API.\n"
+"\n"
+"Online and Offline\n"
+"------------------\n"
+"\n"
+"### Odoo's POS stays reliable even if your connection isn't\n"
+"\n"
+"Deploy new stores with just an internet connection: **no installation, no\n"
+"specific hardware required**. It works with any **iPad, Tablet PC, laptop** "
+"or\n"
+"industrial POS machine.\n"
+"\n"
+"While an internet connection is required to start the Point of Sale, it "
+"will\n"
+"stay operational even after a complete disconnection.\n"
+"\n"
+"\n"
+"A super clean user interface\n"
+"----------------------------\n"
+"\n"
+"### Simple and beautiful\n"
+"\n"
+"Say goodbye to ugly, outdated POS software and enjoy the Odoo web interface\n"
+"designed for modern retailer.\n"
+"\n"
+"### Designed for Productivity\n"
+"\n"
+"Whether it's for a restaurant or a shop, you can activate the multiple "
+"orders\n"
+"in parallel to not make your customers wait.\n"
+"\n"
+"### Blazing fast search\n"
+"\n"
+"Scan products, browse through hierarchical categories, or get quick "
+"information\n"
+"about products with the blasting fast filter across all your products.\n"
+"\n"
+"Integrated Inventory Management\n"
+"-------------------------------\n"
+"\n"
+"Consolidate all your Sales Teams in real time: stores, ecommerce, sales\n"
+"teams. Get real time control of the inventory and accurate forecasts to "
+"manage\n"
+"procurements.\n"
+"\n"
+"A full warehouse management system at your fingertips: get information "
+"about\n"
+"products availabilities, trigger procurement requests, etc.\n"
+"\n"
+"Deliver in-store customer services\n"
+"----------------------------------\n"
+"\n"
+"Give your shopper a strong experience by integrating in-store customer\n"
+"services. Handle reparations, track warantees, follow customer claims, plan\n"
+"delivery orders, etc.\n"
+"\n"
+"Invoicing & Accounting Integration\n"
+"----------------------------------\n"
+"\n"
+"Produce customer invoices in just a few clicks. Control sales and cash in "
+"real\n"
+"time and use Odoo's powerful reporting to make smarter decisions to improve\n"
+"your store's efficiency.\n"
+"\n"
+"No more hassle of having to integrate softwares: get all your sales and\n"
+"inventory operations automatically posted in your G/L.\n"
+"\n"
+"Unified Data Amongst All Shops\n"
+"------------------------------\n"
+"\n"
+"Get new products, pricing strategies and promotions applied automatically "
+"to\n"
+"selected stores. Work on a unified customer base. No complex interface is\n"
+"required to pilot a global strategy amongst all your stores.\n"
+"\n"
+"With Odoo as a backend, you have a system proven to be perfectly suitable "
+"for\n"
+"small stores or large multinationals.\n"
+"\n"
+"Know your customers - in store and out\n"
+"--------------------------------------\n"
+"\n"
+"Successful brands integrates all their customer relationship accross all "
+"their\n"
+"channels to develop accurate customer profile and communicate with shoppers "
+"as\n"
+"they make buying decisions, in store or online.\n"
+"\n"
+"With Odoo, you get a 360° customer view, including cross-channel sales,\n"
+"interaction history, profiles, and more.\n"
+"\n"
+msgstr ""
+"Prodejní místo Odoo\n"
+"-----------------------------\n"
+"\n"
+"<a href=\"https://www.odoo.com/app/point-of-sale-shop\">Prodejní místo</a> "
+"Odoo\n"
+"představuje mimořádně čisté rozhraní bez nutnosti instalace, které běží\n"
+"online i offline na moderních hardwarech.\n"
+"\n"
+"Díky plné integraci s firemními sklady a účetnictvím poskytuje statistiky\n"
+"v reálném čase a konsolidaci mezi všemi prodejnami bez potíží s integrací\n"
+"několika aplikací.\n"
+"\n"
+"Pracujte s hardwarem, který již máte\n"
+"---------------------------------------\n"
+"\n"
+"### Ve vašem webovém prohlížeči\n"
+"\n"
+"Odoo POS je webová aplikace, kterou lze spustit na jakémkoli zařízení, "
+"které\n"
+"umí zobrazit webové stránky, téměř bez nutnosti nastavení.\n"
+"\n"
+"### Dotykový displej nebo klávesnice ?\n"
+"\n"
+"Prodejní místo funguje perfektně na jakémkoli zařízení s dotykovým "
+"ovládáním,\n"
+"ať už jde o vícedotykové tablety, jako je iPad, nebo jiné terminály s "
+"dotykovou\n"
+"obrazovkou bez klávesnice.\n"
+"\n"
+"### Váhy a tiskárny\n"
+"\n"
+"Snímače čárových kódů a tiskárny jsou podporovány hned po vybalení z "
+"krabice\n"
+"bez nutnosti nastavení. Váhy, pokladny a další periferní zařízení lze "
+"používat pomocí\n"
+"rozhraní API.\n"
+"\n"
+"Online a offline\n"
+"------------------\n"
+"\n"
+"### POS Odoo zůstane spolehlivý, i když vaše připojení nebude fungovat\n"
+"\n"
+"Nasazujte nové prodejny jen s připojením k internetu: **bez instalace, bez\n"
+"nutnosti specifického hardwaru**. Funguje s jakýmkoli **iPadem, Tabletem\n"
+"PC, notebookem** nebo průmyslovým pokladním zařízením.\n"
+"\n"
+"Pro spuštění prodejního místa je sice nutné internetové připojení, ale\n"
+"zůstane funkční i po úplném odpojení.\n"
+"\n"
+"\n"
+"Mimořádně čisté uživatelské rozhraní\n"
+"----------------------------\n"
+"\n"
+"### Jednoduché a krásné\n"
+"\n"
+"Rozlučte se s ošklivým, zastaralým POS softwarem a užívejte webové rozhraní\n"
+"Odoo navržené pro moderní maloobchodníky.\n"
+"\n"
+"### Navrženo pro produktivitu\n"
+"\n"
+"Ať už se jedná o restauraci nebo obchod, můžete aktivovat více objednávek\n"
+"souběžně, aby vaši zákazníci nemuseli čekat.\n"
+"\n"
+"### Bleskurychlé vyhledávání\n"
+"\n"
+"Skenujte produkty, procházejte hierarchické kategorie nebo získávejte "
+"rychlé\n"
+"informace o produktech s bleskurychlým filtrem napříč všemi vašimi "
+"produkty.\n"
+"\n"
+"Integrovaná správa zásob\n"
+"-------------------------------\n"
+"\n"
+"Konsolidujte všechny své prodejní týmy v reálném čase: prodejny, e-shop,\n"
+"prodejní týmy. Získejte kontrolu nad zásobami v reálném čase a přesné\n"
+"předpovědi pro řízení nákupů.\n"
+"\n"
+"Kompletní systém řízení skladu na dosah ruky: získejte informace o\n"
+"dostupnosti produktů, spouštějte požadavky na nákupy atd.\n"
+"\n"
+"Poskytování služeb zákazníkům přímo v prodejně\n"
+"----------------------------------\n"
+"\n"
+"Poskytněte svým zákazníkům silný zážitek díky integraci zákaznických\n"
+"služeb v prodejně. Vyřizujte opravy, sledujte záruky, sledujte reklamace\n"
+"zákazníků, plánujte objednávky dodávek atd.\n"
+"\n"
+"Integrace fakturace a účetnictví\n"
+"----------------------------------\n"
+"\n"
+"Vytvářejte zákaznické faktury na několik kliknutí. Ovládejte tržby a "
+"hotovost\n"
+"v reálném čase a využívejte výkonné výkazy Odoo k chytřejším rozhodnutím\n"
+"ke zlepšení efektivity vašeho obchodu.\n"
+"\n"
+"Už žádné potíže s integrací softwaru: nechte si všechny prodejní a\n"
+"skladové operace automaticky zaúčtovat do hlavní knihy.\n"
+"\n"
+"Jednotná data mezi všemi prodejnami\n"
+"------------------------------\n"
+"\n"
+"Získejte nové produkty, cenové strategie a akce automaticky aplikované na\n"
+"vybrané obchody. Pracujte na jednotné zákaznické základně. K řízení "
+"globální\n"
+"strategie mezi všemi vašimi obchody není potřeba žádné složité rozhraní.\n"
+"\n"
+"S Odoo jako backendem máte k dispozici systém, který se osvědčil a je\n"
+"dokonale vhodný pro malé prodejny i velké nadnárodní společnosti.\n"
+"\n"
+"Poznejte své zákazníky - v prodejně i mimo ni\n"
+"--------------------------------------\n"
+"\n"
+"Úspěšné značky integrují všechny své vztahy se zákazníky napříč všemi\n"
+"svými kanály, aby vytvořily přesný profil zákazníka a komunikovaly se\n"
+"zákazníky při jejich rozhodování o nákupu v obchodě nebo online.\n"
+"\n"
+"S Odoo získáte 360° pohled na zákazníky, včetně prodeje napříč kanály,\n"
+"historie interakcí, profilů a dalších informací.\n"
+"\n"
+
+#. module: point_of_sale
+#. odoo-javascript
+#. odoo-python
+#: code:addons/point_of_sale/models/account_journal.py:0
+#: code:addons/point_of_sale/static/src/app/screens/ticket_screen/order_details_dialog/order_details_dialog.js:0
+#: model:ir.actions.act_window,name:point_of_sale.action_pos_config_kanban
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_config__name
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_order__config_id
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_payment_method__config_ids
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_printer__pos_config_ids
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_session__config_id
+#: model:ir.model.fields,field_description:point_of_sale.field_report_pos_order__config_id
+#: model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__pos_config_id
+#: model:ir.model.fields.selection,name:point_of_sale.selection__pos_order__source__pos
+#: model:ir.module.module,shortdesc:base.module_point_of_sale
+#: model:ir.ui.menu,name:point_of_sale.menu_point_root
+#: model:res.groups.privilege,name:point_of_sale.res_groups_privilege_point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:point_of_sale.pos_payment_method_view_search
+#: model_terms:ir.ui.view,arch_db:point_of_sale.product_tag_form_view_inherit_point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.product_template_form_view
+#: model_terms:ir.ui.view,arch_db:point_of_sale.product_template_search_view_pos
+#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_order_filter
+#: model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_session_search
+#: model_terms:ir.ui.view,arch_db:point_of_sale.view_report_pos_order_search
+msgid "Point of Sale"
+msgstr "Prodejní místa"
+
 #. module: point_of_sale
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/models/pos_order.js:0
@@ -7069,34 +7351,6 @@ msgstr "Kategorie výrobku PoS"
 #: model:ir.model,name:point_of_sale.model_pos_load_mixin
 msgid "PoS data loading mixin"
 msgstr "Mixin pro načítání dat POS"
-
-#. module: point_of_sale
-#. odoo-javascript
-#. odoo-python
-#: code:addons/point_of_sale/models/account_journal.py:0
-#: code:addons/point_of_sale/static/src/app/screens/ticket_screen/order_details_dialog/order_details_dialog.js:0
-#: model:ir.actions.act_window,name:point_of_sale.action_pos_config_kanban
-#: model:ir.model.fields,field_description:point_of_sale.field_pos_config__name
-#: model:ir.model.fields,field_description:point_of_sale.field_pos_order__config_id
-#: model:ir.model.fields,field_description:point_of_sale.field_pos_payment_method__config_ids
-#: model:ir.model.fields,field_description:point_of_sale.field_pos_printer__pos_config_ids
-#: model:ir.model.fields,field_description:point_of_sale.field_pos_session__config_id
-#: model:ir.model.fields,field_description:point_of_sale.field_report_pos_order__config_id
-#: model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__pos_config_id
-#: model:ir.model.fields.selection,name:point_of_sale.selection__pos_order__source__pos
-#: model:ir.ui.menu,name:point_of_sale.menu_point_root
-#: model:res.groups.privilege,name:point_of_sale.res_groups_privilege_point_of_sale
-#: model_terms:ir.ui.view,arch_db:point_of_sale.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:point_of_sale.pos_payment_method_view_search
-#: model_terms:ir.ui.view,arch_db:point_of_sale.product_tag_form_view_inherit_point_of_sale
-#: model_terms:ir.ui.view,arch_db:point_of_sale.product_template_form_view
-#: model_terms:ir.ui.view,arch_db:point_of_sale.product_template_search_view_pos
-#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_order_filter
-#: model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_session_search
-#: model_terms:ir.ui.view,arch_db:point_of_sale.view_report_pos_order_search
-msgid "Point of Sale"
-msgstr "Prodejní místa"
 
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.report_pos_order_view_tree

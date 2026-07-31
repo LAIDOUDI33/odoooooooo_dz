@@ -24,6 +24,26 @@ msgstr ""
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_mail
+msgid ""
+"\n"
+"Module holding mail improvements for website. It holds the follow widget.\n"
+msgstr ""
+"\n"
+"Módulo contendo melhorias de e-mail para o site. Ele contém o widget de "
+"acompanhamento.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_mail
+msgid "Website Mail"
+msgstr "Site – E-mail"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_mail
+msgid "Website Module for Mail"
+msgstr "Módulo do site para e-mails"
+
 #. module: website_mail
 #: model_terms:ir.ui.view,arch_db:website_mail.follow
 msgid "<small>Follow</small><i class=\"oi oi-fw ms-1\"/>"

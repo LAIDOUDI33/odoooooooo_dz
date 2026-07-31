@@ -20,6 +20,36 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 5.14.3\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_api_doc
+msgid ""
+"\n"
+"Odoo Dynamic API Documentation\n"
+"==============================\n"
+"\n"
+"This module provides a dynamic documentation page for developpers at the\n"
+"/doc URL. The documentation is generated using the database to list the\n"
+"models and their fields and methods. It also provides a playground to run\n"
+"the methods over HTTP, with examples in various programming languages.\n"
+msgstr ""
+"\n"
+"Tài liệu Odoo API động\n"
+"==============================\n"
+"\n"
+"Phân hệ này cung cấp trang tài liệu động cho các nhà phát triển tại URL /"
+"doc.\n"
+"Tài liệu được tạo ra bằng cách sử dụng cơ sở dữ liệu để liệt kê các mô hình "
+"cùng\n"
+"các trường và phương thức của chúng. Nó cũng cung cấp một môi trường thử "
+"nghiệm\n"
+"để thực thi các phương thức qua HTTP, kèm theo ví dụ bằng nhiều ngôn ngữ lập "
+"trình khác nhau.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_api_doc
+msgid "API Documentation"
+msgstr "Tài liệu API"
+
 #. module: api_doc
 #. odoo-javascript
 #: code:addons/api_doc/static/src/components/doc_modal_api_key.xml:0

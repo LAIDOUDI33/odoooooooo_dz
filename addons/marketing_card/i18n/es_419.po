@@ -22,6 +22,20 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_marketing_card
+msgid "Generate dynamic shareable cards"
+msgstr "Generar tarjetas dinámicas que puede compartir"
+
+#. module: marketing_card
+#: model:ir.model,name:marketing_card.model_card_card
+#: model:ir.module.module,shortdesc:base.module_marketing_card
+#: model:ir.ui.menu,name:marketing_card.card_menu
+#: model:ir.ui.menu,name:marketing_card.marketing_card_menu_technical
+#: model:res.groups.privilege,name:marketing_card.res_groups_privilege_marketing_card
+msgid "Marketing Card"
+msgstr "Tarjeta de marketing"
+
 #. module: marketing_card
 #. odoo-python
 #: code:addons/marketing_card/models/card_campaign.py:0
@@ -640,14 +654,6 @@ msgstr "Correo electrónico"
 #: model:ir.model.fields,field_description:marketing_card.field_card_campaign__mailing_count
 msgid "Mailing Count"
 msgstr "Número de correos"
-
-#. module: marketing_card
-#: model:ir.model,name:marketing_card.model_card_card
-#: model:ir.ui.menu,name:marketing_card.card_menu
-#: model:ir.ui.menu,name:marketing_card.marketing_card_menu_technical
-#: model:res.groups.privilege,name:marketing_card.res_groups_privilege_marketing_card
-msgid "Marketing Card"
-msgstr "Tarjeta de marketing"
 
 #. module: marketing_card
 #: model:ir.model,name:marketing_card.model_card_campaign

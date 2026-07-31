@@ -21,6 +21,21 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_qr_code_emv
+msgid ""
+"\n"
+"Bridge module addings support for EMV Merchant-Presented QR-code generation "
+"for Payment System.\n"
+msgstr ""
+"\n"
+"桥接模块增加了对支付系统 EMV 商户出示二维码生成的支持。\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_qr_code_emv
+msgid "account_qr_code_emv"
+msgstr "账户代码"
+
 #. module: account_qr_code_emv
 #. odoo-python
 #: code:addons/account_qr_code_emv/models/res_bank.py:0

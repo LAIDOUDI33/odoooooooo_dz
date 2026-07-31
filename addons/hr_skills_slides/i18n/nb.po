@@ -24,6 +24,26 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_skills_slides
+msgid ""
+"\n"
+"E-learning and Skills for HR\n"
+"============================\n"
+"\n"
+"This module add completed courses to resume for employees.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_skills_slides
+msgid "Add completed courses to resume of your employees"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_skills_slides
+msgid "Skills e-learning"
+msgstr ""
+
 #. module: hr_skills_slides
 #. odoo-python
 #: code:addons/hr_skills_slides/models/hr_employee.py:0

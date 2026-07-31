@@ -18,6 +18,26 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_partnership
+msgid ""
+"\n"
+"This module allows to publish your members/partners on your website.\n"
+"\n"
+"To publish a member, set a *Level* in their contact form and click the "
+"*Publish* button.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_partnership
+msgid "Publish your partners on your website"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_partnership
+msgid "Website Partnership"
+msgstr ""
+
 #. module: website_partnership
 #: model_terms:ir.ui.view,arch_db:website_partnership.categories_setting
 msgid "&amp;nbsp;&amp;nbsp;"

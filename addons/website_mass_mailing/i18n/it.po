@@ -26,6 +26,31 @@ msgstr ""
 "0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_mass_mailing
+msgid ""
+"\n"
+"This module brings a new building block with a mailing list widget to drop "
+"on any page of your website.\n"
+"On a simple click, your visitors can subscribe to mailing lists managed in "
+"the Email Marketing app.\n"
+msgstr ""
+"\n"
+"Questo modulo aggiunge un nuovo componente con un widget mailing list da "
+"rilasciare in qualsiasi pagina del sito web.\n"
+"Con un semplice clic, i visitatori possono iscriversi alle mailing list "
+"gestite nell'applicazione di marketing via e-mail.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_mass_mailing
+msgid "Attract visitors to subscribe to mailing lists"
+msgstr "Incoraggia i visitatori a iscriversi alle mailing list"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_mass_mailing
+msgid "Newsletter Subscribe Button"
+msgstr "Pulsante iscrizione alla newsletter"
+
 #. module: website_mass_mailing
 #: model_terms:ir.ui.view,arch_db:website_mass_mailing.s_newsletter_benefits_popup
 msgid ""

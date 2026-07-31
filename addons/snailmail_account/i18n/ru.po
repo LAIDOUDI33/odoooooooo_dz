@@ -24,6 +24,22 @@ msgstr ""
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_snailmail_account
+msgid ""
+"\n"
+"Allows users to send invoices by post\n"
+"=====================================================\n"
+msgstr ""
+"\n"
+"Разрешить пользователям отправлять счета по почте\n"
+"=====================================================\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_snailmail_account
+msgid "Snail Mail - Account"
+msgstr "Обычная почта — Счет"
+
 #. module: snailmail_account
 #. odoo-python
 #: code:addons/snailmail_account/wizard/account_move_send_batch_wizard.py:0

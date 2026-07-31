@@ -22,6 +22,28 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_sale_mass_mailing
+msgid ""
+"\n"
+"Allows anonymous shoppers of your eCommerce to sign up for a newsletter "
+"during the checkout\n"
+"process.\n"
+msgstr ""
+"\n"
+"允許電子商務的匿名購物者，在結賬過程中\n"
+"註冊訂閱電子報。\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_sale_mass_mailing
+msgid "Checkout Newsletter"
+msgstr "結賬電子報"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_sale_mass_mailing
+msgid "Let new customers sign up for a newsletter during checkout"
+msgstr "讓新客戶在結賬時註冊訂閱電子通訊"
+
 #. module: website_sale_mass_mailing
 #: model:ir.model,name:website_sale_mass_mailing.model_res_config_settings
 msgid "Config Settings"

@@ -24,6 +24,22 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_stock_picking_batch
+msgid ""
+"\n"
+"This module adds the batch transfer option in warehouse management\n"
+"==================================================================\n"
+msgstr ""
+"\n"
+"يضيف هذا التطبيق خيار النقل المجمع في إدارة المستودعات\n"
+"==================================================================\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_stock_picking_batch
+msgid "Warehouse Management: Batch Transfer"
+msgstr "إدارة المستودع: النقل على دفعات"
+
 #. module: stock_picking_batch
 #. odoo-python
 #: code:addons/stock_picking_batch/models/stock_picking_batch.py:0

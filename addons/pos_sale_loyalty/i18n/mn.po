@@ -18,6 +18,23 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_pos_sale_loyalty
+msgid ""
+"\n"
+"This module correct some behaviors when both module are installed.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_sale_loyalty
+msgid "Link module between pos_sale and pos_loyalty"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_sale_loyalty
+msgid "POS - Sales Loyality"
+msgstr ""
+
 #. module: pos_sale_loyalty
 #: model:ir.model.fields,field_description:pos_sale_loyalty.field_sale_order_line__display_name
 msgid "Display Name"

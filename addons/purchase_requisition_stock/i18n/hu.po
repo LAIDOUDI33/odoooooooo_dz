@@ -25,6 +25,11 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_purchase_requisition_stock
+msgid "Purchase Requisition Stock"
+msgstr ""
+
 #. module: purchase_requisition_stock
 #: model:ir.model.fields,field_description:purchase_requisition_stock.field_purchase_order__display_name
 #: model:ir.model.fields,field_description:purchase_requisition_stock.field_purchase_requisition__display_name

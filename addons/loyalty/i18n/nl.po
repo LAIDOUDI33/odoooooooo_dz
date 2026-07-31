@@ -20,6 +20,20 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_loyalty
+msgid "Coupons & Loyalty"
+msgstr "Kortingsbonnen & Loyaliteit"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_loyalty
+msgid ""
+"Use discounts, gift cards, eWallets and loyalty programs in your sales "
+"channels"
+msgstr ""
+"Gebruik kortingen, cadeaubonnen, eWallets en loyaliteitsprogramma's in je "
+"verkoopkanalen"
+
 #. module: loyalty
 #: model:ir.model.fields,help:loyalty.field_loyalty_program__trigger
 msgid ""

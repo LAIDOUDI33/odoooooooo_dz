@@ -22,6 +22,22 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_google_recaptcha
+msgid ""
+"\n"
+"This module implements reCaptchaV3 so that you can prevent bot spam on your "
+"public modules.\n"
+msgstr ""
+"\n"
+"Bu modül, herkese açık modüllerinizde bot spamlerini engelleyebilmeniz için "
+"reCaptchaV3’ü uygular.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_google_recaptcha
+msgid "Google reCAPTCHA integration"
+msgstr "Google reCAPTCHA entegrasyonu"
+
 #. module: google_recaptcha
 #: model_terms:ir.ui.view,arch_db:google_recaptcha.res_config_settings_view_form
 msgid "<i class=\"oi\" data-icon=\"east\"/> Generate reCAPTCHA v3 keys"

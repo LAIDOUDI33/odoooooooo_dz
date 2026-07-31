@@ -25,6 +25,32 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_base_sparse_field
+msgid ""
+"\n"
+"The purpose of this module is to implement \"sparse\" fields, i.e., fields\n"
+"that are mostly null. This implementation circumvents the PostgreSQL\n"
+"limitation on the number of columns in a table. The values of all sparse\n"
+"fields are stored in a \"serialized\" field in the form of a JSON mapping.\n"
+msgstr ""
+"\n"
+"Tämän moduulin tarkoituksena on toteuttaa \"harvat\" kentät, eli kentät\n"
+"jotka ovat enimmäkseen nollia. Tällä toteutuksella kierretään PostgreSQL:n\n"
+"taulun sarakkeiden lukumäärää koskevaa rajoitusta. Kaikkien harvojen "
+"kenttien arvot\n"
+"tallennetaan \"sarjallistettuun\" kenttään JSON-kartoituksen muodossa.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_base_sparse_field
+msgid "Implementation of sparse fields."
+msgstr "Harvojen kenttien toteutus."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_base_sparse_field
+msgid "Sparse Fields"
+msgstr "Harvat kentät"
+
 #. module: base_sparse_field
 #: model:ir.model,name:base_sparse_field.model_base
 msgid "Base"

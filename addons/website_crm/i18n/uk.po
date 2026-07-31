@@ -24,6 +24,35 @@ msgstr ""
 "100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_crm
+msgid ""
+"\n"
+"Add capability to your website forms to generate leads or opportunities in "
+"the CRM app.\n"
+"Forms has to be customized inside the *Website Builder* in order to generate "
+"leads.\n"
+"\n"
+"This module includes contact phone and mobile numbers validation."
+msgstr ""
+"\n"
+"Додайте у форми свого веб-сайту можливість генерувати ліди або можливості в "
+"додатку CRM.\n"
+"Форми мають бути налаштовані всередині *Конструктора сайтів*, щоб генерувати "
+"ліди.\n"
+"\n"
+"Цей модуль включає перевірку контактного телефону та мобільних номерів."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_crm
+msgid "Contact Form"
+msgstr "Вікно контакту"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_crm
+msgid "Generate leads from a contact form"
+msgstr "Генеруйте ліди з контактної форми"
+
 #. module: website_crm
 #: model:ir.model.fields,field_description:website_crm.field_website_visitor__lead_count
 msgid "# Leads"

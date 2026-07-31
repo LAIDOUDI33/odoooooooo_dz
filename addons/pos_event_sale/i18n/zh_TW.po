@@ -19,6 +19,16 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_event_sale
+msgid "Link module between pos_sale and pos_event"
+msgstr "連結 pos_sale 與 pos_event 的模組"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_event_sale
+msgid "PoS - Event Sale"
+msgstr "POS 銷售點管理 - 活動銷售"
+
 #. module: pos_event_sale
 #: model:ir.model.fields,field_description:pos_event_sale.field_event_registration__display_name
 #: model:ir.model.fields,field_description:pos_event_sale.field_event_sale_report__display_name

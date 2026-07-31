@@ -27,6 +27,49 @@ msgstr ""
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_survey
+msgid ""
+"\n"
+"Create beautiful surveys and visualize answers\n"
+"==============================================\n"
+"\n"
+"It depends on the answers or reviews of some questions by different users. "
+"A\n"
+"survey may have multiple pages. Each page may contain multiple questions "
+"and\n"
+"each question may have multiple answers. Different users may give different\n"
+"answers of question and according to that survey is done. Partners are also\n"
+"sent mails with personal token for the invitation of the survey.\n"
+msgstr ""
+"\n"
+"Créez de magnifiques sondages et affichez les résultats\n"
+"========================================================\n"
+"\n"
+"Cela dépend des réponses ou des évaluations de quelques questions par "
+"différents utilisateurs. Un\n"
+"sondage peut avoir plusieurs pages. Chaque page peut contenir plusieurs "
+"questions et \n"
+"chaque question peut avoir plusieurs réponses. Différents utilisateurs "
+"peuvent donner des réponses \n"
+"différentes aux questions selon l'objectif du sondage. Les partenaires "
+"reçoivent \n"
+"également des e-mails d'invitation personnels pour répondre au sondage.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_survey
+msgid "Send your surveys or share them live."
+msgstr "Envoyez vos sondages ou partagez-les en direct."
+
+#. module: survey
+#: model:ir.actions.act_window,name:survey.action_survey_form
+#: model:ir.module.module,shortdesc:base.module_survey
+#: model:ir.ui.menu,name:survey.menu_survey_form
+#: model:ir.ui.menu,name:survey.menu_surveys
+#: model:res.groups.privilege,name:survey.res_groups_privilege_surveys
+msgid "Surveys"
+msgstr "Sondages"
+
 #. module: survey
 #: model:ir.model.fields,field_description:survey.field_survey_survey__question_count
 msgid "# Questions"
@@ -4401,14 +4444,6 @@ msgstr "Sondage : Réussite de la certification"
 #: model:mail.template,name:survey.mail_template_user_input_invite
 msgid "Survey: Invite"
 msgstr "Sondage : Inviter"
-
-#. module: survey
-#: model:ir.actions.act_window,name:survey.action_survey_form
-#: model:ir.ui.menu,name:survey.menu_survey_form
-#: model:ir.ui.menu,name:survey.menu_surveys
-#: model:res.groups.privilege,name:survey.res_groups_privilege_surveys
-msgid "Surveys"
-msgstr "Sondages"
 
 #. module: survey
 #: model:survey.question.answer,value:survey.survey_demo_burger_quiz_p4_q1_sug3

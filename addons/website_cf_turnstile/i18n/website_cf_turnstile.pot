@@ -15,6 +15,18 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_cf_turnstile
+msgid ""
+"\n"
+"This module implements Cloudflare Turnstile so that you can prevent bot spam on your forms.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_cf_turnstile
+msgid "Cloudflare Turnstile"
+msgstr ""
+
 #. module: website_cf_turnstile
 #: model_terms:ir.ui.view,arch_db:website_cf_turnstile.res_config_settings_view_form
 msgid "<i class=\"oi\" data-icon=\"east\"/> More info"

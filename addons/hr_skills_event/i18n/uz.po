@@ -26,6 +26,31 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_skills_event
+#, fuzzy
+msgid ""
+"\n"
+"Events and Skills for HR\n"
+"============================\n"
+"\n"
+"This module add completed course events to resume for employees.\n"
+msgstr ""
+"HR uchun tadbirlar va ko‘nikmalar ============================ Ushbu modul "
+"xodimlar uchun yakunlangan kurs tadbirlarini rezyumega qo‘shadi."
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_skills_event
+#, fuzzy
+msgid "Link training events to resume of your employees"
+msgstr "Xodimlaringiz rezyumesiga o‘quv tadbirlarini bog‘lang"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_skills_event
+#, fuzzy
+msgid "Skills Events"
+msgstr "Ko‘nikmalar tadbirlari"
+
 #. module: hr_skills_event
 #: model:ir.model.fields,field_description:hr_skills_event.field_hr_resume_line__course_type
 #, fuzzy

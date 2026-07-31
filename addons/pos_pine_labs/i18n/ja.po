@@ -20,6 +20,48 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_pos_pine_labs
+msgid ""
+"\n"
+"Allow Pine Labs POS payments\n"
+"==============================\n"
+"\n"
+"This module is available only for companies that use INR currency.\n"
+"It enables customers to pay for their orders using debit/credit cards and "
+"UPI through Pine Labs POS terminals.\n"
+"A Pine Labs merchant account is required to process transactions.\n"
+"Features include:\n"
+"\n"
+"* Quick payments by swiping, scanning, or tapping your credit/debit card or "
+"UPI QR code at the payment terminal.\n"
+"* Supported cards: Visa, MasterCard, RuPay.\n"
+msgstr ""
+"\n"
+"Pine LabsのPOS支払いを許可する\n"
+"==============================\n"
+"\n"
+"イタリアの月次税報告書を XML 形式にエクスポートするための追加モジュールです。"
+"このモジュールは、INR 通貨を使用している会社のみご利用いただけます。顧客は、"
+"Pine Labs POS 端末を通じて、デビットカード/クレジットカードおよび UPI を使用"
+"してオーダの支払いをすることができます。\n"
+"取引を処理するには、Pine Labs の加盟店アカウントが必要です:\n"
+"以下の機能が含まれています:\n"
+"\n"
+"* 決済端末でクレジットカード/デビットカード、または UPI QR コードをスワイプ、"
+"スキャン、またはタップするだけで、すばやく支払いが完了します。\n"
+"* 対応カード：Visa、MasterCard、RuPay。\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_pine_labs
+msgid "Integrate your POS with Pine Labs payment terminals"
+msgstr "POS を Pine Labs の決済端末と連携"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_pine_labs
+msgid "POS Pine Labs"
+msgstr "POS Pine Labs"
+
 #. module: pos_pine_labs
 #: model:ir.model.fields,help:pos_pine_labs.field_pos_payment_method__pine_labs_client
 msgid "A client id issued directly to the merchant by Pine Labs."

@@ -29,6 +29,27 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_web
+msgid ""
+"\n"
+"Odoo Web core module.\n"
+"========================\n"
+"\n"
+"This module provides the core of the Odoo Web Client.\n"
+msgstr ""
+"\n"
+"Phân hệ lõi Web Odoo.\n"
+"=========================\n"
+"\n"
+"Phân hệ này cung cấp thành phần cốt lõi của trang web Odoo ở phía người "
+"dùng.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_web
+msgid "Web"
+msgstr "Web"
+
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/core/domain_selector/domain_selector.xml:0

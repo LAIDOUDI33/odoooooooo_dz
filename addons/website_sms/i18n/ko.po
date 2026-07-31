@@ -19,6 +19,22 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_website_sms
+msgid "Allows to send sms to website visitor"
+msgstr "웹사이트 방문자에게 sms를 보낼 수 있습니다."
+
+#. module: base
+#: model:ir.module.module,description:base.module_website_sms
+msgid ""
+"Allows to send sms to website visitor if the visitor is linked to a partner."
+msgstr "방문자가 협력사로 연결된 경우 웹 사이트 방문자에게 SMS를 보낼 수 있습니다."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_sms
+msgid "Send SMS to Visitor"
+msgstr "방문자에게 SMS 보내기"
+
 #. module: website_sms
 #: model:ir.model.fields,field_description:website_sms.field_website_visitor__display_name
 msgid "Display Name"

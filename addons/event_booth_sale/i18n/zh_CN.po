@@ -20,6 +20,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_event_booth_sale
+msgid ""
+"\n"
+"Sell your event booths and track payments on sale orders.\n"
+msgstr ""
+"\n"
+"销售您的活动展位并跟踪销售订单的付款情况。\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_event_booth_sale
+msgid "Events Booths Sales"
+msgstr "活动摊位销售"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_event_booth_sale
+msgid "Manage event booths sale"
+msgstr "管理活动展位销售"
+
 #. module: event_booth_sale
 #: model_terms:ir.ui.view,arch_db:event_booth_sale.event_booth_view_form_from_event
 msgid "<span class=\"o_stat_text\">Sale Order</span>"

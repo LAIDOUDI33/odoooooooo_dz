@@ -26,6 +26,23 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_microsoft_account
+#, fuzzy
+msgid ""
+"\n"
+"The module adds Microsoft user in res user.\n"
+"===========================================\n"
+msgstr ""
+"Modul Microsoft foydalanuvchisini res foydalanuvchisiga qo‘shadi. "
+"==========================================="
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_microsoft_account
+#, fuzzy
+msgid "Microsoft Users"
+msgstr "Microsoft foydalanuvchilari"
+
 #. module: microsoft_account
 #: model:ir.model.fields,field_description:microsoft_account.field_microsoft_service__display_name
 #: model:ir.model.fields,field_description:microsoft_account.field_res_users__display_name

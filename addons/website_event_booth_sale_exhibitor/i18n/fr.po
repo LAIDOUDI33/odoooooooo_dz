@@ -19,6 +19,20 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_event_booth_sale_exhibitor
+msgid "Booths Sale/Exhibitors Bridge"
+msgstr "Module passerelle pour la vente de stands/exposants"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_event_booth_sale_exhibitor
+msgid ""
+"Bridge module between website_event_booth_exhibitor and "
+"website_event_booth_sale."
+msgstr ""
+"Module passerelle entre website_event_booth_exhibitor et "
+"website_event_booth_sale."
+
 #. module: website_event_booth_sale_exhibitor
 #: model:ir.model.fields,field_description:website_event_booth_sale_exhibitor.field_event_booth_registration__display_name
 msgid "Display Name"

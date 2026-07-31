@@ -20,6 +20,34 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_account
+msgid ""
+"\n"
+"Allows the computation of some section for the project profitability\n"
+"==================================================================================================\n"
+"This module allows the computation of the 'Vendor Bills', 'Other Costs' and "
+"'Other Revenues' section for the project profitability, in the project "
+"update view.\n"
+msgstr ""
+"\n"
+"Ermöglicht die Berechnung eines bestimmten Abschnitts für die "
+"Projektrentabilität\n"
+"==================================================================================================\n"
+"Dieses Modul ermöglicht die Berechnung der Abschnitte „Lieferantenrechnungen"
+"“, „Sonstige Kosten“ und „Sonstige Einnahmen“ für die Projektrentabilität in "
+"der Projektaktualisierungsansicht.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_account
+msgid "Project - Account"
+msgstr "Projekt - Konto"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_account
+msgid "project profitability items computation"
+msgstr "Einzelberechnung der Projektrentabilität"
+
 #. module: project_account
 #: model:ir.embedded.actions,name:project_account.project_embedded_action_analytic_items
 #: model:ir.embedded.actions,name:project_account.project_embedded_action_analytic_items_dashboard

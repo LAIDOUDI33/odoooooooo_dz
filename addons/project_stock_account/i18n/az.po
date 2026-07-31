@@ -18,6 +18,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_project_stock_account
+msgid "Handle analytics in Stock pickings with Project"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_stock_account
+msgid "Project Stock Account"
+msgstr ""
+
 #. module: project_stock_account
 #. odoo-python
 #: code:addons/project_stock_account/models/stock_move.py:0

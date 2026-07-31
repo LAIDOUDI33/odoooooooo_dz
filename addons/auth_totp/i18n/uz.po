@@ -26,6 +26,43 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_auth_totp
+#, fuzzy
+msgid ""
+"\n"
+"Two-Factor Authentication (TOTP)\n"
+"================================\n"
+"Allows users to configure two-factor authentication on their user account\n"
+"for extra security, using time-based one-time passwords (TOTP).\n"
+"\n"
+"Once enabled, the user will need to enter a 6-digit code as provided\n"
+"by their authenticator app before being granted access to the system.\n"
+"All popular authenticator apps are supported.\n"
+"\n"
+"Note: logically, two-factor prevents password-based RPC access for users\n"
+"where it is enabled. In order to be able to execute RPC scripts, the user\n"
+"can setup API keys to replace their main password.\n"
+msgstr ""
+"Ikki omilli autentifikatsiya (TOTP)\n"
+"==================================\n"
+"\n"
+"Foydalanuvchilarga o‘z hisoblarida qo‘shimcha xavfsizlik uchun vaqtga "
+"asoslangan bir martalik parollar (TOTP) yordamida ikki omilli "
+"autentifikatsiyani sozlash imkonini beradi.  Bu faollashtirilgandan so‘ng, "
+"foydalanuvchi tizimga kirishdan oldin autentifikator ilovasi taqdim etgan 6 "
+"xonali kodni kiritishi shart bo‘ladi. Barcha mashhur autentifikator ilovalar "
+"qo‘llab-quvvatlanadi.  Eslatma: Mantiqan, ikki omilli autentifikatsiya "
+"faollashtirilgan foydalanuvchilar uchun parolga asoslangan RPC kirishni "
+"taqiqlaydi. RPC skriptlarini bajarish uchun foydalanuvchi asosiy paroli "
+"o‘rniga API kalitlarini sozlashi mumkin."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_auth_totp
+#, fuzzy
+msgid "Two-Factor Authentication (TOTP)"
+msgstr "Ikki omilli autentifikatsiya (TOTP)"
+
 #. module: auth_totp
 #. odoo-python
 #: code:addons/auth_totp/controllers/home.py:0

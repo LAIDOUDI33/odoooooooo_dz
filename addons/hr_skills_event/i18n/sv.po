@@ -19,6 +19,31 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_skills_event
+msgid ""
+"\n"
+"Events and Skills for HR\n"
+"============================\n"
+"\n"
+"This module add completed course events to resume for employees.\n"
+msgstr ""
+"\n"
+"Evenemang och kompetens för HR\n"
+"============================\n"
+"\n"
+"Den här modulen lägger till slutförda kurshändelser i CV för anställda.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_skills_event
+msgid "Link training events to resume of your employees"
+msgstr "Koppla utbildningstillfällen till dina anställdas CV"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_skills_event
+msgid "Skills Events"
+msgstr "Evenemang om färdigheter"
+
 #. module: hr_skills_event
 #: model:ir.model.fields,field_description:hr_skills_event.field_hr_resume_line__course_type
 msgid "Course Type"

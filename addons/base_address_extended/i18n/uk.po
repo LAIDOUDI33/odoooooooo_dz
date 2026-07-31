@@ -25,6 +25,37 @@ msgstr ""
 "100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_base_address_extended
+msgid ""
+"\n"
+"Extended Addresses Management\n"
+"=============================\n"
+"\n"
+"This module provides the ability to choose a city from a list (in specific "
+"countries).\n"
+"\n"
+"It is primarily used for EDIs that might need a special city code.\n"
+msgstr ""
+"\n"
+"Розширене керування адресами\n"
+"==============================\n"
+"\n"
+"Цей модуль надає можливість вибрати місто зі списку (у певних країнах).\n"
+"\n"
+"Він в основному використовується для EDI, для якого може знадобитися "
+"спеціальний код міста.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_base_address_extended
+msgid "Add extra fields on addresses"
+msgstr "Додайте додаткові поля на адреси"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_base_address_extended
+msgid "Extended Addresses"
+msgstr "Розширені адреси"
+
 #. module: base_address_extended
 #: model_terms:ir.ui.view,arch_db:base_address_extended.view_res_country_city_extended_form
 msgid "<span class=\"o_stat_text\">Cities</span>"

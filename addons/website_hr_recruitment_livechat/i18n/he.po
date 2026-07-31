@@ -20,6 +20,24 @@ msgstr ""
 "n % 10 == 0) ? 2 : 3));\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_hr_recruitment_livechat
+msgid ""
+"\n"
+"A chatbot to help the user be guided through recruitment process on the "
+"website and land on the right jobs position.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_hr_recruitment_livechat
+msgid "Chatbot for the HR Recruitment"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_hr_recruitment_livechat
+msgid "Website IM Livechat HR Recruitment"
+msgstr ""
+
 #. module: website_hr_recruitment_livechat
 #: model_terms:chatbot.script.step,message:website_hr_recruitment_livechat.chatbot_script_website_hr_recruitment_rd_chat_hr
 #: model_terms:chatbot.script.step,message:website_hr_recruitment_livechat.chatbot_script_website_hr_recruitment_sales_chat_hr

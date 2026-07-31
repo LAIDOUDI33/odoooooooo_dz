@@ -21,6 +21,24 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_attachment_indexation
+msgid ""
+"\n"
+"Attachments list and document indexation\n"
+"========================================\n"
+"* Show attachment on the top of the forms\n"
+"* Document Indexation: odt, pdf, xlsx, docx\n"
+"\n"
+"The `pdfminer.six` Python library has to be installed in order to index PDF "
+"files\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_attachment_indexation
+msgid "Attachments List and Document Indexation"
+msgstr ""
+
 #. module: attachment_indexation
 #: model:ir.model,name:attachment_indexation.model_ir_attachment
 msgid "Attachment"

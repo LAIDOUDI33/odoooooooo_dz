@@ -20,6 +20,26 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_crm_sms
+msgid ""
+"Allows to send sms to website visitor if the visitor is linked to a lead."
+msgstr ""
+"يسمح بإرسال الرسائل النصية القصيرة إلى زائر الموقع الإلكتروني إذا كان الزائر "
+"مرتبطاً بعميل مهتم."
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_crm_sms
+msgid "Allows to send sms to website visitor that have lead"
+msgstr ""
+"يسمح بإرسال الرسائل النصية القصيرة إلى زائر الموقع الإلكتروني الذي لديه عميل "
+"مهتم"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_crm_sms
+msgid "Send SMS to Visitor with leads"
+msgstr "إرسال رسالة نصية قصيرة إلى الزائر مع معلومات العميل المهتم"
+
 #. module: website_crm_sms
 #: model:ir.model.fields,field_description:website_crm_sms.field_website_visitor__display_name
 msgid "Display Name"

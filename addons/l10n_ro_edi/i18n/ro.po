@@ -22,6 +22,25 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 5.14.3\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_ro_edi
+msgid ""
+"\n"
+"E-invoice implementation for Romania\n"
+msgstr ""
+"\n"
+"E-invoice implementation for Romania\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_l10n_ro_edi
+msgid "E-Invoice implementation for Romania"
+msgstr "Implementarea e-Factură pentru România"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_ro_edi
+msgid "Romania - E-invoicing"
+msgstr "Romania - E-invoicing"
+
 #. module: l10n_ro_edi
 #: model:ir.model.fields,help:l10n_ro_edi.field_account_bank_statement_line__l10n_ro_edi_state
 #: model:ir.model.fields,help:l10n_ro_edi.field_account_move__l10n_ro_edi_state

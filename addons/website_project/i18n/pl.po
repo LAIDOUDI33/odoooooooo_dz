@@ -27,6 +27,29 @@ msgstr ""
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_project
+msgid ""
+"\n"
+"Generate tasks in Project app from a form published on your website. This "
+"module requires the use of the *Form Builder* module in order to build the "
+"form.\n"
+msgstr ""
+"\n"
+"Generuj zadania w aplikacji Projekt z formularza opublikowanego w Twojej "
+"witrynie. Ten moduł wymaga użycia modułu *Kreator Formularzy* w celu "
+"stworzenia formularza.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_project
+msgid "Add a task suggestion form to your website"
+msgstr "Dodaj formularz propozycji zadania do swojej witryny"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_project
+msgid "Online Task Submission"
+msgstr "Przesyłanie zadań online"
+
 #. module: website_project
 #. odoo-javascript
 #: code:addons/website_project/static/src/js/website_project_editor.js:0

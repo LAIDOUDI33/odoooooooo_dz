@@ -25,6 +25,31 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_skills_slides
+msgid ""
+"\n"
+"E-learning and Skills for HR\n"
+"============================\n"
+"\n"
+"This module add completed courses to resume for employees.\n"
+msgstr ""
+"\n"
+"التعلم الإلكتروني والمهارات للموارد البشرية\n"
+"============================\n"
+"\n"
+"يضيف هذا التطبيق الدورات المنجزة إلى السّير الذاتية للموظفين.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_skills_slides
+msgid "Add completed courses to resume of your employees"
+msgstr "إضافة الدورات المنجزة إلى السيَر الذاتية لموظفيك"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_skills_slides
+msgid "Skills e-learning"
+msgstr "التعلم الإلكتروني للمهارات"
+
 #. module: hr_skills_slides
 #. odoo-python
 #: code:addons/hr_skills_slides/models/hr_employee.py:0

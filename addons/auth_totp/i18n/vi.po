@@ -21,6 +21,44 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_auth_totp
+msgid ""
+"\n"
+"Two-Factor Authentication (TOTP)\n"
+"================================\n"
+"Allows users to configure two-factor authentication on their user account\n"
+"for extra security, using time-based one-time passwords (TOTP).\n"
+"\n"
+"Once enabled, the user will need to enter a 6-digit code as provided\n"
+"by their authenticator app before being granted access to the system.\n"
+"All popular authenticator apps are supported.\n"
+"\n"
+"Note: logically, two-factor prevents password-based RPC access for users\n"
+"where it is enabled. In order to be able to execute RPC scripts, the user\n"
+"can setup API keys to replace their main password.\n"
+msgstr ""
+"\n"
+"Xác thực Hai Yếu tố (TOTP)\n"
+"================================\n"
+"Cho phép người dùng cấu hình xác thực hai yếu tố trên tài khoản người dùng "
+"của họ để \n"
+"tăng cường bảo mật, sử dụng mật khẩu một lần dựa trên thời gian (TOTP).\n"
+"\n"
+"Sau khi bật, người dùng sẽ cần nhập mã gồm 6 chữ số từ \n"
+"ứng dụng xác thực của họ trước khi được cấp quyền truy cập vào hệ thống. \n"
+"Tất cả các ứng dụng xác thực phổ biến đều được hỗ trợ.\n"
+"\n"
+"Lưu ý: về mặt logic, người dùng đã bật tính năng hai yếu tố không thể truy "
+"cập RPC \n"
+"bằng mật khẩu. Để có thể chạy các tập lệnh RPC, người dùng\n"
+"có thể thiết lập các khóa API để thay thế mật khẩu chính của họ.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_auth_totp
+msgid "Two-Factor Authentication (TOTP)"
+msgstr "Xác thực hai bước (TOTP)"
+
 #. module: auth_totp
 #. odoo-python
 #: code:addons/auth_totp/controllers/home.py:0

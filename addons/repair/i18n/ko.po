@@ -24,6 +24,50 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_repair
+msgid ""
+"\n"
+"The aim is to have a complete module to manage all products repairs.\n"
+"====================================================================\n"
+"\n"
+"The following topics are covered by this module:\n"
+"------------------------------------------------------\n"
+"    * Add/remove products in the reparation\n"
+"    * Impact for stocks\n"
+"    * Warranty concept\n"
+"    * Repair quotation report\n"
+"    * Notes for the technician and for the final customer\n"
+msgstr ""
+"\n"
+"모든 제품 수리를 관리할 수 있는 완전한 모듈을 갖추는 것이 목표입니다.\n"
+"====================================================================\n"
+"\n"
+"이 모듈에서는 다음과 같은 내용 다룹니다:\n"
+"------------------------------------------------------\n"
+"    * 배상에서 품목 추가/제거하기\n"
+"    * 재고에 대한 영향\n"
+"    * 보증 개념\n"
+"    * 수리 견적 보고서\n"
+"    * 기술자 및 최종 고객을 위한 참고 사항\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_repair
+msgid "Repair damaged products"
+msgstr "손상된 제품 수리"
+
+#. module: repair
+#. odoo-python
+#: code:addons/repair/models/stock_warehouse.py:0
+#: model:ir.module.module,shortdesc:base.module_repair
+#: model:ir.ui.menu,name:repair.menu_repair_order
+#: model:ir.ui.menu,name:repair.repair_menu
+#: model:stock.picking.type,name:repair.picking_type_warehouse0_repair
+#: model_terms:ir.ui.view,arch_db:repair.view_partner_form
+#: model_terms:ir.ui.view,arch_db:repair.view_sale_order_form_inherit_repair
+msgid "Repairs"
+msgstr "수리"
+
 #. module: repair
 #. odoo-python
 #: code:addons/repair/models/stock_warehouse.py:0
@@ -1217,17 +1261,6 @@ msgstr "수리됨"
 #: model:ir.model.fields,field_description:repair.field_stock_lot__repaired_count
 msgid "Repaired count"
 msgstr "수리된 건수"
-
-#. module: repair
-#. odoo-python
-#: code:addons/repair/models/stock_warehouse.py:0
-#: model:ir.ui.menu,name:repair.menu_repair_order
-#: model:ir.ui.menu,name:repair.repair_menu
-#: model:stock.picking.type,name:repair.picking_type_warehouse0_repair
-#: model_terms:ir.ui.view,arch_db:repair.view_partner_form
-#: model_terms:ir.ui.view,arch_db:repair.view_sale_order_form_inherit_repair
-msgid "Repairs"
-msgstr "수리"
 
 #. module: repair
 #: model_terms:ir.ui.view,arch_db:repair.view_repair_order_form

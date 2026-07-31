@@ -26,6 +26,29 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_sale_mrp
+#, fuzzy
+msgid ""
+"\n"
+"Manage the inventory of your Kit products and display their availability "
+"status in your eCommerce store.\n"
+msgstr ""
+"To‘plamingizdagi mahsulotlar zaxirasini boshqaring va ularning mavjudlik "
+"holatini elektron tijorat do‘koningizda namoyish eting."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_sale_mrp
+#, fuzzy
+msgid "Kit Availability"
+msgstr "To‘plam mavjudligi"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_sale_mrp
+#, fuzzy
+msgid "Manage Kit product inventory & availability"
+msgstr "To‘plam mahsulotlari zaxirasi va mavjudligini boshqarish"
+
 #. module: website_sale_mrp
 #: model:ir.model.fields,field_description:website_sale_mrp.field_sale_order__display_name
 #, fuzzy

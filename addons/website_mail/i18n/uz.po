@@ -26,6 +26,28 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_mail
+#, fuzzy
+msgid ""
+"\n"
+"Module holding mail improvements for website. It holds the follow widget.\n"
+msgstr ""
+"Veb-sayt uchun pochta yaxshilanishlarini o‘z ichiga olgan modul. U kuzatuv "
+"vidjetini o‘z ichiga oladi."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_mail
+#, fuzzy
+msgid "Website Mail"
+msgstr "Veb-sayt elektron pochta"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_mail
+#, fuzzy
+msgid "Website Module for Mail"
+msgstr "Elektron pochta uchun veb-sayt moduli"
+
 #. module: website_mail
 #: model_terms:ir.ui.view,arch_db:website_mail.follow
 #, fuzzy

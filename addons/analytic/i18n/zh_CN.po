@@ -27,6 +27,33 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_analytic
+msgid ""
+"\n"
+"Module for defining analytic accounting object.\n"
+"===============================================\n"
+"\n"
+"In Odoo, analytic accounts are linked to general accounts but are treated\n"
+"totally independently. So, you can enter various different analytic "
+"operations\n"
+"that have no counterpart in the general financial accounts.\n"
+msgstr ""
+"\n"
+"用于定义分析会计对象的模块。\n"
+"===============================================\n"
+"\n"
+"在 Odoo 中，分析账户与普通账户有关联，但完全独立处理。\n"
+"完全独立。因此，您可以输入各种不同的分析操作\n"
+"在一般财务账户中没有对应的账户。\n"
+
+#. module: analytic
+#: model:ir.model.fields,field_description:analytic.field_res_config_settings__group_analytic_accounting
+#: model:ir.module.module,shortdesc:base.module_analytic
+#: model:res.groups,name:analytic.group_analytic_accounting
+msgid "Analytic Accounting"
+msgstr "分析会计"
+
 #. module: analytic
 #. odoo-python
 #: code:addons/analytic/models/analytic_account.py:0
@@ -137,12 +164,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:analytic.view_account_analytic_account_search
 msgid "Analytic Account"
 msgstr "分析账户"
-
-#. module: analytic
-#: model:ir.model.fields,field_description:analytic.field_res_config_settings__group_analytic_accounting
-#: model:res.groups,name:analytic.group_analytic_accounting
-msgid "Analytic Accounting"
-msgstr "分析会计"
 
 #. module: analytic
 #: model:ir.actions.act_window,name:analytic.action_account_analytic_account_form

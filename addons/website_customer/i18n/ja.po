@@ -24,6 +24,27 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_customer
+msgid ""
+"\n"
+"Publish your customers as business references on your website to attract new "
+"potential prospects.\n"
+msgstr ""
+"\n"
+"新しい潜在的な見込み客を引き付けるためにあなたのウェブサイトで"
+"ビジネスリファレンスとしてあなたの顧客を公開して下さい。\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_customer
+msgid "Customer References"
+msgstr "顧客リファレンス"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_customer
+msgid "Publish your customer references"
+msgstr "顧客の参照を公開する"
+
 #. module: website_customer
 #: model_terms:ir.ui.view,arch_db:website_customer.details
 msgid "<i class=\"oi me-2\" data-icon=\"chevron_backward\"/>Back to references"

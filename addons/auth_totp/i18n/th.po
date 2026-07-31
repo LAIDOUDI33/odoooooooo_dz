@@ -20,6 +20,43 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_auth_totp
+msgid ""
+"\n"
+"Two-Factor Authentication (TOTP)\n"
+"================================\n"
+"Allows users to configure two-factor authentication on their user account\n"
+"for extra security, using time-based one-time passwords (TOTP).\n"
+"\n"
+"Once enabled, the user will need to enter a 6-digit code as provided\n"
+"by their authenticator app before being granted access to the system.\n"
+"All popular authenticator apps are supported.\n"
+"\n"
+"Note: logically, two-factor prevents password-based RPC access for users\n"
+"where it is enabled. In order to be able to execute RPC scripts, the user\n"
+"can setup API keys to replace their main password.\n"
+msgstr ""
+"\n"
+"การยืนยันตัวตนแบบ 2 ขั้นตอน (TOTP)\n"
+"================================\n"
+"ช่วยให้ผู้ใช้สามารถกำหนดค่าการยืนยันตัวตนในบัญชีผู้ใช้ของพวกเขา\n"
+"เพื่อความปลอดภัยเพิ่มเติมโดยใช้รหัสผ่านครั้งเดียวที่ใช้เวลา (TOTP) \n"
+"\n"
+"เมื่อเปิดใช้งานแล้วผู้ใช้จะต้องป้อนรหัส 6 หลักที่ได้รับ\n"
+"จากแอปพลิเคชันการยืนยันตัวตนของพวกเขาก่อนที่จะได้รับสิทธิ์ในการเข้าถึงระบบ\n"
+"รองรับแอปพลิเคชันการยืนยันตัวตนที่ได้รับความนิยมทั้งหมด\n"
+"\n"
+"หมายเหตุ: ตามหลักการ การยืนยันตัวตนแบบ 2 ขั้นตอนจะป้องกันการเข้าถึง RPC ที่ใช้รหัสผ่านสำหรับผู้ใ"
+"ช้\n"
+"ที่เปิดใช้งาน ในการสามารถดำเนินการสคริปต์ RPC ผู้ใช้สามารถตั้งค่าคีย์ API เพื่อแทนที่รหัสผ่านหลักขอ"
+"งพวกเขาได้\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_auth_totp
+msgid "Two-Factor Authentication (TOTP)"
+msgstr "การยืนยันแบบสองขั้นตอน"
+
 #. module: auth_totp
 #. odoo-python
 #: code:addons/auth_totp/controllers/home.py:0

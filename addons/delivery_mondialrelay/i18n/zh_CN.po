@@ -1,0 +1,60 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * base
+#
+# Translators:
+# 山西清水欧度(QQ:54773801) <54773801@qq.com>, 2022
+# lonely落叶 <liu--qiong@hotmail.com>, 2022
+# Benson <Benson.Dr@Gmail.com>, 2022
+# 深圳 JM <3440895@qq.com>, 2022
+# Jeffery CHEN <jeffery9@gmail.com>, 2023
+# Emily Jia <eji@odoo.com>, 2023
+# Martin Trigaux, 2023
+# Raymond Yu <cl_yu@hotmail.com>, 2023
+# "Tiffany Chang (tic)" <tic@odoo.com>, 2025.
+# "Chloe Wang (chwa)" <chwa@odoo.com>, 2025, 2026.
+# 何彬 <vnsoft.he@gmail.com>, 2025.
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-12 08:36+0000\n"
+"PO-Revision-Date: 2026-06-21 12:58+0000\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"Language-Team: Chinese (Simplified Han script) <https://translate.odoo.com/"
+"projects/odoo-master/base/zh_Hans/>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.6.1\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_delivery_mondialrelay
+msgid " Let's choose a Point Relais® as shipping address "
+msgstr " 让我们选择一个罗莱斯®角作为送货地址 "
+
+#. module: base
+#: model:ir.module.module,description:base.module_delivery_mondialrelay
+msgid ""
+"\n"
+"This module allow your customer to choose a Point Relais® and use it as "
+"shipping address.\n"
+"This module doesn't implement the WebService. It is only the integration of "
+"the widget.\n"
+"\n"
+"Delivery price pre-configured is an example, you need to adapt the pricing's "
+"rules.\n"
+msgstr ""
+"\n"
+"该模块允许客户选择一个 Point Relais® 并将其用作送货地址。\n"
+"本模块不实现 WebService。它只是小部件的集成。\n"
+"\n"
+"预设交货价格只是一个示例，您需要调整定价规则。\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_delivery_mondialrelay
+msgid "delivery_mondialrelay"
+msgstr "送货时间"

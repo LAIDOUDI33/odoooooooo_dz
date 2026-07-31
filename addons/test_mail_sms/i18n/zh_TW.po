@@ -1,0 +1,47 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * base
+#
+# Translators:
+# Wil Odoo, 2025
+# Tony Ng, 2025
+#
+# "Dylan Kiss (dyki)" <dyki@odoo.com>, 2025.
+# "Tony Ng (ngto)" <ngto@odoo.com>, 2025, 2026.
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server saas~18.3+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-12 08:36+0000\n"
+"PO-Revision-Date: 2026-06-21 17:54+0000\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"Language-Team: Chinese (Traditional Han script) <https://translate.odoo.com/"
+"projects/odoo-master/base/zh_Hant/>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.6.1\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_test_mail_sms
+msgid "SMS Tests"
+msgstr "短訊測試"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_test_mail_sms
+msgid "SMS Tests: performances and tests specific to SMS"
+msgstr "SMS 測試：專門針對 SMS 的性能和測試"
+
+#. module: base
+#: model:ir.module.module,description:base.module_test_mail_sms
+msgid ""
+"This module contains tests related to SMS. Those are\n"
+"present in a separate module as it contains models used only to perform\n"
+"tests independently to functional aspects of other models. "
+msgstr ""
+"本模塊包含與 SMS 相關的測試。這些測試\n"
+"在另一個模塊中，因為它包含的模型僅用於執行與其他模型功能方面無關的測試。\n"
+"獨立於其他模型功能方面的測試。 "

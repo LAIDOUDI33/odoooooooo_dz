@@ -24,6 +24,34 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_check_printing
+msgid ""
+"\n"
+"This module offers the basic functionalities to make payments by printing "
+"checks.\n"
+"It must be used as a dependency for modules that provide country-specific "
+"check templates.\n"
+"The check settings are located in the accounting journals configuration "
+"page.\n"
+msgstr ""
+"\n"
+"Modul ini menawarkan fungsionalitas dasar untuk membuat pembayaran dengan "
+"mencetak cek.\n"
+"Modul ini harus digunakan sebagai ketergantungan untuk modul yang "
+"menyediakan templat cek yang spesifik untuk negara mereka.\n"
+"Pengaturan cek berada di halaman konfigurasi jurnal akuntansi.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_check_printing
+msgid "Check Printing Base"
+msgstr "Check Printing Base"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_account_check_printing
+msgid "Check printing basic features"
+msgstr "Periksa fitur-fitur dasar pencetakan"
+
 #. module: account_check_printing
 #. odoo-python
 #: code:addons/account_check_printing/models/account_journal.py:0

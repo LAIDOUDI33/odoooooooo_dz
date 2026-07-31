@@ -20,6 +20,27 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_timesheet
+msgid ""
+"\n"
+"When hiding the timesheets in the portal, this module allows also hiding "
+"timesheet information on other records.\n"
+msgstr ""
+"\n"
+"Khi ẩn bảng chấm công trên cổng thông tin, phân hệ này cũng cho phép ẩn "
+"thông tin bảng chấm công trên các bản ghi khác.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_timesheet
+msgid "Allow hiding timesheet information in the portal"
+msgstr "Cho phép ẩn thông tin bảng chấm công trên cổng thông tin"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_timesheet
+msgid "Hide Portal Timesheet Information"
+msgstr "Ẩn thông tin bảng chấm công trên cổng thông tin"
+
 #. module: website_timesheet
 #: model:ir.model,name:website_timesheet.model_account_analytic_line
 msgid "Analytic Line"

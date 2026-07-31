@@ -22,6 +22,21 @@ msgstr ""
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_loyalty_delivery
+msgid "Adds free shipping mechanism in sales orders"
+msgstr "Добавляет механизм бесплатной доставки в заказы на продажу"
+
+#. module: base
+#: model:ir.module.module,description:base.module_sale_loyalty_delivery
+msgid "Integrate free shipping in sales orders."
+msgstr "Интеграция бесплатной доставки в заказы на продажу."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_loyalty_delivery
+msgid "Sale Loyalty - Delivery"
+msgstr "Лояльность продаж — Доставка"
+
 #. module: sale_loyalty_delivery
 #. odoo-python
 #: code:addons/sale_loyalty_delivery/models/loyalty_reward.py:0

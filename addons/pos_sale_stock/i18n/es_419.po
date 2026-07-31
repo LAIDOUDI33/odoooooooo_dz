@@ -19,6 +19,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_sale_stock
+msgid "Link module between PoS Stock and Sales"
+msgstr "Módulo de enlace entre Inventario de PdV y Ventas"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_sale_stock
+msgid "POS - Sales Stock"
+msgstr "PdV - Inventario de ventas"
+
 #. module: pos_sale_stock
 #: model_terms:ir.ui.view,arch_db:pos_sale_stock.message_body
 msgid "Delivered from"

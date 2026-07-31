@@ -26,6 +26,31 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_html_builder
+#, fuzzy
+msgid ""
+"\n"
+"This addon contains a generic html builder application. It is designed to "
+"be\n"
+"used by the website builder and mass mailing editor.\n"
+msgstr ""
+"Ushbu qo‘shimcha umumiy HTML yaratuvchi ilovasini o‘z ichiga oladi. U veb-"
+"sayt quruvchisi va ommaviy pochta muharriri tomonidan foydalanish uchun "
+"mo‘ljallangan."
+
+#. module: base
+#: model:ir.module.module,summary:base.module_html_builder
+#, fuzzy
+msgid "Generic html builder"
+msgstr "Umumiy HTML konstruktori"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_html_builder
+#, fuzzy
+msgid "HTML Builder"
+msgstr "HTML yaratuvchi"
+
 #. module: html_builder
 #. odoo-javascript
 #: code:addons/html_builder/static/src/plugins/image/image_format_option_plugin.js:0

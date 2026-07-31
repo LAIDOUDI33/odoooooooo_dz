@@ -26,6 +26,23 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_snailmail
+msgid ""
+"\n"
+"Allows users to send documents by post\n"
+"=====================================================\n"
+msgstr ""
+"\n"
+"Permite utilizatorilor să trimită documente prin poștă\n"
+"=====================================================\n"
+
+#. module: snailmail
+#: model:iap.service,name:snailmail.iap_service_snailmail
+#: model:ir.module.module,shortdesc:base.module_snailmail
+msgid "Snail Mail"
+msgstr "Poștă"
+
 #. module: snailmail
 #: model:ir.model.fields.selection,name:snailmail.selection__snailmail_letter__error_code__attachment_error
 msgid "ATTACHMENT_ERROR"
@@ -395,11 +412,6 @@ msgstr "Trimis"
 #: model:ir.model.fields,field_description:snailmail.field_snailmail_letter__user_id
 msgid "Sent by"
 msgstr "Trimis de către"
-
-#. module: snailmail
-#: model:iap.service,name:snailmail.iap_service_snailmail
-msgid "Snail Mail"
-msgstr ""
 
 #. module: snailmail
 #. odoo-python

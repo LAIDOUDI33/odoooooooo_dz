@@ -23,6 +23,16 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_adyen
+msgid "Integrate your POS with an Adyen payment terminal"
+msgstr "將 Adyen 付款終端機整合至你的 POS 系統"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_adyen
+msgid "POS Adyen"
+msgstr "POS Adyen"
+
 #. module: pos_adyen
 #: model_terms:ir.ui.view,arch_db:pos_adyen.res_config_settings_view_form
 msgid "Add tip through payment terminal (Adyen)"

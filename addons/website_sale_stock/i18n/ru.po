@@ -22,6 +22,35 @@ msgstr ""
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_sale_stock
+msgid ""
+"\n"
+"Manage the inventory of your products and display their availability status "
+"in your eCommerce store.\n"
+"In case of stockout, you can decide to block further sales or to keep "
+"selling.\n"
+"A default behavior can be selected in the Website settings.\n"
+"Then it can be made specific at the product level.\n"
+msgstr ""
+"\n"
+"Управляйте запасами товаров и отображайте их статус наличия в вашем интернет-"
+"магазине.\n"
+"В случае отсутствия товара на складе вы можете запретить или разрешить "
+"дальнейшие продажи.\n"
+"Поведение по умолчанию можно выбрать в настройках сайта.\n"
+"Затем его можно настроить для каждого товара отдельно.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_sale_stock
+msgid "Manage product inventory & availability"
+msgstr "Управление запасами и наличием продукции"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_sale_stock
+msgid "Product Availability"
+msgstr "Наличие продукта"
+
 #. module: website_sale_stock
 #. odoo-javascript
 #: code:addons/website_sale_stock/static/src/js/product_card/product_card.js:0

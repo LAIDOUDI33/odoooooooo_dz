@@ -21,6 +21,32 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_account
+msgid ""
+"\n"
+"Allows the computation of some section for the project profitability\n"
+"==================================================================================================\n"
+"This module allows the computation of the 'Vendor Bills', 'Other Costs' and "
+"'Other Revenues' section for the project profitability, in the project "
+"update view.\n"
+msgstr ""
+"\n"
+"يسمح باحتساب جزء محدد لمدى ربحية المشروع\n"
+"==================================================================================================\n"
+"يسمح هذا التقرير باحتساب 'فواتير الموردين'، 'التكاليف الأخرى' وقسم 'الإيرادات "
+"الأخرى' من أجل ربحية المشروع في نافذة عرض تحديث المشروع.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_account
+msgid "Project - Account"
+msgstr "المشروع - الحساب"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_account
+msgid "project profitability items computation"
+msgstr "احتساب عناصر ربحية المشروع"
+
 #. module: project_account
 #: model:ir.embedded.actions,name:project_account.project_embedded_action_analytic_items
 #: model:ir.embedded.actions,name:project_account.project_embedded_action_analytic_items_dashboard

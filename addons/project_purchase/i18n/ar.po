@@ -21,6 +21,16 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_project_purchase
+msgid "Monitor purchase in project"
+msgstr "قم بمراقبة المشتريات في المشاريع"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_purchase
+msgid "Project Purchase"
+msgstr "المشتريات للمشروع"
+
 #. module: project_purchase
 #: model:product.template,name:project_purchase.product_product_bricks_product_template
 msgid "Bricks"

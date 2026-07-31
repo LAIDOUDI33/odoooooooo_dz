@@ -26,6 +26,26 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_event_sale
+#, fuzzy
+msgid ""
+"\n"
+"Sell event tickets through eCommerce app.\n"
+msgstr "eCommerce ilovasi orqali tadbir chiptalarini sotish."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_event_sale
+#, fuzzy
+msgid "Online Event Ticketing"
+msgstr "Onlayn tadbir chiptalarini sotish"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_event_sale
+#, fuzzy
+msgid "Sell event tickets online"
+msgstr "Tadbir chiptalarini onlayn sotish"
+
 #. module: website_event_sale
 #: model_terms:ir.ui.view,arch_db:website_event_sale.event_confirmation
 #, fuzzy

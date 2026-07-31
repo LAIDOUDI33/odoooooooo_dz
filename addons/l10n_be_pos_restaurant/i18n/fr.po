@@ -19,6 +19,11 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_be_pos_restaurant
+msgid "Belgian POS Restaurant Localization"
+msgstr "Localisation pour le PdV Restaurant belge"
+
 #. module: l10n_be_pos_restaurant
 #: model:ir.model,name:l10n_be_pos_restaurant.model_account_chart_template
 msgid "Account Chart Template"

@@ -21,6 +21,28 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 5.16.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_qa
+msgid ""
+"\n"
+"This is the base module to manage the accounting chart for Qatar in Odoo.\n"
+"==============================================================================\n"
+"Qatar accounting basic charts and localization.\n"
+"Activates:\n"
+"- Chart of accounts\n"
+msgstr ""
+"\n"
+"هذا هو التطبيق الأساسي لإدارة شجرة الحسابات لقطر في أودو.\n"
+"==============================================================================\n"
+"شجرة الحسابات الأساسية والأقلمة للمحاسبة القطرية.\n"
+"تؤدي إلى تنشيط كل من:\n"
+"- شجرة الحسابات\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_qa
+msgid "Qatar - Accounting"
+msgstr "قطر - المحاسبة"
+
 #. module: l10n_qa
 #: model:ir.model,name:l10n_qa.model_account_chart_template
 msgid "Account Chart Template"

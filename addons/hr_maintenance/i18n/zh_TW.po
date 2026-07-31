@@ -22,6 +22,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_maintenance
+msgid ""
+"\n"
+"Bridge between HR and Maintenance."
+msgstr ""
+"\n"
+"人力資源與維護保養之間的橋樑。"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_maintenance
+msgid "Equipment, Assets, Internal Hardware, Allocation Tracking"
+msgstr "設備、資產、內部硬件、分配跟蹤"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_maintenance
+msgid "Maintenance - HR"
+msgstr "維修 - HR"
+
 #. module: hr_maintenance
 #. odoo-python
 #: code:addons/hr_maintenance/models/hr_employee_departure.py:0

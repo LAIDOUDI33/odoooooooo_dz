@@ -26,6 +26,18 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_auth_timeout
+#, fuzzy
+msgid "Ask for authentication after user inactivity"
+msgstr "Foydalanuvchi faolsizligidan so‘ng autentifikatsiyani so‘rash"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_auth_timeout
+#, fuzzy
+msgid "Auth Timeout"
+msgstr "Autentifikatsiya vaqti"
+
 #. module: auth_timeout
 #: model:ir.model,name:auth_timeout.model_res_groups
 #, fuzzy

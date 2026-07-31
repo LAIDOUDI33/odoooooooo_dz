@@ -26,6 +26,47 @@ msgstr ""
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_stock
+msgid ""
+"\n"
+"Manage sales quotations and orders\n"
+"==================================\n"
+"\n"
+"This module makes the link between the sales and warehouses management "
+"applications.\n"
+"\n"
+"Preferences\n"
+"-----------\n"
+"* Shipping: Choice of delivery at once or partial delivery\n"
+"* Invoicing: choose how invoices will be paid\n"
+"* Incoterms: International Commercial terms\n"
+"\n"
+msgstr ""
+"\n"
+"Gestion des devis de vente et des commandes\n"
+"===========================================\n"
+"\n"
+"Ce module fait le lien entre les ventes et les applications de gestion des "
+"entrepôts.\n"
+"\n"
+"Paramètres\n"
+"-----------\n"
+"* Expédition : Choix de la livraison en une fois ou une livraison partielle\n"
+"* Facturation : Choix des modes de paiement des factures\n"
+"* Incoterms : Normes du commerce international\n"
+"\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_stock
+msgid "Quotation, Sales Orders, Delivery & Invoicing Control"
+msgstr "Devis, commandes clients, livraison et contrôle des factures"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_stock
+msgid "Sales and Warehouse Management"
+msgstr "Gestion des ventes et des entrepôts"
+
 #. module: sale_stock
 #: model:ir.actions.report,print_report_name:sale_stock.action_report_return_label
 msgid "\"Return - %s\" % (object.name)"

@@ -21,6 +21,26 @@ msgstr ""
 "|| n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_event_booth
+msgid ""
+"\n"
+"Display your booths on your website for the users to register.\n"
+msgstr ""
+"\n"
+"Wyświetlaj stoiska na swojej stronie internetowej, aby użytkownicy mogli się "
+"zarejestrować.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_event_booth
+msgid "Events, display your booths on your website"
+msgstr "Wydarzenia, wyświetl stoiska na swojej stronie internetowej"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_event_booth
+msgid "Online Event Booths"
+msgstr "Stoiska eventowe online"
+
 #. module: website_event_booth
 #: model_terms:ir.ui.view,arch_db:website_event_booth.event_booth_registration
 msgid "<i class=\"oi me-1\" data-icon=\"map\"/>\"View Plan"

@@ -19,6 +19,50 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_pos_dpopay
+msgid ""
+"\n"
+"Allow DPO POS payments\n"
+"==============================\n"
+"\n"
+"It supports all currencies supported by the terminal device — primarily for "
+"use in the **African region**.\n"
+"It enables customers to pay for their orders using debit/credit cards and "
+"Mobile Money through DPO POS terminals.\n"
+"A DPO merchant account is required to process transactions.\n"
+"Features include:\n"
+"\n"
+"* Quick payments by swiping, scanning, or tapping your credit/debit card or "
+"Mobile Money (Airtel Money / M-Pesa) at the payment terminal.\n"
+"* Supported cards: Visa, MasterCard, American Express etc.\n"
+msgstr ""
+"\n"
+"Autoriser les paiements DPO sur le point de vente\n"
+"==============================\n"
+"\n"
+"Prend en charge toutes les devises compatibles avec le terminal — "
+"principalement pour une utilisation en Afrique.\n"
+"Permet aux clients de régler leurs commandes par carte de débit/crédit ou "
+"via Mobile Money à l’aide des terminaux DPO du point de vente.\n"
+"Un compte marchand DPO est requis pour traiter les transactions.\n"
+"Fonctionnalités :\n"
+"\n"
+"* Paiements rapides en insérant, scannant ou approchant votre carte de "
+"crédit/débit ou Mobile Money (Airtel Money / M-Pesa) sur le terminal de "
+"paiement.\n"
+"* Cartes prises en charge : Visa, MasterCard, American Express, etc.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_dpopay
+msgid "Integrate your POS with DPO payment terminal."
+msgstr "Intégrez votre point de vente à un terminal de paiement DPO."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_dpopay
+msgid "PoS DPO Pay"
+msgstr "Point de vente DPO Pay"
+
 #. module: pos_dpopay
 #: model:ir.model.fields,help:pos_dpopay.field_pos_payment_method__dpopay_bearer_token
 msgid ""

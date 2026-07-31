@@ -23,6 +23,33 @@ msgstr ""
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_account
+msgid ""
+"\n"
+"Allows the computation of some section for the project profitability\n"
+"==================================================================================================\n"
+"This module allows the computation of the 'Vendor Bills', 'Other Costs' and "
+"'Other Revenues' section for the project profitability, in the project "
+"update view.\n"
+msgstr ""
+"\n"
+"Разрешить рассчитывать некоторые разделы для рентабельности проекта\n"
+"==================================================================================================\n"
+"Этот модуль позволяет рассчитывать разделы \"Счета поставщиков\", \"Прочие "
+"затраты\" и \"Прочие доходы\" для рентабельности проекта в представлении "
+"обновления проекта.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_account
+msgid "Project - Account"
+msgstr "Проект — Бухгалтерия"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_account
+msgid "project profitability items computation"
+msgstr "расчет статей рентабельности проекта"
+
 #. module: project_account
 #: model:ir.embedded.actions,name:project_account.project_embedded_action_analytic_items
 #: model:ir.embedded.actions,name:project_account.project_embedded_action_analytic_items_dashboard

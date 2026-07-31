@@ -20,6 +20,36 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_om
+msgid ""
+"\n"
+"Oman Accounting Module\n"
+"=================================================================\n"
+"Oman accounting basic charts and localization.\n"
+"Activates:\n"
+"- Chart of Accounts\n"
+"- Taxes\n"
+"- VAT Return\n"
+"- Fiscal Positions\n"
+"- States\n"
+msgstr ""
+"\n"
+"تطبيق المحاسبة في عُمان\n"
+"=================================================================\n"
+"شجرة الحسابات الأساسية للمحاسبة والأقلمة المحاسبية في عُمان.\n"
+"يقوم بتفعيل كل من:\n"
+"- شجرة الحسابات\n"
+"- الضرائب\n"
+"- الإقرار الضريبي\n"
+"- الأوضاع المالية\n"
+"- الحالات\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_om
+msgid "Oman - Accounting"
+msgstr "عُمان - المحاسبة"
+
 #. module: l10n_om
 #: model:ir.model,name:l10n_om.model_account_chart_template
 msgid "Account Chart Template"

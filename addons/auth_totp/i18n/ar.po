@@ -21,6 +21,45 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_auth_totp
+msgid ""
+"\n"
+"Two-Factor Authentication (TOTP)\n"
+"================================\n"
+"Allows users to configure two-factor authentication on their user account\n"
+"for extra security, using time-based one-time passwords (TOTP).\n"
+"\n"
+"Once enabled, the user will need to enter a 6-digit code as provided\n"
+"by their authenticator app before being granted access to the system.\n"
+"All popular authenticator apps are supported.\n"
+"\n"
+"Note: logically, two-factor prevents password-based RPC access for users\n"
+"where it is enabled. In order to be able to execute RPC scripts, the user\n"
+"can setup API keys to replace their main password.\n"
+msgstr ""
+"\n"
+"المصادقة ثنائية العوامل (TOTP)\n"
+"================================\n"
+"يتيح للمستخدمين تهيئة المصادقة ثنائية العوامل في حساب المستخدم الخاص بهم\n"
+"للمزيد من الأمان، باستخدام كلمات السر المؤقتة لمرة واحدة (TOTP).\n"
+"\n"
+"بمجرد أن قد تم تفعيلها، سيحتاج المستخدم إلى إدخال رمز مكون من 6 خانات كما هم "
+"مقدم\n"
+"من قِبَل تطبيق المصادقة، قبل أن يتم منحك صلاحية الوصول إلى النظام.\n"
+"كافة تطبيقات المصادقة المعروفة مدعومة.\n"
+"\n"
+"ملاحظة: منطقياً، تمنع المصادقة ثنائية العوامل وصول المستخدمين عن طريق إجراء "
+"النداء البعيد (RPC) المبني على كلمة المرور\n"
+"عندما تكون المصادقة مفعلة. حتى تكون قادراً على تنفيذ نصوص إجراء النداء البعيد "
+"(RPC)، بوسع المستخدم\n"
+"ضبط مفاتيح الواجهة البرمجية للتطبيق لاستبدال كلمة السر الأساسية.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_auth_totp
+msgid "Two-Factor Authentication (TOTP)"
+msgstr "المصادقة ثنائية العوامل (TOTP)"
+
 #. module: auth_totp
 #. odoo-python
 #: code:addons/auth_totp/controllers/home.py:0

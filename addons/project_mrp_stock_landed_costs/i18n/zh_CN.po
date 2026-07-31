@@ -19,6 +19,16 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_mrp_stock_landed_costs
+msgid "Project MRP Landed Costs"
+msgstr "项目MRP到岸成本"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_project_mrp_stock_landed_costs
+msgid "Technical Bridge"
+msgstr "技术网桥"
+
 #. module: project_mrp_stock_landed_costs
 #: model:ir.model.fields,field_description:project_mrp_stock_landed_costs.field_stock_valuation_adjustment_lines__display_name
 msgid "Display Name"

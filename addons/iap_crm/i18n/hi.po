@@ -19,6 +19,17 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_iap_crm
+#: model:ir.module.module,summary:base.module_iap_crm
+msgid "Bridge between IAP and CRM"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_iap_crm
+msgid "IAP / CRM"
+msgstr ""
+
 #. module: iap_crm
 #: model:ir.model,website_form_label:iap_crm.model_crm_lead
 #, fuzzy

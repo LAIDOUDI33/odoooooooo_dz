@@ -20,6 +20,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_project_mrp
+msgid "Monitor MRP using project"
+msgstr "Monitora la produzione con l'aiuto del progetto"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_mrp
+msgid "MRP Project"
+msgstr "Progetto MRP"
+
 #. module: project_mrp
 #: model_terms:ir.ui.view,arch_db:project_mrp.mrp_production_form_view_inherit_project_mrp
 msgid "<span class=\"o_stat_text\">Project</span>"

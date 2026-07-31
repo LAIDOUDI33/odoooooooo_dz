@@ -24,6 +24,31 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_skills_slides
+msgid ""
+"\n"
+"E-learning and Skills for HR\n"
+"============================\n"
+"\n"
+"This module add completed courses to resume for employees.\n"
+msgstr ""
+"\n"
+"Học online và Kỹ năng cho Nhân sự\n"
+"============================\n"
+"\n"
+"Phân hệ này bổ sung các khóa học đã hoàn thành vào CV của nhân viên.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_skills_slides
+msgid "Add completed courses to resume of your employees"
+msgstr "Thêm các khóa học đã hoàn thành vào CV của nhân viên"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_skills_slides
+msgid "Skills e-learning"
+msgstr "Kỹ năng học online"
+
 #. module: hr_skills_slides
 #. odoo-python
 #: code:addons/hr_skills_slides/models/hr_employee.py:0

@@ -19,6 +19,11 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_gelato_stock
+msgid "Gelato/Stock bridge"
+msgstr ""
+
 #. module: sale_gelato_stock
 #: model:ir.model.fields,field_description:sale_gelato_stock.field_sale_order_line__display_name
 msgid "Display Name"

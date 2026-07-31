@@ -24,6 +24,27 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_customer
+msgid ""
+"\n"
+"Publish your customers as business references on your website to attract new "
+"potential prospects.\n"
+msgstr ""
+"\n"
+"เผยแพร่ลูกค้าของคุณเป็นข้อมูลอ้างอิงทางธุรกิจบนเว็บไซต์ของคุณ เพื่อดึงดูดลูกค้าเป้าหมายเป็นลูกค้ารายใ"
+"หม่\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_customer
+msgid "Customer References"
+msgstr "อ้างอิงลูกค้า"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_customer
+msgid "Publish your customer references"
+msgstr "อ้างอิงลูกค้า"
+
 #. module: website_customer
 #: model_terms:ir.ui.view,arch_db:website_customer.details
 msgid "<i class=\"oi me-2\" data-icon=\"chevron_backward\"/>Back to references"

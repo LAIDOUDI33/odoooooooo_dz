@@ -22,6 +22,17 @@ msgstr ""
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_mass_mailing_crm_sms
+msgid "Add lead / opportunities info on mass mailing sms"
+msgstr "Добавьте информацию о лидах/возможностях в массовую SMS-рассылку"
+
+#. module: base
+#: model:ir.module.module,description:base.module_mass_mailing_crm_sms
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_crm_sms
+msgid "Mass mailing sms on lead / opportunities"
+msgstr "Массовая рассылка SMS по лидам / возможностям"
+
 #. module: mass_mailing_crm_sms
 #: model:ir.model.fields,field_description:mass_mailing_crm_sms.field_utm_campaign__display_name
 msgid "Display Name"

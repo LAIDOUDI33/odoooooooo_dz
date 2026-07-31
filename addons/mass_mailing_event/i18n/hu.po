@@ -23,6 +23,22 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_mass_mailing_event
+msgid ""
+"\n"
+"Mass mail event attendees\n"
+"=========================\n"
+"\n"
+"Bridge module adding UX requirements to ease mass mailing of event "
+"attendees.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_event
+msgid "Mass mailing on attendees"
+msgstr ""
+
 #. module: mass_mailing_event
 #: model_terms:ir.ui.view,arch_db:mass_mailing_event.event_event_view_form_inherit_mass_mailing
 msgid "Contact Attendees"

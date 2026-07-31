@@ -23,6 +23,31 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_board
+msgid ""
+"\n"
+"Lets the user create a custom dashboard.\n"
+"========================================\n"
+"\n"
+"Allows users to create custom dashboard.\n"
+msgstr ""
+"\n"
+"อนุญาตให้ผู้ใช้สร้างแดชบอร์ดที่กำหนดเอง\n"
+"========================================\n"
+"\n"
+"อนุญาตให้ผู้ใช้สร้างแดชบอร์ดที่กำหนดเอง\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_board
+msgid "Build your own dashboards"
+msgstr "สร้างแดชบอร์ดของคุณเอง"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_board
+msgid "Dashboards"
+msgstr "แดชบอร์ด"
+
 #. module: board
 #. odoo-javascript
 #: code:addons/board/static/src/board_controller.xml:0

@@ -26,6 +26,42 @@ msgstr ""
 "(n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_product_expiry
+msgid ""
+"\n"
+"Track different dates on products and production lots.\n"
+"======================================================\n"
+"\n"
+"Following dates can be tracked:\n"
+"-------------------------------\n"
+"    - end of life\n"
+"    - best before date\n"
+"    - removal date\n"
+"    - alert date\n"
+"\n"
+"Also implements the removal strategy First Expiry First Out (FEFO) widely "
+"used, for example, in food industries.\n"
+msgstr ""
+"\n"
+"Відслідковування різних дат на товарах та виробничих партіях.\n"
+"======================================================\n"
+"\n"
+"Відстежуються наступні дати:\n"
+"------------------------------\n"
+"     - кінець терміну дії\n"
+"     - краще вжити до дати\n"
+"     - дата видалення\n"
+"     - дата сповіщення\n"
+"\n"
+"Також реалізується стратегія видалення First Expiry First Out (FEFO), що "
+"широко використовується, наприклад, у харчовій промисловості.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_product_expiry
+msgid "Products Expiration Date"
+msgstr "Термін придатності товарів"
+
 #. module: product_expiry
 #. odoo-python
 #: code:addons/product_expiry/models/production_lot.py:0

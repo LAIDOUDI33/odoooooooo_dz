@@ -19,6 +19,20 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_self_order_razorpay
+msgid ""
+"Addon for the Self Order App that allows customers to pay by Razorpay POS "
+"Terminal."
+msgstr ""
+"Addon für Selbstbestellungsapp, das es Kunden erlaubt, per Razorpay-POS-"
+"Terminal zu bezahlen."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_self_order_razorpay
+msgid "POS Self Order Razorpay"
+msgstr "Kassensystem Selbstbestellung Razorpay"
+
 #. module: pos_self_order_razorpay
 #: model:ir.model.fields,field_description:pos_self_order_razorpay.field_pos_payment_method__display_name
 msgid "Display Name"

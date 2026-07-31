@@ -23,6 +23,20 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_timesheet_attendance
+msgid ""
+"\n"
+"Module linking the attendance module to the timesheet app.\n"
+msgstr ""
+"\n"
+"การเชื่อมโยงโมดูลการเข้างานกับแอประบบบันทึกเวลา\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_timesheet_attendance
+msgid "Timesheets/attendances reporting"
+msgstr "รายงานระบบบันทึกเวลา/การเข้างาน"
+
 #. module: hr_timesheet_attendance
 #: model:ir.model.fields,field_description:hr_timesheet_attendance.field_hr_timesheet_attendance_report__attendance_cost
 msgid "Attendance Cost"

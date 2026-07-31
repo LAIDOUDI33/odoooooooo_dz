@@ -28,6 +28,36 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_crm
+msgid ""
+"\n"
+"Add capability to your website forms to generate leads or opportunities in "
+"the CRM app.\n"
+"Forms has to be customized inside the *Website Builder* in order to generate "
+"leads.\n"
+"\n"
+"This module includes contact phone and mobile numbers validation."
+msgstr ""
+"\n"
+"Lisää verkkosivusi lomakkeisiin mahdollisuus luoda liidi tai "
+"myyntimahdollisuus CRM-sovellukseen.\n"
+"Lomakkeet on muokattava käyttäen *Verkkosivun rakennustyökalu*, jotta ne "
+"voivat luoda liidejä.\n"
+"\n"
+"Tämä moduuli sisältää yhteystietojen puhelin- ja matkapuhelinnumeroiden "
+"varmistuksen."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_crm
+msgid "Contact Form"
+msgstr "Yhteydenottolomake"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_crm
+msgid "Generate leads from a contact form"
+msgstr "Luo liidejä yhteydenottolomakkeelta"
+
 #. module: website_crm
 #: model:ir.model.fields,field_description:website_crm.field_website_visitor__lead_count
 msgid "# Leads"

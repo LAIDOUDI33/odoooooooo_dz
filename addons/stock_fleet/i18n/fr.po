@@ -21,6 +21,23 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_stock_fleet
+msgid "Stock Transport"
+msgstr "Transport de stock"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_stock_fleet
+msgid "Stock Transport: Dispatch Management System"
+msgstr "Transport de stock : Système de gestion des envois"
+
+#. module: base
+#: model:ir.module.module,description:base.module_stock_fleet
+msgid "Transport Management: organize packs in your fleet, or carriers."
+msgstr ""
+"Gestion du transport : organiser le transport avec votre parc automobile ou "
+"des transporteurs."
+
 #. module: stock_fleet
 #. odoo-python
 #: code:addons/stock_fleet/models/fleet_vehicle_model.py:0

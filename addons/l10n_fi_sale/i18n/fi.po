@@ -19,6 +19,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_fi_sale
+msgid "Finland - Sale"
+msgstr "Suomi - Myynti"
+
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_fi_sale
+msgid "Finland Sale"
+msgstr "Suomi, myynti"
+
 #. module: l10n_fi_sale
 #: model:ir.model.fields,field_description:l10n_fi_sale.field_sale_order__display_name
 msgid "Display Name"

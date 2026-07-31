@@ -29,6 +29,16 @@ msgstr ""
 "0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_payment
+msgid "Payment Engine"
+msgstr "Motor de pago"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_payment
+msgid "The payment engine used by payment provider modules."
+msgstr "El motor de pago que los módulos del proveedor de pagos utilizan."
+
 #. module: payment
 #. odoo-python
 #: code:addons/payment/models/payment_provider.py:0

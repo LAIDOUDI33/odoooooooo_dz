@@ -20,6 +20,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 5.14.3\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_ar_withholding
+msgid "Allows to register withholdings during the payment of an invoice."
+msgstr "Permite registrar retenciones durante el pago de una factura."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_ar_withholding
+msgid "Argentina - Payment Withholdings"
+msgstr "Argentina - Retenciones de pago"
+
 #. module: l10n_ar_withholding
 #. odoo-python
 #: code:addons/l10n_ar_withholding/models/l10n_ar_partner_tax.py:0

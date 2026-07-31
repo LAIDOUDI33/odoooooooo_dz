@@ -19,6 +19,34 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_update_tax_tags
+msgid ""
+"\n"
+"This module allows updating tax grids on existing accounting entries.\n"
+"In debug mode a button to update your entries' tax grids will be available\n"
+"in Accounting settings.\n"
+"This is typically useful after some legal changes were done on the tax "
+"report,\n"
+"requiring a new tax configuration.\n"
+msgstr ""
+"\n"
+"โมดูลนี้ช่วยให้สามารถอัปเดตกริดภาษีของรายการบัญชีที่มีอยู่ได้\n"
+"ในโหมดดีบัก ปุ่มสำหรับอัปเดตกริดภาษีของรายการของคุณจะพร้อมใช้งานใน\n"
+"การตั้งค่าบัญชี\n"
+"โดยปกติแล้ว ปุ่มนี้จะมีประโยชน์หลังจากมีการเปลี่ยนแปลงทางกฎหมายบางอย่างในรายงานภาษี ซึ่งต้องมีก"
+"ารกำหนดค่าภาษีใหม่\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_update_tax_tags
+msgid "Account - Allow updating tax grids"
+msgstr "บัญชี - อนุญาตให้อัปเดตตารางภาษี"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_account_update_tax_tags
+msgid "Allow updating tax grids on existing entries"
+msgstr "อนุญาตให้อัปเดตตารางภาษีในรายการที่มีอยู่"
+
 #. module: account_update_tax_tags
 #: model:ir.model.fields,field_description:account_update_tax_tags.field_account_update_tax_tags_wizard__company_id
 msgid "Company"

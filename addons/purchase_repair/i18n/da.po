@@ -21,6 +21,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_purchase_repair
+msgid "Keep track of linked purchase and repair orders"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_purchase_repair
+msgid "Purchase Repair"
+msgstr ""
+
 #. module: purchase_repair
 #: model:ir.model.fields,field_description:purchase_repair.field_repair_order__purchase_count
 msgid "Count of generated POs"

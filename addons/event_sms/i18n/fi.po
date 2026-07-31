@@ -21,6 +21,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_event_sms
+msgid "Schedule SMS in event management"
+msgstr "Aikatauluta tekstiviesti tapahtumanhallinnassa"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_event_sms
+msgid "SMS on Events"
+msgstr "Tapahtumien tekstiviestit"
+
 #. module: event_sms
 #: model:ir.model.fields,field_description:event_sms.field_event_mail__display_name
 #: model:ir.model.fields,field_description:event_sms.field_event_mail_registration__display_name

@@ -26,6 +26,51 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_stock_account
+msgid ""
+"\n"
+"WMS Accounting module\n"
+"======================\n"
+"This module makes the link between the 'stock' and 'account' modules and "
+"allows you to create accounting entries to value your stock movements\n"
+"\n"
+"Key Features\n"
+"------------\n"
+"* Stock Valuation (periodical or automatic)\n"
+"* Invoice from Picking\n"
+"\n"
+"Dashboard / Reports for Warehouse Management includes:\n"
+"------------------------------------------------------\n"
+"* Stock Inventory Value at given date (support dates in the past)\n"
+msgstr ""
+"\n"
+"Modul für Lagerverwaltung und Buchhaltung\n"
+"================================\n"
+"Dieses Modul stellt die Verbindung zwischen dem ¢„Lager“- und dem „"
+"Buchhaltung“-Modul her und ermöglicht es Ihnen, Ihre Lagerbuchungen zu "
+"bewerten.\n"
+"\n"
+"Haupteigenschaften\n"
+"-----------------------\n"
+"* Bestandsbewertung (periodisch oder automatisch)\n"
+"* Rechnung von der Kommisionierung\n"
+"\n"
+"Zusätzlich verfügbar im Dashboard und als Bericht:\n"
+"----------------------------------------------------------------\n"
+"* Lagerbestandswerte zu einem bestimmten Datum (Datum in der Vergangenheit "
+"wird unterstützt)\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_stock_account
+msgid "Inventory, Logistic, Valuation, Accounting"
+msgstr "Lager, Logistik, Bewertung, Buchhaltung"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_stock_account
+msgid "WMS Accounting"
+msgstr "Lagerbuchführung"
+
 #. module: stock_account
 #. odoo-python
 #: code:addons/stock_account/models/stock_quant.py:0

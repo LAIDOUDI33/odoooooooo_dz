@@ -21,6 +21,30 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_delivery_stock_picking_batch
+msgid ""
+"\n"
+"This module makes the link between the batch pickings and carrier "
+"applications.\n"
+"\n"
+"Allows to prepare batches depending on their carrier\n"
+msgstr ""
+"\n"
+"يمثل هذا التطبيق الرابطة بين عمليات انتقاء المنتجات وتطبيقات شركة الشحن.\n"
+"\n"
+"يتيح لك تحضير الدفعات بناءً على شركة الشحن.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_delivery_stock_picking_batch
+msgid "Batch Transfer, Carrier"
+msgstr "الشحنة المجمعة، شركة الشحن"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_delivery_stock_picking_batch
+msgid "Delivery Stock Picking Batch"
+msgstr "تسليم المخزون انتقاء الدفعة"
+
 #. module: delivery_stock_picking_batch
 #: model:ir.model.fields,help:delivery_stock_picking_batch.field_stock_picking_type__batch_max_weight
 msgid ""

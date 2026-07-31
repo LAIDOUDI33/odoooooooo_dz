@@ -23,6 +23,50 @@ msgstr ""
 "(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_repair
+msgid ""
+"\n"
+"The aim is to have a complete module to manage all products repairs.\n"
+"====================================================================\n"
+"\n"
+"The following topics are covered by this module:\n"
+"------------------------------------------------------\n"
+"    * Add/remove products in the reparation\n"
+"    * Impact for stocks\n"
+"    * Warranty concept\n"
+"    * Repair quotation report\n"
+"    * Notes for the technician and for the final customer\n"
+msgstr ""
+"\n"
+"Цель — создать полноценный модуль для управления ремонтом всех продуктов.\n"
+"====================================================================\n"
+"\n"
+"В этом модуле рассматриваются следующие темы:\n"
+"------------------------------------------------------\n"
+"    * Добавление/удаление продуктов в процессе ремонта\n"
+"    * Влияние на запасы\n"
+"    * Концепция гарантии\n"
+"    * Отчет о смете на ремонт\n"
+"    * Заметки для технического специалиста и конечного клиента\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_repair
+msgid "Repair damaged products"
+msgstr "Ремонт поврежденных изделий"
+
+#. module: repair
+#. odoo-python
+#: code:addons/repair/models/stock_warehouse.py:0
+#: model:ir.module.module,shortdesc:base.module_repair
+#: model:ir.ui.menu,name:repair.menu_repair_order
+#: model:ir.ui.menu,name:repair.repair_menu
+#: model:stock.picking.type,name:repair.picking_type_warehouse0_repair
+#: model_terms:ir.ui.view,arch_db:repair.view_partner_form
+#: model_terms:ir.ui.view,arch_db:repair.view_sale_order_form_inherit_repair
+msgid "Repairs"
+msgstr "Ремонты"
+
 #. module: repair
 #. odoo-python
 #: code:addons/repair/models/stock_warehouse.py:0
@@ -1218,17 +1262,6 @@ msgstr "Отремонтирован"
 #: model:ir.model.fields,field_description:repair.field_stock_lot__repaired_count
 msgid "Repaired count"
 msgstr "Количество отремонтированных"
-
-#. module: repair
-#. odoo-python
-#: code:addons/repair/models/stock_warehouse.py:0
-#: model:ir.ui.menu,name:repair.menu_repair_order
-#: model:ir.ui.menu,name:repair.repair_menu
-#: model:stock.picking.type,name:repair.picking_type_warehouse0_repair
-#: model_terms:ir.ui.view,arch_db:repair.view_partner_form
-#: model_terms:ir.ui.view,arch_db:repair.view_sale_order_form_inherit_repair
-msgid "Repairs"
-msgstr "Ремонты"
 
 #. module: repair
 #: model_terms:ir.ui.view,arch_db:repair.view_repair_order_form

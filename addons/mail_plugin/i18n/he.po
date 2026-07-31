@@ -20,6 +20,25 @@ msgstr ""
 "n % 10 == 0) ? 2 : 3));\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_mail_plugin
+msgid "Allows integration with mail plugins."
+msgstr "מאפשר אינטגרציה עם תוספי דואר."
+
+#. module: base
+#: model:ir.module.module,description:base.module_mail_plugin
+msgid ""
+"Integrate Odoo with your mailbox, get information about contacts directly "
+"inside your mailbox, log content of emails as internal notes"
+msgstr ""
+"שלב את Odoo עם תיבת הדואר שלך, קבל מידע על אנשי קשר ישירות בתוך תיבת הדואר "
+"שלך, רישום תוכן של מיילים כהערות פנימיות"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mail_plugin
+msgid "Mail Plugin"
+msgstr "תוסף דואר"
+
 #. module: mail_plugin
 #. odoo-python
 #: code:addons/mail_plugin/controllers/mail_plugin.py:0

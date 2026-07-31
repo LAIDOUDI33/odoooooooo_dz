@@ -26,6 +26,18 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_payment
+#, fuzzy
+msgid "Payment Engine"
+msgstr "To‘lov tizimi"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_payment
+#, fuzzy
+msgid "The payment engine used by payment provider modules."
+msgstr "To‘lov provayderi modullari tomonidan foydalaniladigan to‘lov tizimi."
+
 #. module: payment
 #. odoo-python
 #: code:addons/payment/models/payment_provider.py:0

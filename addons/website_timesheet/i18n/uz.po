@@ -26,6 +26,29 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_timesheet
+#, fuzzy
+msgid ""
+"\n"
+"When hiding the timesheets in the portal, this module allows also hiding "
+"timesheet information on other records.\n"
+msgstr ""
+"Portaldagi tabellarni yashirish paytida, ushbu modul boshqa yozuvlardagi "
+"tabel ma'lumotlarini ham yashirish imkoniyatini taqdim etadi."
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_timesheet
+#, fuzzy
+msgid "Allow hiding timesheet information in the portal"
+msgstr "Portalda vaqt jadvali ma'lumotlarini yashirishga ruxsat berish"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_timesheet
+#, fuzzy
+msgid "Hide Portal Timesheet Information"
+msgstr "Portal vaqt hisoboti ma'lumotlarini yashirish"
+
 #. module: website_timesheet
 #: model:ir.model,name:website_timesheet.model_account_analytic_line
 #, fuzzy

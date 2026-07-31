@@ -20,6 +20,24 @@ msgstr ""
 "|| n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_website_sms
+msgid "Allows to send sms to website visitor"
+msgstr "Pozwala na wysyłanie wiadomości sms do odwiedzających stronę"
+
+#. module: base
+#: model:ir.module.module,description:base.module_website_sms
+msgid ""
+"Allows to send sms to website visitor if the visitor is linked to a partner."
+msgstr ""
+"Umożliwia wysyłanie wiadomości sms do odwiedzającego witrynę, jeśli "
+"odwiedzający jest powiązany z partnerem."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_sms
+msgid "Send SMS to Visitor"
+msgstr "Wyślij SMS do odwiedzającego"
+
 #. module: website_sms
 #: model:ir.model.fields,field_description:website_sms.field_website_visitor__display_name
 msgid "Display Name"

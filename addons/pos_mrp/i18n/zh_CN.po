@@ -20,6 +20,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_pos_mrp
+msgid ""
+"\n"
+"This is a link module between Point of Sale and Mrp.\n"
+msgstr ""
+"\n"
+"这是一个连接POS和 Mrp 的模块。\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_mrp
+msgid "Link module between Point of Sale and Mrp"
+msgstr "POS和制造之间的连接模块"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_mrp
+msgid "pos_mrp"
+msgstr "POS与制造"
+
 #. module: pos_mrp
 #: model:ir.model.fields,field_description:pos_mrp.field_pos_order__display_name
 #: model:ir.model.fields,field_description:pos_mrp.field_pos_order_line__display_name

@@ -16,10 +16,12 @@ import typing
 from collections.abc import Collection, Iterable, Mapping
 from os.path import join as opj
 
-import odoo.addons
 import odoo.release as release
 import odoo.tools as tools
 import odoo.upgrade
+from odoo.tools.translate import get_po_paths, get_translations_for_references
+
+import odoo.addons
 
 if typing.TYPE_CHECKING:
     from unittest import TestCase
@@ -187,6 +189,7 @@ class Manifest(Mapping[str, typing.Any]):
         if not MODULE_NAME_RE.match(self.name):
             raise FileNotFoundError(f"Invalid module name: {self.name}")
         self.__manifest_content = manifest_content
+        self.__manifest_translations_by_po: dict[str, dict[str, str]] = {}
 
     @property
     def addons_path(self) -> str:
@@ -230,6 +233,39 @@ class Manifest(Mapping[str, typing.Any]):
         if (manifest['installable'] or manifest['assets']) and os.path.isdir(static_path):
             return static_path
         return None
+
+    def get_translations(self, langs: Iterable[str]) -> dict[str, dict[str, str]]:
+        """Get manifest translations for multiple languages.
+
+        Parsing is cached per PO path to reuse work across related locales,
+        e.g. ``fr_BE`` and ``fr_FR`` can share ``fr.po``.
+        """
+        reference_to_field = {
+            f'model:ir.module.module,description:base.module_{self.name}': 'description',
+            f'model:ir.module.module,shortdesc:base.module_{self.name}': 'shortdesc',
+            f'model:ir.module.module,summary:base.module_{self.name}': 'summary',
+        }
+        translations_by_lang: dict[str, dict[str, str]] = {}
+
+        for lang in dict.fromkeys(langs):
+            fields_for_lang: dict[str, str] = {}
+            for po_path in get_po_paths(self.name, lang):
+                po_translations = self.__manifest_translations_by_po.get(po_path)
+                if po_translations is None:
+                    refs = get_translations_for_references(po_path, reference_to_field.keys())
+                    po_translations = {}
+                    for ref, values in refs.items():
+                        field_name = reference_to_field[ref]
+                        for _msgid, msgstr in values.items():
+                            if msgstr:
+                                po_translations[field_name] = msgstr
+                    self.__manifest_translations_by_po[po_path] = po_translations
+                if not po_translations:
+                    continue
+                fields_for_lang.update(po_translations)
+            translations_by_lang[lang] = fields_for_lang
+
+        return translations_by_lang
 
     def __getitem__(self, key: str):
         if key in ('description', 'icon', 'addons_path', 'version', 'static_path'):

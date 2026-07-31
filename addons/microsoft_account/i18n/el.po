@@ -20,6 +20,19 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_microsoft_account
+msgid ""
+"\n"
+"The module adds Microsoft user in res user.\n"
+"===========================================\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_microsoft_account
+msgid "Microsoft Users"
+msgstr ""
+
 #. module: microsoft_account
 #: model:ir.model.fields,field_description:microsoft_account.field_microsoft_service__display_name
 #: model:ir.model.fields,field_description:microsoft_account.field_res_users__display_name

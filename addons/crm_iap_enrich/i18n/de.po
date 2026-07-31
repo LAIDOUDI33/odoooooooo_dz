@@ -24,6 +24,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_crm_iap_enrich
+msgid "Enrich Leads/Opportunities using email address domain"
+msgstr "Leads/Verkaufschance mithilfe der Domain der E-Mail-Adresse anreichern"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_crm_iap_enrich
+msgid "Lead Enrichment"
+msgstr "Lead-Anreicherung"
+
 #. module: crm_iap_enrich
 #: model_terms:ir.ui.view,arch_db:crm_iap_enrich.mail_message_lead_enrich_notfound
 msgid ""

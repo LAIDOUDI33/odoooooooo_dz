@@ -25,6 +25,22 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_auth_signup
+msgid ""
+"\n"
+"Allow users to sign up and reset their password\n"
+"===============================================\n"
+msgstr ""
+"\n"
+"Cho phép người dùng đăng ký và tạo lại mật khẩu\n"
+"===============================================\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_auth_signup
+msgid "Signup"
+msgstr "Đăng ký"
+
 #. module: auth_signup
 #: model_terms:ir.ui.view,arch_db:auth_signup.reset_password_email
 msgid ""

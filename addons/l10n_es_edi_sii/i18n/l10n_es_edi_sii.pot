@@ -15,6 +15,31 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_es_edi_sii
+msgid ""
+"\n"
+"This module sends the taxes information (mostly VAT) of the\n"
+"vendor bills and customer invoices to the SII.  It is called\n"
+"Procedimiento G417 - IVA. Llevanza de libros registro.  It is\n"
+"required for every company with a turnover of +6M€ and others can\n"
+"already make use of it.  The invoices are automatically\n"
+"sent after validation.\n"
+"\n"
+"How the information is sent to the SII depends on the\n"
+"configuration that is put in the taxes.  The taxes\n"
+"that were in the chart template (l10n_es) are automatically\n"
+"configured to have the right type.  It is possible however\n"
+"that extra taxes need to be created for certain exempt/no sujeta reasons.\n"
+"\n"
+"You need to configure your certificate and the tax agency.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_es_edi_sii
+msgid "Spain - SII EDI Suministro de Libros"
+msgstr ""
+
 #. module: l10n_es_edi_sii
 #: model:ir.model.fields.selection,name:l10n_es_edi_sii.selection__l10n_es_edi_sii_document__state__accepted
 msgid "Accepted"

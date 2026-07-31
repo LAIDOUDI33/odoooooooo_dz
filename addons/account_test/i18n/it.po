@@ -23,6 +23,39 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_test
+msgid ""
+"\n"
+"Asserts on accounting.\n"
+"======================\n"
+"With this module you can manually check consistencies and inconsistencies of "
+"accounting module from menu Reporting/Accounting/Accounting Tests.\n"
+"\n"
+"You can write a query in order to create Consistency Test and you will get "
+"the result of the test\n"
+"in PDF format which can be accessed by Menu Reporting -> Accounting Tests, "
+"then select the test\n"
+"and print the report from Print button in header area.\n"
+msgstr ""
+"\n"
+"Asserzioni nella contabilità.\n"
+"==========================\n"
+"Con questo modulo è possibile controllare in modo manuale coerenze e "
+"incoerenze del modulo di contabilità dal menù Rendicontazione/Contabilità/"
+"Test di contabilità.\n"
+"\n"
+"Per creare test di coerenza è possibile scrivere una query, ottenendo i "
+"risultati in formato PDF\n"
+"accessibile dal menù Rendicontazione → Test di contabilità. Selezionare "
+"quindi il test e stampare il \n"
+"resoconto dal pulsante Stampa nell'area di intestazione.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_test
+msgid "Accounting Consistency Tests"
+msgstr "Prove di coerenza della contabilità"
+
 #. module: account_test
 #: model_terms:ir.ui.view,arch_db:account_test.report_accounttest
 msgid ""

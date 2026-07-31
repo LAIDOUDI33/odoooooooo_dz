@@ -28,6 +28,51 @@ msgstr ""
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_stock_account
+msgid ""
+"\n"
+"WMS Accounting module\n"
+"======================\n"
+"This module makes the link between the 'stock' and 'account' modules and "
+"allows you to create accounting entries to value your stock movements\n"
+"\n"
+"Key Features\n"
+"------------\n"
+"* Stock Valuation (periodical or automatic)\n"
+"* Invoice from Picking\n"
+"\n"
+"Dashboard / Reports for Warehouse Management includes:\n"
+"------------------------------------------------------\n"
+"* Stock Inventory Value at given date (support dates in the past)\n"
+msgstr ""
+"\n"
+"Módulo financeiro do WMS\n"
+"======================\n"
+"Esse módulo faz a ligação entre os módulos de 'Estoque' e 'Financeiro' e "
+"permite que você crie lançamentos contábeis para avaliar as movimentações de "
+"estoque\n"
+"\n"
+"Principais recursos\n"
+"------------\n"
+"* Avaliação de estoque (periódica ou automática)\n"
+"* Faturamento a partir da separação\n"
+"\n"
+"Os painéis/relatórios para gerenciamento de armazém incluem:\n"
+"------------------------------------------------------\n"
+"* Valor do inventário de estoque em determinada data (suporta datas no "
+"passado)\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_stock_account
+msgid "Inventory, Logistic, Valuation, Accounting"
+msgstr "Inventário, Logística, Avaliação, Financeiro"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_stock_account
+msgid "WMS Accounting"
+msgstr "WMS Financeiro"
+
 #. module: stock_account
 #. odoo-python
 #: code:addons/stock_account/models/stock_quant.py:0

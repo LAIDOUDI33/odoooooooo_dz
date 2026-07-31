@@ -20,6 +20,23 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 5.16.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_cl
+msgid ""
+"\n"
+"Chilean accounting chart and tax localization.\n"
+"Plan contable chileno e impuestos de acuerdo a disposiciones vigentes.\n"
+msgstr ""
+"\n"
+"Plan de cuentas y localización de impuestos para Chile.\n"
+"Plan de cuentas chileno e impuestos de acuerdo a las disposiciones "
+"vigentes.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_cl
+msgid "Chile - Accounting"
+msgstr "Chile - Contabilidad"
+
 #. module: l10n_cl
 #: model:ir.model.fields,help:l10n_cl.field_res_partner__l10n_cl_sii_taxpayer_type
 #: model:ir.model.fields,help:l10n_cl.field_res_users__l10n_cl_sii_taxpayer_type

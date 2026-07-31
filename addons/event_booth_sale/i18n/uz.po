@@ -26,6 +26,28 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_event_booth_sale
+#, fuzzy
+msgid ""
+"\n"
+"Sell your event booths and track payments on sale orders.\n"
+msgstr ""
+"Tadbir xonalaringizni soting va sotuv buyurtmalari bo‘yicha to‘lovlarni "
+"kuzatib boring."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_event_booth_sale
+#, fuzzy
+msgid "Events Booths Sales"
+msgstr "Tadbir stendlari savdosi"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_event_booth_sale
+#, fuzzy
+msgid "Manage event booths sale"
+msgstr "Tadbir stendlari sotuvini boshqarish"
+
 #. module: event_booth_sale
 #: model_terms:ir.ui.view,arch_db:event_booth_sale.event_booth_view_form_from_event
 #, fuzzy

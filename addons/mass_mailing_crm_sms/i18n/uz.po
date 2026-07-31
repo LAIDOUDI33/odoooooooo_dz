@@ -26,6 +26,21 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_mass_mailing_crm_sms
+#, fuzzy
+msgid "Add lead / opportunities info on mass mailing sms"
+msgstr ""
+"Ommaviy SMS xabarlarida potensial mijozlar/imkoniyatlar ma'lumotlarini "
+"qo‘shing"
+
+#. module: base
+#: model:ir.module.module,description:base.module_mass_mailing_crm_sms
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_crm_sms
+#, fuzzy
+msgid "Mass mailing sms on lead / opportunities"
+msgstr "Potensial mijozlar/imkoniyatlarga ommaviy SMS yuborish"
+
 #. module: mass_mailing_crm_sms
 #: model:ir.model.fields,field_description:mass_mailing_crm_sms.field_utm_campaign__display_name
 #, fuzzy

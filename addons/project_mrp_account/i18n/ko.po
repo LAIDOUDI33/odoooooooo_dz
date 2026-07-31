@@ -20,6 +20,16 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_project_mrp_account
+msgid "Monitor MRP account using project"
+msgstr "프로젝트를 사용하여 MRP 계정 모니터링"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_mrp_account
+msgid "MRP Account Project"
+msgstr "MRP 계정 프로젝트"
+
 #. module: project_mrp_account
 #. odoo-python
 #: code:addons/project_mrp_account/models/stock_move.py:0

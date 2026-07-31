@@ -21,6 +21,31 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_hr_skills
+msgid ""
+"\n"
+"Skills and Resume for HR\n"
+"========================\n"
+"\n"
+"This module introduces skills and resume management for employees.\n"
+msgstr ""
+"\n"
+"HR용 기술 및 이력서\n"
+"========================\n"
+"\n"
+"이 모듈에서는 직원들을 위한 기술 및 이력서 관리를 안내합니다.\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_hr_skills
+msgid "Manage skills, knowledge and resume of your employees"
+msgstr "직원이 보유한 기술, 지식 및 이력서 관리"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_hr_skills
+msgid "Skills Management"
+msgstr "기술 관리"
+
 #. module: hr_skills
 #. odoo-python
 #: code:addons/hr_skills/models/hr_skill_type.py:0

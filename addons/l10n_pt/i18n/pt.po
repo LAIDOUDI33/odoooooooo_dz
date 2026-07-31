@@ -19,6 +19,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 5.12.2\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_pt
+#: model:ir.module.module,shortdesc:base.module_l10n_pt
+msgid "Portugal - Accounting"
+msgstr "Portugal - Contabilidade"
+
 #. module: l10n_pt
 #: model:ir.model,name:l10n_pt.model_account_account
 msgid "Account"

@@ -39,6 +39,20 @@ msgstr ""
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_utm
+msgid ""
+"\n"
+"Enable management of UTM trackers: campaign, medium, source.\n"
+msgstr ""
+"\n"
+"Włącz zarządzanie modułami śledzącymi UTM: kampania, medium, źródło\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_utm
+msgid "UTM Trackers"
+msgstr "Trackery UTM"
+
 #. module: utm
 #. odoo-python
 #: code:addons/utm/models/utm_source.py:0

@@ -24,6 +24,27 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_web_unsplash
+msgid ""
+"Explore the free high-resolution image library of Unsplash.com and find "
+"images to use in Odoo. An Unsplash search bar is added to the image library "
+"modal."
+msgstr ""
+"Khám phá thư viện hình ảnh có độ phân giải cao miễn phí của Bapt.com và tìm "
+"kiếm hình ảnh để sử dụng trong Odoo. Thanh tìm kiếm Bapt được thêm vào modal "
+"thư viện hình ảnh."
+
+#. module: base
+#: model:ir.module.module,summary:base.module_web_unsplash
+msgid "Find free high-resolution images from Unsplash"
+msgstr "Tìm hình ảnh có độ phân giải cao miễn phí từ Unsplash"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_web_unsplash
+msgid "Unsplash Image Library"
+msgstr "Thư viện hình ảnh"
+
 #. module: web_unsplash
 #: model:ir.model.fields,field_description:web_unsplash.field_res_config_settings__unsplash_access_key
 msgid "Access Key"

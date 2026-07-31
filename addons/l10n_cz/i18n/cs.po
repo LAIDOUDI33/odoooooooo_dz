@@ -16,6 +16,38 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_l10n_cz
+msgid ""
+"\n"
+"Czech accounting chart and localization.  With Chart of Accounts with taxes "
+"and basic fiscal positions.\n"
+"\n"
+"Tento modul definuje:\n"
+"\n"
+"- Českou účetní osnovu za rok 2020\n"
+"\n"
+"- Základní sazby pro DPH z prodeje a nákupu\n"
+"\n"
+"- Základní fiskální pozice pro českou legislativu\n"
+msgstr ""
+"\n"
+"Česká účtová osnova a lokalizace. S účtovou osnovou, daněmi a základními "
+"fiskálními pozicemi.\n"
+"\n"
+"Tento modul definuje:\n"
+"\n"
+"- Českou účtovou osnovu pro rok 2020\n"
+"\n"
+"- Základní sazby DPH pro prodej a nákup\n"
+"\n"
+"- Základní fiskální pozice pro českou legislativu\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_l10n_cz
+msgid "Czech - Accounting"
+msgstr "Česko - účetnictví"
+
 #. module: l10n_cz
 #: model_terms:ir.ui.view,arch_db:l10n_cz.cz_partner_address_form
 msgid "<span> - </span>"

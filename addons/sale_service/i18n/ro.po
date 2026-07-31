@@ -20,6 +20,31 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_service
+msgid ""
+"\n"
+"Allows to display sale information in the SOL services apps\n"
+"===========================================================\n"
+"Additional information is displayed in the name of the SOL when it is used "
+"in services apps (project and planning). \n"
+msgstr ""
+"\n"
+"Permite afișarea informațiilor de vânzare în aplicațiile de servicii SOL\n"
+"===========================================================\n"
+"Informații suplimentare sunt afișate în denumirea SOL atunci când este "
+"folosit în aplicațiile de servicii (proiect și planificare). \n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_service
+msgid "Interaction between Sales and services apps (project and planning)"
+msgstr "Interaction between Sales and services apps (project and planning)"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_service
+msgid "Sales - Service"
+msgstr "Sales - Service"
+
 #. module: sale_service
 #. odoo-javascript
 #: code:addons/sale_service/static/src/components/so_line_create_button/so_line_create_button.xml:0

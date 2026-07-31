@@ -19,6 +19,21 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_crm_mail_plugin
+msgid "CRM Mail Plugin"
+msgstr "CRM Mailový plugin"
+
+#. module: base
+#: model:ir.module.module,description:base.module_crm_mail_plugin
+#: model:ir.module.module,summary:base.module_crm_mail_plugin
+msgid ""
+"Turn emails received in your mailbox into leads and log their content as "
+"internal notes."
+msgstr ""
+"Převeďte e-maily doručené do vaší schránky na prospekty a uložte jejich "
+"obsah jako interní poznámky."
+
 #. module: crm_mail_plugin
 #. odoo-python
 #: code:addons/crm_mail_plugin/controllers/mail_plugin.py:0

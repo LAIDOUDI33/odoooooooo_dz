@@ -21,6 +21,24 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_mass_mailing_sms
+msgid ""
+"\n"
+"This module adds a new template to the Newsletter Block to allow\n"
+"your visitors to subscribe with their phone number.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,summary:base.module_website_mass_mailing_sms
+msgid "Attract visitors to subscribe to mailing lists"
+msgstr "Posta listelerine abone olmak için ziyaretçileri çekin"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_mass_mailing_sms
+msgid "Newsletter Subscribe SMS Template"
+msgstr "Bülten Abone SMS Şablonu"
+
 #. module: website_mass_mailing_sms
 #: model_terms:ir.ui.view,arch_db:website_mass_mailing_sms.s_newsletter_sms_notifications
 msgid ""

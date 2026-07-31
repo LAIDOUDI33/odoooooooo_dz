@@ -26,6 +26,18 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_project_purchase
+#, fuzzy
+msgid "Monitor purchase in project"
+msgstr "Loyihada xaridni kuzatish"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_purchase
+#, fuzzy
+msgid "Project Purchase"
+msgstr "Loyiha xaridi"
+
 #. module: project_purchase
 #: model:product.template,name:project_purchase.product_product_bricks_product_template
 #, fuzzy

@@ -31,6 +31,35 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_check_printing
+msgid ""
+"\n"
+"This module offers the basic functionalities to make payments by printing "
+"checks.\n"
+"It must be used as a dependency for modules that provide country-specific "
+"check templates.\n"
+"The check settings are located in the accounting journals configuration "
+"page.\n"
+msgstr ""
+"\n"
+"Tämä moduuli tarjoaa perustoiminnot maksujen suorittamiseen tulostamalla "
+"shekkejä.\n"
+"Sitä on käytettävä sellaisten moduulien riippuvuutena, jotka tarjoavat "
+"maakohtaisia shekkimalleja.\n"
+"Sheekkien asetukset sijaitsevat kirjanpitopäiväkirjojen kokoonpanoasetusten "
+"sivulla.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_check_printing
+msgid "Check Printing Base"
+msgstr "Tarkista tulostuksen pohja"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_account_check_printing
+msgid "Check printing basic features"
+msgstr "Tarkista tulostuksen perusominaisuudet"
+
 #. module: account_check_printing
 #. odoo-python
 #: code:addons/account_check_printing/models/account_journal.py:0

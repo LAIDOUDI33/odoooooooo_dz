@@ -25,6 +25,18 @@ msgstr ""
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_bus
+msgid "IM Bus"
+msgstr "Bus de messagerie instantanée"
+
+#. module: base
+#: model:ir.module.module,description:base.module_bus
+msgid "Instant Messaging Bus allow you to send messages to users, in live."
+msgstr ""
+"Le bus de messagerie instantanée vous permet d'envoyer des messages aux "
+"utilisateurs, en direct."
+
 #. module: bus
 #: model:ir.model,name:bus.model_res_groups
 msgid "Access Groups"

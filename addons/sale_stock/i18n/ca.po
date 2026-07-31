@@ -35,6 +35,47 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_stock
+msgid ""
+"\n"
+"Manage sales quotations and orders\n"
+"==================================\n"
+"\n"
+"This module makes the link between the sales and warehouses management "
+"applications.\n"
+"\n"
+"Preferences\n"
+"-----------\n"
+"* Shipping: Choice of delivery at once or partial delivery\n"
+"* Invoicing: choose how invoices will be paid\n"
+"* Incoterms: International Commercial terms\n"
+"\n"
+msgstr ""
+"\n"
+"Gestionar les cotitzacions de vendes i les comandes\n"
+"==================================\n"
+"\n"
+"Aquest mòdul fa el vincle entre les aplicacions de gestió de vendes i "
+"magatzems.\n"
+"\n"
+"Preferències\n"
+"-----------\n"
+"* Enviament: elecció de lliurament alhora o lliurament parcial\n"
+"* Facturació: tria com es pagaran les factures\n"
+"* Incoterms: Termes comercials internacionals\n"
+"\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_sale_stock
+msgid "Quotation, Sales Orders, Delivery & Invoicing Control"
+msgstr "Control de pressupostos, comandes de venda, lliurament i facturació"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_stock
+msgid "Sales and Warehouse Management"
+msgstr "Gestió de Vendes i Magatzems"
+
 #. module: sale_stock
 #: model:ir.actions.report,print_report_name:sale_stock.action_report_return_label
 msgid "\"Return - %s\" % (object.name)"

@@ -19,6 +19,16 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_pos_bancontact_pay
+msgid "Accept Bancontact Pay and Wero QR code payments in POS (Payconiq)."
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_pos_bancontact_pay
+msgid "POS Bancontact Pay & Wero"
+msgstr ""
+
 #. module: pos_bancontact_pay
 #. odoo-python
 #: code:addons/pos_bancontact_pay/models/res_company.py:0

@@ -26,6 +26,37 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_update_tax_tags
+#, fuzzy
+msgid ""
+"\n"
+"This module allows updating tax grids on existing accounting entries.\n"
+"In debug mode a button to update your entries' tax grids will be available\n"
+"in Accounting settings.\n"
+"This is typically useful after some legal changes were done on the tax "
+"report,\n"
+"requiring a new tax configuration.\n"
+msgstr ""
+"Ushbu modul mavjud buxgalteriya yozuvlari bo‘yicha soliq jadvallari "
+"yangilash imkonini beradi. Nosozliklarni tuzatish rejimida Buxgalteriya "
+"hisobi sozlamalarida yozuvlaringizning soliq jadvallarini yangilash tugmasi "
+"mavjud bo‘ladi. Bu odatda soliq hisobotiga ba'zi qonuniy o‘zgartirishlar "
+"kiritilgandan so‘ng foydali bo‘lib, yangi soliq konfiguratsiyasini talab "
+"qiladi."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_update_tax_tags
+#, fuzzy
+msgid "Account - Allow updating tax grids"
+msgstr "Hisob - Soliq jadvallarini yangilashga ruxsat berish"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_account_update_tax_tags
+#, fuzzy
+msgid "Allow updating tax grids on existing entries"
+msgstr "Mavjud yozuvlarda soliq jadvallarini yangilashga ruxsat berish"
+
 #. module: account_update_tax_tags
 #: model:ir.model.fields,field_description:account_update_tax_tags.field_account_update_tax_tags_wizard__company_id
 #, fuzzy

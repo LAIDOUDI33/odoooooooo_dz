@@ -26,6 +26,26 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_mass_mailing_themes
+#, fuzzy
+msgid ""
+"\n"
+"Design gorgeous mails\n"
+msgstr "Chiroyli elektron xatlarni yarating"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_mass_mailing_themes
+#, fuzzy
+msgid "Design gorgeous mails"
+msgstr "Go‘zal xatlarni yaratish"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_themes
+#, fuzzy
+msgid "Mass Mailing Themes"
+msgstr "Ommaviy pochta mavzulari"
+
 #. module: mass_mailing_themes
 #: model_terms:ir.ui.view,arch_db:mass_mailing_themes.theme_newsletter_template
 #, fuzzy

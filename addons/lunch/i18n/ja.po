@@ -24,6 +24,61 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_lunch
+msgid ""
+"\n"
+"The base module to manage lunch.\n"
+"================================\n"
+"\n"
+"Many companies order sandwiches, pizzas and other, from usual vendors, for "
+"their employees to offer them more facilities.\n"
+"\n"
+"However lunches management within the company requires proper administration "
+"especially when the number of employees or vendors is important.\n"
+"\n"
+"The “Lunch Order” module has been developed to make this management easier "
+"but also to offer employees more tools and usability.\n"
+"\n"
+"In addition to a full meal and vendor management, this module offers the "
+"possibility to display warning and provides quick order selection based on "
+"employee’s preferences.\n"
+"\n"
+"If you want to save your employees' time and avoid them to always have coins "
+"in their pockets, this module is essential.\n"
+msgstr ""
+"\n"
+"ランチを管理する基本モジュール。\n"
+"==================\n"
+"\n"
+"多くの企業では、従業員がより多くの施設を提供できるように、通常の仕入先から"
+"サンドイッチ、ピザなどを注文しています。\n"
+"\n"
+"しかし、会社内の昼食管理は、特に従業員または仕入先の数が重要な場合に適切な管"
+"理が必要です。\n"
+"\n"
+"“ランチオーダ”モジュールは、この管理を容易にするだけでなく、従業員により多く"
+"のツールとユーザビリティを提供するために開発されました。\n"
+"\n"
+"完全な食事と仕入先の管理に加えて、このモジュールは警告を表示し、従業員の好み"
+"に基づいて迅速な注文の選択を提供します。\n"
+"\n"
+"従業員の時間を節約し、ポケットに常に小銭を持たなくてよいようにするには、この"
+"モジュールが不可欠です。\n"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_lunch
+msgid "Handle lunch orders of your employees"
+msgstr "従業員のランチ注文を管理"
+
+#. module: lunch
+#: model:ir.module.module,shortdesc:base.module_lunch
+#: model:ir.ui.menu,name:lunch.menu_lunch
+#: model:res.groups.privilege,name:lunch.res_groups_privilege_lunch
+#: model_terms:ir.ui.view,arch_db:lunch.res_config_settings_view_form
+msgid "Lunch"
+msgstr "ランチ"
+
 #. module: lunch
 #: model_terms:lunch.product,description:lunch.product_temaki
 msgid "1 Avocado - 1 Salmon - 1 Eggs - 1 Tuna"
@@ -1133,13 +1188,6 @@ msgstr "ロケーション名"
 #: model:ir.ui.menu,name:lunch.lunch_location_menu
 msgid "Locations"
 msgstr "ロケーション"
-
-#. module: lunch
-#: model:ir.ui.menu,name:lunch.menu_lunch
-#: model:res.groups.privilege,name:lunch.res_groups_privilege_lunch
-#: model_terms:ir.ui.view,arch_db:lunch.res_config_settings_view_form
-msgid "Lunch"
-msgstr "ランチ"
 
 #. module: lunch
 #: model:ir.model,name:lunch.model_lunch_alert

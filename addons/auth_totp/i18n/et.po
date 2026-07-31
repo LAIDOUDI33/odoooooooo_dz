@@ -19,6 +19,45 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_auth_totp
+msgid ""
+"\n"
+"Two-Factor Authentication (TOTP)\n"
+"================================\n"
+"Allows users to configure two-factor authentication on their user account\n"
+"for extra security, using time-based one-time passwords (TOTP).\n"
+"\n"
+"Once enabled, the user will need to enter a 6-digit code as provided\n"
+"by their authenticator app before being granted access to the system.\n"
+"All popular authenticator apps are supported.\n"
+"\n"
+"Note: logically, two-factor prevents password-based RPC access for users\n"
+"where it is enabled. In order to be able to execute RPC scripts, the user\n"
+"can setup API keys to replace their main password.\n"
+msgstr ""
+"\n"
+"Kahe-etapiline tuvastamine (TOTP)\n"
+"================================\n"
+"Võimaldab kasutajatel enda kasutaja kontol konfigureerida turvalisuse "
+"lisamiseks\n"
+"kahe-etapilist tuvastamist, kasutades ajapõhiseid ühekordseid paroole (TOTP)"
+".\n"
+"\n"
+"Kord aktiveeritud, peab kasutaja sisestama 6-numbrilise koodi, mis tuleb\n"
+"nende autentimisäpist, enne kui neile lubatakse süsteemi ligipääs.\n"
+"Kõik populaarsed autentimisäpid on toetatud.\n"
+"\n"
+"Märkus: loogiliselt võttes takistab kahe-etapilisus salasõna põhist RPC "
+"ligipääsu kasutajatele,\n"
+"kus see on aktiveeritud. Selleks, et RPC skripte saaks täita, saab kasutaja\n"
+"seada üles API võtmeid nende peamise salasõna asendamiseks.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_auth_totp
+msgid "Two-Factor Authentication (TOTP)"
+msgstr "Kahe-etapiline tuvastamine (TOTP)"
+
 #. module: auth_totp
 #. odoo-python
 #: code:addons/auth_totp/controllers/home.py:0

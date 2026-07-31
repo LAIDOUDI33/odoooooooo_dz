@@ -18,6 +18,19 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_website_sale_collect
+msgid ""
+"\n"
+"Allows customers to check in-store stock, pay on site, and pick up their "
+"orders at the shop.\n"
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_website_sale_collect
+msgid "Click & Collect"
+msgstr "ကိုယ်တိုင်ယူ"
+
 #. module: website_sale_collect
 #. odoo-python
 #: code:addons/website_sale_collect/models/sale_order_line.py:0

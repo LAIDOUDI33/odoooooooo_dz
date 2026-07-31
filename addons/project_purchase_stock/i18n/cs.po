@@ -19,6 +19,16 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_project_purchase_stock
+msgid "Add a project link between POs and their generated stock pickings."
+msgstr "Přidání odkazu na projekt mezi PO a jimi vygenerovanými vychystáváními."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_project_purchase_stock
+msgid "Project - Purchase - Stock"
+msgstr "Projekt - Nákupy - Sklady"
+
 #. module: project_purchase_stock
 #: model:ir.model.fields,field_description:project_purchase_stock.field_purchase_order_line__display_name
 #: model:ir.model.fields,field_description:project_purchase_stock.field_stock_move__display_name

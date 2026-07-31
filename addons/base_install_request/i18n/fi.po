@@ -21,6 +21,22 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_base_install_request
+msgid ""
+"\n"
+"Allow internal users requesting a module installation\n"
+"=====================================================\n"
+msgstr ""
+"\n"
+"Salli sisäisten käyttäjien pyytää moduulin asennusta\n"
+"=====================================================\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_base_install_request
+msgid "Base - Module Install Request"
+msgstr "Perus - Moduulien asennuspyyntö"
+
 #. module: base_install_request
 #: model_terms:ir.ui.view,arch_db:base_install_request.mail_installation_request_template
 msgid ""

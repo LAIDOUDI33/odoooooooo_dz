@@ -43,6 +43,289 @@ msgstr ""
 "1000000 == 0) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_point_of_sale
+msgid "Handle checkouts and payments for shops and restaurants."
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,description:base.module_point_of_sale
+msgid ""
+"Odoo Point of Sale\n"
+"-----------------------------\n"
+"\n"
+"Odoo's <a href=\"https://www.odoo.com/app/point-of-sale-shop\">Point of "
+"Sale</a>\n"
+"introduces a super clean interface with no installation required that runs\n"
+"online and offline on modern hardwares.\n"
+"\n"
+"It's full integration with the company inventory and accounting, gives you "
+"real\n"
+"time statistics and consolidations amongst all shops without the hassle of\n"
+"integrating several applications.\n"
+"\n"
+"Work with the hardware you already have\n"
+"---------------------------------------\n"
+"\n"
+"### In your web browser\n"
+"\n"
+"Odoo's POS is a web application that can run on any device that can display\n"
+"websites with little to no setup required.\n"
+"\n"
+"### Touchscreen or Keyboard?\n"
+"\n"
+"The Point of Sale works perfectly on any kind of touch enabled device, "
+"whether\n"
+"it's multi-touch tablets like an iPad or keyboardless resistive touchscreen\n"
+"terminals.\n"
+"\n"
+"### Scales and Printers\n"
+"\n"
+"Barcode scanners and printers are supported out of the box with no setup\n"
+"required. Scales, cashboxes, and other peripherals can be used with the "
+"proxy\n"
+"API.\n"
+"\n"
+"Online and Offline\n"
+"------------------\n"
+"\n"
+"### Odoo's POS stays reliable even if your connection isn't\n"
+"\n"
+"Deploy new stores with just an internet connection: **no installation, no\n"
+"specific hardware required**. It works with any **iPad, Tablet PC, laptop** "
+"or\n"
+"industrial POS machine.\n"
+"\n"
+"While an internet connection is required to start the Point of Sale, it "
+"will\n"
+"stay operational even after a complete disconnection.\n"
+"\n"
+"\n"
+"A super clean user interface\n"
+"----------------------------\n"
+"\n"
+"### Simple and beautiful\n"
+"\n"
+"Say goodbye to ugly, outdated POS software and enjoy the Odoo web interface\n"
+"designed for modern retailer.\n"
+"\n"
+"### Designed for Productivity\n"
+"\n"
+"Whether it's for a restaurant or a shop, you can activate the multiple "
+"orders\n"
+"in parallel to not make your customers wait.\n"
+"\n"
+"### Blazing fast search\n"
+"\n"
+"Scan products, browse through hierarchical categories, or get quick "
+"information\n"
+"about products with the blasting fast filter across all your products.\n"
+"\n"
+"Integrated Inventory Management\n"
+"-------------------------------\n"
+"\n"
+"Consolidate all your Sales Teams in real time: stores, ecommerce, sales\n"
+"teams. Get real time control of the inventory and accurate forecasts to "
+"manage\n"
+"procurements.\n"
+"\n"
+"A full warehouse management system at your fingertips: get information "
+"about\n"
+"products availabilities, trigger procurement requests, etc.\n"
+"\n"
+"Deliver in-store customer services\n"
+"----------------------------------\n"
+"\n"
+"Give your shopper a strong experience by integrating in-store customer\n"
+"services. Handle reparations, track warantees, follow customer claims, plan\n"
+"delivery orders, etc.\n"
+"\n"
+"Invoicing & Accounting Integration\n"
+"----------------------------------\n"
+"\n"
+"Produce customer invoices in just a few clicks. Control sales and cash in "
+"real\n"
+"time and use Odoo's powerful reporting to make smarter decisions to improve\n"
+"your store's efficiency.\n"
+"\n"
+"No more hassle of having to integrate softwares: get all your sales and\n"
+"inventory operations automatically posted in your G/L.\n"
+"\n"
+"Unified Data Amongst All Shops\n"
+"------------------------------\n"
+"\n"
+"Get new products, pricing strategies and promotions applied automatically "
+"to\n"
+"selected stores. Work on a unified customer base. No complex interface is\n"
+"required to pilot a global strategy amongst all your stores.\n"
+"\n"
+"With Odoo as a backend, you have a system proven to be perfectly suitable "
+"for\n"
+"small stores or large multinationals.\n"
+"\n"
+"Know your customers - in store and out\n"
+"--------------------------------------\n"
+"\n"
+"Successful brands integrates all their customer relationship accross all "
+"their\n"
+"channels to develop accurate customer profile and communicate with shoppers "
+"as\n"
+"they make buying decisions, in store or online.\n"
+"\n"
+"With Odoo, you get a 360° customer view, including cross-channel sales,\n"
+"interaction history, profiles, and more.\n"
+"\n"
+msgstr ""
+"Odoo Ponto de Venda\n"
+"-----------------------------\n"
+"\n"
+"O <a href=\"https://www.odoo.com/app/point-of-sale-shop\">Ponto de Venda</a> "
+"do Odoo\n"
+"apresenta uma interface super limpa, sem necessidade de instalação, que "
+"funciona online e offline em hardwares modernos.\n"
+"\n"
+"A integração total com o inventário e o financeiro da empresa oferece "
+"estatísticas e consolidações em tempo real entre todas as lojas, sem o "
+"incômodo de integrar vários aplicativos.\n"
+"\n"
+"Trabalhe com o hardware que você já tem\n"
+"---------------------------------------\n"
+"\n"
+"### No seu navegador da web\n"
+"\n"
+"O PDV da Odoo é um aplicativo da web que pode ser executado em qualquer "
+"dispositivo que possa exibir\n"
+"websites com pouca ou nenhuma configuração necessária.\n"
+"\n"
+"### Tela sensível ao toque ou teclado?\n"
+"\n"
+"O ponto de venda funciona perfeitamente em qualquer tipo de dispositivo "
+"habilitado para toque, sejam tablets multitoque, como um iPad, ou terminais "
+"com telas sensíveis ao toque resistivas\n"
+"sem teclado.\n"
+"\n"
+"### Balanças e impressoras\n"
+"\n"
+"As impressoras e coletores de código de barras são suportados imediatamente, "
+"sem necessidade de configuração. Balanças, caixas de dinheiro e outros "
+"periféricos podem ser usados com a API proxy.\n"
+"\n"
+"Online e offline\n"
+"------------------\n"
+"\n"
+"#### O PDV do Odoo permanece confiável mesmo se a sua conexão não for\n"
+"\n"
+"Implante novas lojas com apenas uma conexão à Internet: **sem instalação, "
+"sem necessidade de hardware específico**. Funciona com qualquer **iPad, "
+"Tablet PC, notebook** ou máquina industrial de PDV.\n"
+"\n"
+"Embora seja necessária uma conexão com a Internet para iniciar o Ponto de "
+"Venda, ele\n"
+"permanecerá operacional mesmo após uma desconexão completa.\n"
+"\n"
+"\n"
+"Uma interface de usuário super limpa\n"
+"----------------------------\n"
+"\n"
+"## Simples e bonita\n"
+"\n"
+"Diga adeus ao software de PDV feio e desatualizado e aproveite a interface "
+"web do Odoo\n"
+"projetada para o varejista moderno.\n"
+"\n"
+"#### Projetado para produtividade\n"
+"\n"
+"Seja para um restaurante ou uma loja, você pode ativar os vários pedidos\n"
+"em paralelo para não fazer seus clientes esperarem.\n"
+"\n"
+"### Busca extremamente rápida\n"
+"\n"
+"Escaneie produtos, navegue por categorias hierárquicas ou obtenha "
+"informações rápidas\n"
+"sobre produtos com o filtro extremamente rápido em todos os seus produtos.\n"
+"\n"
+"Gerenciamento de inventário integrado\n"
+"-------------------------------\n"
+"\n"
+"Consolide todas as suas equipes de vendas em tempo real: lojas, e-commerce, "
+"equipes de vendas. Tenha controle em tempo real do inventário e previsões "
+"precisas para gerenciar as compras.\n"
+"\n"
+"Um sistema completo de gerenciamento de armazém ao seu alcance: obtenha "
+"informações sobre a disponibilidade de produtos, acione solicitações de "
+"compras etc.\n"
+"\n"
+"Disponibilize serviços ao cliente na loja\n"
+"----------------------------------\n"
+"\n"
+"Dê ao seu comprador uma experiência sólida integrando os serviços ao cliente "
+"na loja. Lide com reparações, acompanhe garantias, siga reclamações de "
+"clientes, planeje pedidos de entrega, etc.\n"
+"\n"
+"Integração com faturamento e financeiro\n"
+"----------------------------------\n"
+"\n"
+"Produza faturas de clientes com apenas alguns cliques. Controle as vendas e "
+"o caixa em tempo real e use os poderosos relatórios do Odoo para tomar "
+"decisões mais inteligentes e melhorar a eficiência da sua loja.\n"
+"\n"
+"Não é mais necessário integrar softwares: todas as suas operações de vendas "
+"e inventário são lançadas automaticamente no seu Razão.\n"
+"\n"
+"Dados unificados entre todas as lojas\n"
+"------------------------------\n"
+"\n"
+"Novos produtos, estratégias de preços e promoções aplicadas automaticamente "
+"às lojas selecionadas. Trabalhe em uma base de clientes unificada. Nenhuma "
+"interface complexa é necessária para pilotar uma estratégia global entre "
+"todas as suas lojas.\n"
+"\n"
+"Com o Odoo como back-end, você tem um sistema comprovadamente adequado para "
+"pequenas lojas ou grandes multinacionais.\n"
+"\n"
+"Conheça seus clientes - na loja e fora dela\n"
+"--------------------------------------\n"
+"\n"
+"As marcas bem-sucedidas integram todo o relacionamento com os clientes em "
+"todos os seus\n"
+"canais para desenvolver um perfil preciso do cliente e se comunicar com os "
+"compradores à medida que\n"
+"eles tomam decisões de compra, na loja ou online.\n"
+"\n"
+"Com o Odoo, você obtém uma visão global do cliente, incluindo vendas entre "
+"canais, histórico de \n"
+"interações, perfis e muito mais.\n"
+"\n"
+
+#. module: point_of_sale
+#. odoo-javascript
+#. odoo-python
+#: code:addons/point_of_sale/models/account_journal.py:0
+#: code:addons/point_of_sale/static/src/app/screens/ticket_screen/order_details_dialog/order_details_dialog.js:0
+#: model:ir.actions.act_window,name:point_of_sale.action_pos_config_kanban
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_config__name
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_order__config_id
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_payment_method__config_ids
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_printer__pos_config_ids
+#: model:ir.model.fields,field_description:point_of_sale.field_pos_session__config_id
+#: model:ir.model.fields,field_description:point_of_sale.field_report_pos_order__config_id
+#: model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__pos_config_id
+#: model:ir.model.fields.selection,name:point_of_sale.selection__pos_order__source__pos
+#: model:ir.module.module,shortdesc:base.module_point_of_sale
+#: model:ir.ui.menu,name:point_of_sale.menu_point_root
+#: model:res.groups.privilege,name:point_of_sale.res_groups_privilege_point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.digest_digest_view_form
+#: model_terms:ir.ui.view,arch_db:point_of_sale.pos_payment_method_view_search
+#: model_terms:ir.ui.view,arch_db:point_of_sale.product_tag_form_view_inherit_point_of_sale
+#: model_terms:ir.ui.view,arch_db:point_of_sale.product_template_form_view
+#: model_terms:ir.ui.view,arch_db:point_of_sale.product_template_search_view_pos
+#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_order_filter
+#: model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_session_search
+#: model_terms:ir.ui.view,arch_db:point_of_sale.view_report_pos_order_search
+msgid "Point of Sale"
+msgstr "Ponto de Venda"
+
 #. module: point_of_sale
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/models/pos_order.js:0
@@ -7069,34 +7352,6 @@ msgstr "Categoria de produto do PDV"
 #: model:ir.model,name:point_of_sale.model_pos_load_mixin
 msgid "PoS data loading mixin"
 msgstr "Mixin de carregamento de dados de PDV"
-
-#. module: point_of_sale
-#. odoo-javascript
-#. odoo-python
-#: code:addons/point_of_sale/models/account_journal.py:0
-#: code:addons/point_of_sale/static/src/app/screens/ticket_screen/order_details_dialog/order_details_dialog.js:0
-#: model:ir.actions.act_window,name:point_of_sale.action_pos_config_kanban
-#: model:ir.model.fields,field_description:point_of_sale.field_pos_config__name
-#: model:ir.model.fields,field_description:point_of_sale.field_pos_order__config_id
-#: model:ir.model.fields,field_description:point_of_sale.field_pos_payment_method__config_ids
-#: model:ir.model.fields,field_description:point_of_sale.field_pos_printer__pos_config_ids
-#: model:ir.model.fields,field_description:point_of_sale.field_pos_session__config_id
-#: model:ir.model.fields,field_description:point_of_sale.field_report_pos_order__config_id
-#: model:ir.model.fields,field_description:point_of_sale.field_res_config_settings__pos_config_id
-#: model:ir.model.fields.selection,name:point_of_sale.selection__pos_order__source__pos
-#: model:ir.ui.menu,name:point_of_sale.menu_point_root
-#: model:res.groups.privilege,name:point_of_sale.res_groups_privilege_point_of_sale
-#: model_terms:ir.ui.view,arch_db:point_of_sale.digest_digest_view_form
-#: model_terms:ir.ui.view,arch_db:point_of_sale.pos_payment_method_view_search
-#: model_terms:ir.ui.view,arch_db:point_of_sale.product_tag_form_view_inherit_point_of_sale
-#: model_terms:ir.ui.view,arch_db:point_of_sale.product_template_form_view
-#: model_terms:ir.ui.view,arch_db:point_of_sale.product_template_search_view_pos
-#: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
-#: model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_order_filter
-#: model_terms:ir.ui.view,arch_db:point_of_sale.view_pos_session_search
-#: model_terms:ir.ui.view,arch_db:point_of_sale.view_report_pos_order_search
-msgid "Point of Sale"
-msgstr "Ponto de Venda"
 
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.report_pos_order_view_tree

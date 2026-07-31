@@ -18,6 +18,18 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_sale_stock_product_expiry
+msgid ""
+"Modifications to the forecast widget on SO lines to show fresh stock, i.e. "
+"ignoring stock to be removed due to expiration."
+msgstr ""
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_sale_stock_product_expiry
+msgid "Sale Stock Product Expiry"
+msgstr ""
+
 #. module: sale_stock_product_expiry
 #: model:ir.model.fields,field_description:sale_stock_product_expiry.field_account_move__display_name
 #: model:ir.model.fields,field_description:sale_stock_product_expiry.field_sale_order_line__display_name

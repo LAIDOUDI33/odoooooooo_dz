@@ -26,6 +26,35 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_account_check_printing
+#, fuzzy
+msgid ""
+"\n"
+"This module offers the basic functionalities to make payments by printing "
+"checks.\n"
+"It must be used as a dependency for modules that provide country-specific "
+"check templates.\n"
+"The check settings are located in the accounting journals configuration "
+"page.\n"
+msgstr ""
+"Ushbu modul chek chop etish orqali to‘lovlarni amalga oshirish uchun asosiy "
+"funksiyalarni taqdim etadi. U mamlakatga xos chek shablonlarini ta'minlovchi "
+"modullar uchun bog‘liqlik sifatida ishlatilishi lozim. Chek sozlamalari "
+"buxgalteriya jurnallarini sozlash sahifasida joylashgan."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_account_check_printing
+#, fuzzy
+msgid "Check Printing Base"
+msgstr "Chek chop etish asoslari"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_account_check_printing
+#, fuzzy
+msgid "Check printing basic features"
+msgstr "Chek chop etishning asosiy xususiyatlari"
+
 #. module: account_check_printing
 #. odoo-python
 #: code:addons/account_check_printing/models/account_journal.py:0

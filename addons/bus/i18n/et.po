@@ -29,6 +29,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_bus
+msgid "IM Bus"
+msgstr "IM Bus"
+
+#. module: base
+#: model:ir.module.module,description:base.module_bus
+msgid "Instant Messaging Bus allow you to send messages to users, in live."
+msgstr ""
+
 #. module: bus
 #: model:ir.model,name:bus.model_res_groups
 msgid "Access Groups"

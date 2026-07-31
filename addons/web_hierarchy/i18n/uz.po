@@ -26,6 +26,27 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_web_hierarchy
+#, fuzzy
+msgid ""
+"\n"
+"Odoo Web Hierarchy view\n"
+"=======================\n"
+"\n"
+"This module adds a new view called to be able to define a view to display\n"
+"an organization such as an Organization Chart for employees for instance.\n"
+msgstr ""
+"Odoo veb ierarxiya ko‘rinishi ========================= Ushbu modul xodimlar "
+"uchun tashkiliy tuzilma jadvali kabi tashkilotni aks ettiruvchi yangi "
+"ko‘rinishni qo‘shadi."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_web_hierarchy
+#, fuzzy
+msgid "Web Hierarchy"
+msgstr "Veb ierarxiyasi"
+
 #. module: web_hierarchy
 #: model:ir.model,name:web_hierarchy.model_ir_actions_act_window_view
 #, fuzzy

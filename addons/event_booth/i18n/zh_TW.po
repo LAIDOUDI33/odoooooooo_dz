@@ -22,6 +22,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_event_booth
+msgid ""
+"\n"
+"Create booths for your favorite event.\n"
+msgstr ""
+"\n"
+"為您喜愛的活動創建展位。\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_event_booth
+msgid "Events Booths"
+msgstr "活動展位"
+
+#. module: base
+#: model:ir.module.module,summary:base.module_event_booth
+msgid "Manage event booths"
+msgstr "管理活動攤位"
+
 #. module: event_booth
 #: model_terms:ir.ui.view,arch_db:event_booth.event_booth_booked_template
 msgid "<b>Renter Email</b>:"

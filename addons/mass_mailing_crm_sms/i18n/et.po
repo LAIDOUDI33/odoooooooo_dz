@@ -18,6 +18,17 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_mass_mailing_crm_sms
+msgid "Add lead / opportunities info on mass mailing sms"
+msgstr "Lisa müügivihjete / müügivõimaluste info SMS masspostitustele"
+
+#. module: base
+#: model:ir.module.module,description:base.module_mass_mailing_crm_sms
+#: model:ir.module.module,shortdesc:base.module_mass_mailing_crm_sms
+msgid "Mass mailing sms on lead / opportunities"
+msgstr "Vihjete/võimaluste masspostitused SMS'iga "
+
 #. module: mass_mailing_crm_sms
 #: model:ir.model.fields,field_description:mass_mailing_crm_sms.field_utm_campaign__display_name
 msgid "Display Name"

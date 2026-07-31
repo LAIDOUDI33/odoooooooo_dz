@@ -20,6 +20,19 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_crm_mail_plugin
+msgid "CRM Mail Plugin"
+msgstr "CRM 邮件插件"
+
+#. module: base
+#: model:ir.module.module,description:base.module_crm_mail_plugin
+#: model:ir.module.module,summary:base.module_crm_mail_plugin
+msgid ""
+"Turn emails received in your mailbox into leads and log their content as "
+"internal notes."
+msgstr "将邮箱中收到的电子邮件转化为线索，并将其内容记录为内部备注。"
+
 #. module: crm_mail_plugin
 #. odoo-python
 #: code:addons/crm_mail_plugin/controllers/mail_plugin.py:0

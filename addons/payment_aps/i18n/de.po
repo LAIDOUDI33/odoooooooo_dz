@@ -20,6 +20,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,summary:base.module_payment_aps
+msgid "An Amazon payment provider covering the MENA region."
+msgstr "Ein Amazon-Zahlungsanbieter, der die MENA-Region abdeckt."
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_payment_aps
+msgid "Payment Provider: Amazon Payment Services"
+msgstr "Zahlungsanbieter: Amazon Payment Services"
+
 #. module: payment_aps
 #: model:ir.model.fields,field_description:payment_aps.field_payment_provider__aps_access_code
 msgid "APS Access Code"

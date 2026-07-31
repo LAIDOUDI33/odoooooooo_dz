@@ -23,6 +23,23 @@ msgstr ""
 "<= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
 "X-Generator: Weblate 2026.6.1\n"
 
+#. module: base
+#: model:ir.module.module,description:base.module_http_routing
+msgid ""
+"\n"
+"Proposes advanced routing options not available in web or base to keep\n"
+"base modules simple.\n"
+msgstr ""
+"\n"
+"Navrhuje pokročilé možnosti směrování, které nejsou dostupné na webu nebo v "
+"základu, aby byly základní moduly jednoduché.\n"
+
+#. module: base
+#: model:ir.module.module,shortdesc:base.module_http_routing
+#: model:ir.module.module,summary:base.module_http_routing
+msgid "Web Routing"
+msgstr "Webové přesměrování"
+
 #. module: http_routing
 #: model_terms:ir.ui.view,arch_db:http_routing.400
 msgid "400: Bad Request"
