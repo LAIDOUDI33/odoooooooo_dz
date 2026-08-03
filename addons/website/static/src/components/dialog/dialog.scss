@@ -6,6 +6,13 @@
         &:not(:has(li.o_dragged)) .input-group:hover > * {
             background-color: $table-hover-bg !important;
         }
+        // The drag handle is a button, whose background color is
+        // transitioned by Bootstrap, while the other cells of the row have
+        // no such transition: without this, the handle would lag behind the
+        // rest of the row on hover.
+        .input-group > .btn {
+            transition-property: color, border-color, box-shadow;
+        }
         li.o_dragged {
             opacity: 1 !important;
             box-shadow: 5px 5px 5px -5px rgba(0,0,0,0.2);
