@@ -40,7 +40,7 @@ class TestSaleExpense(TestExpenseCommon, TestSaleCommon):
 
         expense.action_submit()
         expense.action_approve()
-        self.post_expenses_with_wizard(expense)
+        expense.account_move_id.action_post()
 
         # expense should now be in sales order
         self.assertEqual(so.expense_count, 1, "Changing the state of the expense shouldn't change the expense count on the SO")
@@ -74,7 +74,7 @@ class TestSaleExpense(TestExpenseCommon, TestSaleCommon):
 
         expense_2.action_submit()
         expense_2.action_approve()
-        self.post_expenses_with_wizard(expense_2)
+        expense_2.account_move_id.action_post()
 
         # expense should now be in sales order
         self.assertEqual(so.expense_count, 2, "Changing the state of the expense shouldn't change the expense count on the SO")
@@ -126,7 +126,7 @@ class TestSaleExpense(TestExpenseCommon, TestSaleCommon):
         })
         expense.action_submit()
         expense.action_approve()
-        self.post_expenses_with_wizard(expense)
+        expense.account_move_id.action_post()
 
         self.assertTrue(self.env['account.move'].search([('expense_ids', '=', expense.id)], limit=1))
 
@@ -151,9 +151,18 @@ class TestSaleExpense(TestExpenseCommon, TestSaleCommon):
             expense._do_approve()
             return expense
 
-        def get_post_wizard(expense):
+        def create_attachments(vals):
+            #TODO TO TEST
+            return self.env['ir.attachment'].sudo().create([{
+                'name': f"{val['name']}.txt",
+                'raw': bytes(val['name'], 'utf-8'),
+                'res_model': 'hr.expense',
+                'res_id': val['expense_id'],
+            } for val in vals])
+
+        """def get_post_wizard(expense):
             action = expense.action_post()
-            return self.env['hr.expense.post.wizard'].with_context(action['context']).browse(action['res_id'])
+            return self.env['hr.expense.post.wizard'].with_context(action['context']).browse(action['res_id'])"""
 
         sales_price_product = self.env['product.product'].create({
             'name': 'Sales Price Expense',
@@ -172,7 +181,11 @@ class TestSaleExpense(TestExpenseCommon, TestSaleCommon):
             'quantity': 1,
             'sale_order_id': sale_order.id,
         }))
-        self.env['ir.attachment'].sudo().create([
+        attachment_1, attachment_2 = create_attachments([
+            {'name': 'receipt_1', 'expense_id': expense.id},
+            {'name': 'receipt_2', 'expense_id': expense.id},
+        ])
+        """attachment_1, attachment_2 = self.env['ir.attachment'].sudo().create([
             {
                 'name': 'receipt_1.txt',
                 'raw': b'receipt 1',
@@ -185,13 +198,29 @@ class TestSaleExpense(TestExpenseCommon, TestSaleCommon):
                 'res_model': 'hr.expense',
                 'res_id': expense.id,
             },
+        ])"""
+
+        """wizard = get_post_wizard(expense)
+        self.assertTrue(wizard.attach_receipts_to_invoice)
+        wizard.action_post_entry()"""
+        # The button to fetch attachments on sale order from expenses is visible
+        self.assertTrue(sale_order.is_linked_to_expense_with_attachment)
+        action = sale_order.action_copy_reinvoiced_expense_receipts()
+        wizard = self.env['expense.attachment.selection.wizard'].browse(action['res_id'])
+        self.assertListEqual(sorted(wizard.selected_attachments, key=lambda att: att['name']), [
+            {'id': attachment_1.id, 'name': attachment_1.name, 'selected': True},
+            {'id': attachment_2.id, 'name': attachment_2.name, 'selected': True},
         ])
 
-        wizard = get_post_wizard(expense)
-        self.assertTrue(wizard.attach_receipts_to_invoice)
-        wizard.action_post_entry()
+        wizard.action_import_attachments()
+        attachments_linked_to_sale_order = self.env['ir.attachment'].search([('res_model', '=', 'sale.order'), ('res_id', '=', sale_order.id)])
+        self.assertRecordValues(attachments_linked_to_sale_order.sorted('name'), [
+            {'name': attachment_1.name, 'checksum': attachment_1.checksum},
+            {'name': attachment_2.name, 'checksum': attachment_2.checksum},
+        ])
+        self.assertFalse(set((attachment_1 + attachment_2).ids) & set(attachments_linked_to_sale_order.ids))
 
-        invoice = sale_order._create_invoices()
+        """invoice = sale_order._create_invoices()
         copied_receipts = invoice.attachment_ids.filtered(
             lambda attachment: attachment.name in {'receipt_1.txt', 'receipt_2.txt'}
         )
@@ -247,4 +276,4 @@ class TestSaleExpense(TestExpenseCommon, TestSaleCommon):
         invoice = sale_order._create_invoices()
         self.assertTrue(invoice.attachment_ids.filtered(
             lambda attachment: attachment.name == 'manual_sales_price_receipt.txt'
-        ))
+        ))"""
