@@ -434,8 +434,16 @@ class Website(Home):
                 domain,
                 ['|', ('filter_id.model_id', '=', model_name), ('action_server_id.model_id.model', '=', model_name)]
             ])
+<<<<<<< e2c3d3c358c902206cfab981cb72e45e0fc013ea
         dynamic_filter = request.env['website.snippet.filter'].sudo().search_read(
             domain, ['id', 'name', 'limit', 'model_name', 'help'], order='id asc'
+||||||| 7986d220c296561227ca3bb3e2f652cd5a0dbd81
+        dynamic_filter = request.env['website.snippet.filter'].sudo().search_read(
+            domain, ['id', 'name', 'limit', 'model_name'], order='id asc'
+=======
+        dynamic_filter = request.env['website.snippet.filter'].with_context(lang=request.env.user.lang).sudo().search_read(
+            domain, ['id', 'name', 'limit', 'model_name'], order='id asc'
+>>>>>>> 7d5aadfb18400e4789e92a3391d860948be6cce8
         )
         return dynamic_filter
 
