@@ -12,6 +12,7 @@ export class Youtube extends AbstractThirdPartyVideo {
         startFrom: { default: 0, type: Number, params: ["start", "t"] },
         autoplay: { default: false, type: BooleanInt, params: ["autoplay"] },
         muted: { default: false, type: BooleanInt, params: ["mute"] },
+        // BUG: youtube requires a "playlist" parameter that's the same as the videoID to loop the video correctly.
         loop: { default: false, type: BooleanInt, params: ["loop"] },
         hideControls: { default: false, type: BooleanInt, params: ["controls"], reversed: true },
         hideFullscreen: { default: false, type: BooleanInt, params: ["fs"], reversed: true },
