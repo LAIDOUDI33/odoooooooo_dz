@@ -1,17 +1,29 @@
-import { Component, signal, types, useProps } from "@odoo/owl";
+import {
+    Component,
+    onWillDestroy,
+    onWillStart,
+    signal,
+    types,
+    useProps,
+    useScope,
+} from "@odoo/owl";
 import { _t } from "@web/core/l10n/translation";
 import { useService } from "@web/core/utils/hooks";
-import { useVisible } from "@mail/utils/common/hooks";
-import { DropdownItem } from "@web/core/dropdown/dropdown_item";
 import { DropdownState } from "@web/core/dropdown/dropdown_hooks";
 import { Follower } from "@mail/core/web/follower";
 import { FollowerSubtypeDialog } from "@mail/core/web/follower_subtype_dialog";
+import { SearchInput } from "@mail/core/common/search_input";
+import { useSearch, useVisible } from "@mail/utils/common/hooks";
+
+const DEFAULT_SEARCH_THRESHOLD = 20;
+let nextId = 0;
 
 export class FollowerList extends Component {
     static template = "mail.FollowerList";
-    static components = { DropdownItem, Follower };
+    static components = { Follower, SearchInput };
 
     loadMoreRef = signal.ref();
+    scope = useScope();
 
     setup() {
         super.setup();
@@ -23,14 +35,42 @@ export class FollowerList extends Component {
             onFollowerChanged: types.function([]).optional(),
             thread: types.instanceOf(this.store["mail.thread"]),
         });
+        this.followerListView = this.store.FollowerListView.insert({
+            id: ++nextId,
+            thread: this.props.thread,
+        });
+        this.search = useSearch({
+            fetch: async (term) => {
+                await this.followerListView.loadFollowers({
+                    abortSignal: this.scope.abortSignal,
+                    reset: true,
+                    searchTerm: term,
+                });
+                return term ? this.followerListView.followers.length > 0 : undefined;
+            },
+            isActive: () => true,
+        });
         useVisible(this.loadMoreRef, (isVisible) => {
             if (isVisible) {
-                this.props.thread.loadMoreFollowers();
+                this.followerListView.loadFollowers({
+                    abortSignal: this.scope.abortSignal,
+                    searchTerm: this.search.searchTerm,
+                });
             }
         });
+        onWillStart(({ abortSignal }) => this.followerListView.loadFollowers({ abortSignal }));
+        onWillDestroy(() => this.followerListView.delete());
+    }
+
+    get canSearchFollowers() {
+        const otherFollowersCount = this.props.thread.selfFollower
+            ? this.props.thread.followersCount - 1
+            : this.props.thread.followersCount;
+        return otherFollowersCount > DEFAULT_SEARCH_THRESHOLD;
     }
 
     onClickAddFollowers() {
+        this.props.dropdown.close();
         const action = {
             type: "ir.actions.act_window",
             res_model: "mail.followers.edit",
@@ -56,6 +96,7 @@ export class FollowerList extends Component {
         const { thread } = this.props;
         await thread.follow();
         this.props.onFollowerChanged?.(thread);
+        this.props.dropdown.close();
     }
 
     async onClickUnfollow() {
@@ -64,6 +105,7 @@ export class FollowerList extends Component {
             await thread.selfFollower.remove();
             this.props.onFollowerChanged?.(thread);
         }
+        this.props.dropdown.close();
     }
 
     async onClickEdit() {
@@ -72,5 +114,20 @@ export class FollowerList extends Component {
             onFollowerChanged: (thread) => this.props.onFollowerChanged?.(thread),
         });
         this.props.dropdown.close();
+    }
+
+    /**
+     * @param {import("models").Thread} thread
+     * @param {Object} [options]
+     * @param {boolean} [options.removed=false] Whether a displayed follower was removed.
+     */
+    onFollowerChanged(thread, { removed = false } = {}) {
+        if (removed) {
+            this.followerListView.followersCount = Math.max(
+                this.followerListView.followers.length,
+                this.followerListView.followersCount - 1
+            );
+        }
+        this.props.onFollowerChanged?.(thread);
     }
 }
