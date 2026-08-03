@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<template id="s_intro_glow" name="Intro Glow">
+    <section class="s_intro_glow o_cc o_cc5 pt112 pb0">
+        <div class="container">
+            <div class="row o_grid_mode" data-row-count="17">
+                <div class="o_grid_item o_colored_level g-col-lg-12 g-height-6 col-lg-12" style="grid-area: 1 / 1 / 7 / 13; z-index: 3; --grid-item-padding-y: 0px; --grid-item-padding-x: 0px;">
+                    <h1 class="display-2" style="text-align: center;">Introducing<br/>Our New Collection</h1>
+                    <p class="lead" style="text-align: center;">Discover what makes our story unique and see how it all comes together.</p>
+                    <p style="text-align: center;">
+                        <a t-att-href="cta_btn_href" class="btn btn-lg btn-primary">Discover</a>
+                    </p>
+                </div>
+                <div class="o_grid_item o_grid_item_image o-shadow-custom o_colored_level g-col-lg-10 g-height-9 col-lg-10 rounded border"
+                    style="grid-area: 9 / 2 / 18 / 12; z-index: 2; --grid-item-padding-x: 0px; --grid-item-padding-y: 0px; --box-border-bottom-right-radius: 0px; --box-border-bottom-left-radius: 0px; --box-border-left-width: 0px; --box-border-bottom-width: 0px; --box-border-right-width: 0px; --box-border-top-width: 0px; box-shadow: var(--o-color-1) 0px -8px 80px 0px !important; border-left-color: var(--o-color-1) !important; border-bottom-color: var(--o-color-1) !important; border-right-color: var(--o-color-1) !important; border-top-color: var(--o-color-1) !important;">
+                    <img class="img img-fluid" src="/web/image/website.landscape_xl_3"/>
+                </div>
+            </div>
+        </div>
+    </section>
+</template>
+
+</odoo>
