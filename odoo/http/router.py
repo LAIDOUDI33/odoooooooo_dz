@@ -7,6 +7,7 @@ import re
 import threading
 import typing
 from contextlib import nullcontext
+from http import HTTPStatus
 from os.path import join as opj
 from urllib.parse import urlparse
 
@@ -21,6 +22,7 @@ from werkzeug.exceptions import (
 )
 from werkzeug.security import safe_join
 from werkzeug.urls import url_encode  # TODO: use urllib
+from werkzeug.wrappers import Response as WZ_Response  # To set cookie without env
 
 # TODO: drop the fallback
 try:
@@ -232,6 +234,30 @@ class Application:
 
         headers['Content-Security-Policy'] = "default-src 'none'"
 
+    def _trigger_dbsc_refresh(self) -> WZ_Response:
+        session = request.session
+
+        if get_device(session, request).get('trusted', True):
+            return None  # Dbsc registration is always performed with the first device (trusted)
+
+        if request.httprequest.path == '/auth/dbsc/refresh':
+            return None  # Never block dbsc refresh endpoint
+
+        if not request.httprequest.cookies.get(DBSC_COOKIE_NAME):
+            logout(session)
+            _logger.warning("Untrusted device detected for session %s (unbound)", session.sid[:8])
+            return None
+
+        _logger.warning("Untrusted device detected for session %s (bound)", session.sid[:8])
+
+        # Make a redirect response to replay the same **deferred** request
+        response = WZ_Response("DBSC Re-authentication Required", status=HTTPStatus.TEMPORARY_REDIRECT)
+        response.headers['Location'] = request.httprequest.url
+        response.set_cookie(DBSC_COOKIE_NAME, '', max_age=0, **DBSC_COOKIE_ATTRIBUTES)
+
+        _logger.warning("[DBSC] Session %s: Trigger", session.sid[:8])
+        return response
+
     def __call__(self, environ: WSGIEnvironment, start_response: StartResponse) -> Iterable[bytes]:
         """
         WSGI application entry point.
@@ -271,7 +297,10 @@ class Application:
                 _set_session_and_dbname(request)
                 current_thread.url = httprequest.url
 
-                if self.get_static_file(httprequest.path):
+                if response := self._trigger_dbsc_refresh():
+                    pass  # Silently check hardware linked to the session
+
+                elif self.get_static_file(httprequest.path):
                     response = serve_static(request)
                 elif request.db:
                     try:
@@ -608,5 +637,13 @@ from .requestlib import (
 from .response import Response
 from .retrying import retrying
 from .routing_map import ROUTING_KEYS, _generate_routing_rules
-from .session import SessionExpiredException, get_default_session, logout, session_store
+from .session import (
+    DBSC_COOKIE_ATTRIBUTES,
+    DBSC_COOKIE_NAME,
+    SessionExpiredException,
+    get_default_session,
+    get_device,
+    logout,
+    session_store,
+)
 from .stream import STATIC_CACHE, Stream
