@@ -1,5 +1,10 @@
 import { test, describe, expect, beforeEach } from "@odoo/hoot";
-import { setupSelfPosEnv, getFilledSelfOrder, addComboProduct } from "../utils";
+import {
+    setupSelfPosEnv,
+    getFilledSelfOrder,
+    addComboProduct,
+    mockLNAPermissionCheck,
+} from "../utils";
 import { mockDate } from "@odoo/hoot-mock";
 import { registry } from "@web/core/registry";
 import { definePosSelfModels } from "../data/generate_model_definitions";
@@ -92,6 +97,22 @@ describe("initHardware", () => {
         store.initHardware();
 
         expect(mockTerminalMethod.payment_terminal).toBeInstanceOf(MockTerminal);
+    });
+
+    test("calls initLNA in kiosk mode", async () => {
+        const store = await setupSelfPosEnv("kiosk");
+        store.models["pos.printer"].get(1).use_lna = true;
+        const lna = mockLNAPermissionCheck();
+        store.initHardware();
+        expect(lna.wasCalled()).toBe(true);
+    });
+
+    test("does not call initLNA in mobile mode", async () => {
+        const store = await setupSelfPosEnv("mobile");
+        store.models["pos.printer"].get(1).use_lna = true;
+        const lna = mockLNAPermissionCheck();
+        store.initHardware();
+        expect(lna.wasCalled()).toBe(false);
     });
 });
 
