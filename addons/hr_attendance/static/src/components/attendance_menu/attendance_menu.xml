@@ -4,7 +4,12 @@
 <t t-name="hr_attendance.attendance_menu">
     <t t-if="this.state.isDisplayed">
         <Dropdown position="'bottom-end'"
+<<<<<<< 6307940a61f55a168fc80933f9ec856ebbc36432
                   beforeOpen.bind="this.beforeDropdownOpen"
+||||||| c1b76874c2ae137b640c7701690bdd7ac954562b
+                  beforeOpen.bind="this.searchReadEmployee"
+=======
+>>>>>>> d2b65a9cda00a6749031f9d4fea421911fddb8f4
                   menuClass="'p-0'"
                   state="this.dropdown">
             <button>
