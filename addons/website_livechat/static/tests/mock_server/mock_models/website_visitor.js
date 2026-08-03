@@ -68,30 +68,36 @@ export class WebsiteVisitor extends websiteModels.WebsiteVisitor {
         /** @type {import("mock_models").WebsiteTrack} */
         const WebsiteTrack = this.env["website.track"];
 
-        res.many(
-            "last_track_ids",
-            (trackRes) => {
-                trackRes.one("page_id", ["name"]);
-                trackRes.attr("visit_datetime");
+        res.many("last_track_ids", [], {
+            value: (visitor) => {
+                const track_records = WebsiteTrack.search_read(
+                    [
+                        ["res_model", "=", "website.page"],
+                        ["res_id", "!=", false],
+                        ["visitor_id", "=", visitor.id],
+                    ],
+                    { limit: 3 }
+                );
+
+                const pageIds = [...new Set(track_records.map((t) => t.res_id))];
+                const pageNames = Object.fromEntries(
+                    this.env["website.page"].browse(pageIds).map(({ id, name }) => [id, name])
+                );
+                return track_records
+                    .sort((a, b) => {
+                        if (a.visit_datetime === b.visit_datetime) {
+                            return b.id - a.id;
+                        }
+                        return a.visit_datetime < b.visit_datetime ? 1 : -1;
+                    })
+                    .map((t) => ({
+                        id: t.id,
+                        res_model: t.res_model,
+                        res_id: t.res_id,
+                        name: pageNames[t.res_id],
+                        visit_datetime: t.visit_datetime,
+                    }));
             },
-            {
-                sort: (a, b) => {
-                    if (a.visit_datetime === b.visit_datetime) {
-                        return a.id - b.id;
-                    }
-                    return a.visit_datetime < b.visit_datetime ? 1 : -1;
-                },
-                value: (visitor) =>
-                    WebsiteTrack.browse(
-                        WebsiteTrack.search_read(
-                            [
-                                ["page_id", "!=", false],
-                                ["visitor_id", "=", visitor.id],
-                            ],
-                            { limit: 3 }
-                        ).map((t) => t.id)
-                    ),
-            }
-        );
+        });
     }
 }

@@ -148,7 +148,8 @@ class WebsiteVisitor(models.Model):
                              website_track.visit_datetime
                         FROM website_track
                        WHERE website_track.visitor_id = website_visitor.id
-                         AND website_track.page_id IS NOT NULL
+                         AND website_track.res_model = 'website.page'
+                         AND website_track.res_id IS NOT NULL
                     ORDER BY website_track.visit_datetime DESC, website_track.id DESC
                        LIMIT 3
                   ) AS website_track ON TRUE
@@ -165,11 +166,23 @@ class WebsiteVisitor(models.Model):
                 self.env["website.track"].browse(track_ids).with_prefetch(all_track_ids)
             )
         # sudo: website.track - reading the history of accessible visitor is acceptable
+        tracks = self.env["website.track"].sudo().browse(all_track_ids)
+        page_names = {
+            page.id: page.name
+            for page in self.env["website.page"].sudo().browse(tracks.mapped("res_id"))
+        }
+
         res.many(
             "last_track_ids",
-            lambda res: (
-                res.one("page_id", ["name"]),
-                res.attr("visit_datetime"),
-            ),
-            value=lambda v: tracks_by_visitor[v].sudo(),
+            [],
+            value=lambda visitor: [
+                {
+                    "id": track.id,
+                    "res_model": track.res_model,
+                    "res_id": track.res_id,
+                    "name": page_names.get(track.res_id),
+                    "visit_datetime": track.visit_datetime,
+                }
+                for track in tracks_by_visitor[visitor].sudo()
+            ],
         )
