@@ -2095,6 +2095,10 @@ Please change the quantity done or the rounding precision of your unit of measur
         to_wh = self.location_dest_id.warehouse_id
         return self.picking_type_id.code == 'outgoing' or (from_wh and to_wh and from_wh != to_wh)
 
+    def _is_kit(self):
+        self.ensure_one()
+        return False
+
     def _get_lang(self):
         """Determine language to use for translated description"""
         return self.picking_id.partner_id.lang or self.partner_id.lang or (self.env.user.id != SUPERUSER_ID and self.env.user.lang) or self.env.context.get('lang') or self.env['res.users'].browse(SUPERUSER_ID).lang
