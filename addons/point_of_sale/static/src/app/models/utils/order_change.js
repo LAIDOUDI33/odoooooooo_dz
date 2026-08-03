@@ -29,7 +29,7 @@ export const getStrNotes = (note) => {
     return "";
 };
 
-export const filterChangeByCategories = (categoryIdsSet, currentOrderChange, models) => {
+export const filterChangeByCategories = (categoryIdsSet, currentOrderChange, models, opts = {}) => {
     const matchesCategories = (productId) => {
         const product = models["product.product"].get(productId);
         const categoryIds = product.parentPosCategIds;
@@ -49,6 +49,13 @@ export const filterChangeByCategories = (categoryIdsSet, currentOrderChange, mod
                 : matchesCategories(change["product_id"])
         );
 
+    if (opts.forcePrint) {
+        return {
+            addedQuantity: currentOrderChange["addedQuantity"],
+            removedQuantity: currentOrderChange["removedQuantity"],
+            noteUpdate: currentOrderChange["noteUpdate"],
+        };
+    }
     return {
         addedQuantity: filterChanges(currentOrderChange["addedQuantity"]),
         removedQuantity: filterChanges(currentOrderChange["removedQuantity"]),
